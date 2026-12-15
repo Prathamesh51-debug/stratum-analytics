@@ -177,7 +177,7 @@ test('pending report submission is guarded and job polling recovers', async ({ p
     await expect(page.getByRole('alert')).toContainText('Temporary job polling failure')
     await page.getByRole('button', { name: 'Generate report in background' }).click()
     await expect(page.getByRole('button', { name: 'Generate report in background' })).toBeDisabled()
-    expect(submissions).toBe(1)
+    await expect.poll(() => submissions).toBe(1)
     const response = page.waitForResponse(result => result.url().endsWith('/api/jobs') && result.request().method() === 'POST')
     release!()
     await response
