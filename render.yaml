@@ -1,0 +1,26 @@
+# Free demo: Render discards local data on restart, redeploy, or idle spin-down.
+services:
+  - type: web
+    name: eda-agent
+    runtime: docker
+    plan: free
+    branch: main
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    healthCheckPath: /api/health
+    autoDeployTrigger: checksPass
+    envVars:
+      - key: PORT
+        value: "8000"
+      - key: EDA_ENV
+        value: production
+      - key: EDA_STORAGE_DIR
+        value: /data/datasets
+      - key: EDA_COOKIE_SECURE
+        value: "true"
+      - key: EDA_USERNAME
+        value: analyst
+      - key: EDA_PASSWORD
+        generateValue: true
+      - key: OPENAI_MODEL
+        value: gpt-5.4-mini

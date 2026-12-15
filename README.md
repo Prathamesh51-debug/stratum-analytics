@@ -59,6 +59,13 @@ Back up the volume with the service stopped for a consistent snapshot. Include h
 
 Alternatively build `frontend` with `npm ci` and `npm run build`, then run Python directly with `EDA_ENV=production`, `EDA_PASSWORD`, an absolute persistent `EDA_STORAGE_DIR`, and Uvicorn bound to `0.0.0.0` behind HTTPS. Startup validates credentials, the frontend build and writable storage. Dependency versions are in `backend/requirements.lock.txt` and `frontend/package-lock.json`.
 
+## Free Render demo
+
+Use the included `render.yaml` to deploy the private repository as a free Docker
+web service. See [Render deployment instructions](docs/render-deployment.md).
+The free service loses local workspace data on restart or idle spin-down;
+external persistence is not implemented by this Blueprint.
+
 ## Connect OpenAI
 
 Set `OPENAI_API_KEY` in `backend/.env` for local use, or deployment environment variables for Docker, and restart the API. `OPENAI_MODEL` defaults to `gpt-5.4-mini`. The key stays on the backend. OpenAI receives the question, recent conversation, column metadata and selected analytical summaries; Pandas reads the CSV locally. A funded, enabled key is required for live provider verification. Basic analysis works without it: overview, quality, category comparisons, monthly trends, correlations, cleaning and exports remain available.
