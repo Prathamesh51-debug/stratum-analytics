@@ -1,0 +1,19 @@
+services:
+  eda-agent:
+    build: .
+    ports:
+      - "127.0.0.1:8000:8000"
+    env_file:
+      - .env
+    environment:
+      EDA_USERNAME: ${EDA_USERNAME:-analyst}
+      EDA_PASSWORD: ${EDA_PASSWORD:?Set EDA_PASSWORD in the deployment environment}
+      OPENAI_API_KEY: ${OPENAI_API_KEY:-}
+      OPENAI_MODEL: ${OPENAI_MODEL:-gpt-5.4-mini}
+      EDA_POSTGRES_DSN: ${EDA_POSTGRES_DSN:-}
+      FORWARDED_ALLOW_IPS: ${FORWARDED_ALLOW_IPS:-127.0.0.1}
+    volumes:
+      - datasets:/data/datasets
+    restart: unless-stopped
+volumes:
+  datasets:

@@ -1,0 +1,63 @@
+# Local secrets and credentials
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+service-account*.json
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Node dependencies and generated bundles
+node_modules/
+dist/
+.vite/
+
+# Private datasets and runtime storage
+backend/storage/
+uploads/
+*.csv
+!sample_data/*.csv
+*.tsv
+*.xlsx
+*.xls
+*.parquet
+*.feather
+*.sqlite
+*.sqlite3
+*.sqlite3-*
+*.db
+*.db-*
+*.duckdb
+
+# Temporary work, test reports and generated artifacts
+.run/
+.runtemp/
+.tmp-*/
+.tmp/
+tmp/
+*.tmp
+*.log
+*.zip
+*.pdf
+test-results/
+playwright-report/
+
+# Local editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
