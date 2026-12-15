@@ -1,0 +1,13 @@
+OrderID,CustomerID,OrderDate,Revenue,Category,Status,Currency
+o001,c001,2026-01-02,100,Hardware,paid,USD
+o002,c002,2026-01-05,200,Software,paid,USD
+o003,c001,2026-01-15,50,Hardware,paid,USD
+o004,c003,2026-01-20,300,Services,cancelled,USD
+o005,c003,2026-01-25,150,Services,paid,USD
+o006,c002,2026-02-02,120,Software,paid,USD
+o007,c004,2026-02-10,80,Hardware,paid,USD
+o008,c001,2026-02-15,100,Hardware,paid,USD
+o009,c999,2026-02-20,40,Services,paid,USD
+o010,c004,not-a-date,25,Hardware,paid,USD
+o011,c004,2026-02-25,,Hardware,paid,USD
+o012,c002,2026-02-26,500,Software,pending,USD

@@ -1,0 +1,1213 @@
+Transaction ID,Order Date,Customer ID,Product ID,Product Name,Category,Region,Quantity,Unit Price,Discount,Revenue,Payment Method,Order Status
+T10001,01/13/2025,C152,P002,Ceramic mug,home,,-5,unknown,0,,Credit card,Completed
+T10002,2025-01-17,C408,P007,Trail backpack,Outdoors,South,1,86,0,86,Credit card,Completed
+T10003,2025-11-29,C103,P004,Standing desk,Office,West,7,430,0,3010,Debit card,Completed
+T10004,2025-06-24,C272,P007,Trail backpack,Outdoors,South,5,86,0,430,Credit card,Returned
+T10005,2025-07-14,C122,P002,Ceramic mug,Home,East,2,12,0.05,22.8,Wallet,Completed
+T10006,2025-07-13,C416,P002,Ceramic mug,Home,East,2,12,0.15,20.4,Bank transfer,Completed
+T10007,2025-12-27,C140,P004,Standing desk,Office,South,2,430,0,860,Debit card,Completed
+T10008,2025-07-14,C281,P002,Ceramic mug,Home,East,5,12,0.1,54.0,Debit card,Completed
+T10009,2025-12-26,C225,P005,USB-C hub,Technology,South,2,58,0.15,98.6,Debit card,Completed
+T10010,2025-07-14,C493,P008,Insulated bottle,Outdoors,South,5,32,0.25,120.0,Credit card,Completed
+T10011,2025-01-17,C390,P004,Standing desk,Office,East,6,430,0.1,2322.0,Bank transfer,Completed
+T10012,2025-12-02,C171,P004,Standing desk,Office,West,8,430,0.1,3096.0,Debit card,Completed
+T10013,2025-10-27,C170,P005,USB-C hub,Technology,West,7,58,0.15,345.1,Wallet,Completed
+T10014,01/25/2025,C316,P002,Ceramic mug,Home,South,2,12,0,24,Credit card,Completed
+T10015,2025-07-15,C105,P007,Trail backpack,Outdoors,East,8,86,0.15,584.8,Credit card,Pending
+T10016,2025-11-25,C332,P005,USB-C hub,Technology,East,6,58,0,348,Credit card,Completed
+T10017,2025-09-14,C252,P005,USB-C hub,Technology,North,3,58,0.15,147.9,Debit card,Completed
+T10018,2025-07-11,C350,P003,Notebook set,Office,North,3,18,0.15,45.9,Credit card,Completed
+T10019,2025-07-05,C390,P002,Ceramic mug,Home,North,5,12,0,60,Credit card,Completed
+T10020,2025-09-06,C343,P002,Ceramic mug,Home,South,2,12,0.15,20.4,Debit card,Completed
+T10021,2025-09-28,C304,P005,USB-C hub,Technology,South,7,58,0,406,Bank transfer,Completed
+T10022,2025-09-22,C273,P008,Insulated bottle,Outdoors,South,8,32,0,256,Credit card,Completed
+T10023,2025-10-29,C130,P004,Standing desk,Office,North,4,430,0,1720,Debit card,Completed
+T10024,2025-01-17,C348,P002,Ceramic mug,Home,,6,12,0,72,Debit card,Completed
+T10025,2025-10-20,C197,P003,Notebook set,Office,West,8,18,0,144,Credit card,Completed
+T10026,2025-12-04,C473,P002,Ceramic mug,Home,West,7,12,0.05,79.8,Credit card,Completed
+T10027,02/01/2025,C155,P002,Ceramic mug,Home,East,7,12,0.25,63.0,Debit card,Completed
+T10028,2025-04-08,C336,P004,Standing desk,Office,West,8,430,0,3440,Debit card,Completed
+T10029,2025-08-15,C485,P002,Ceramic mug,Home,North,2,12,0,24,Debit card,Pending
+T10030,2025-07-28,C130,P003,Notebook set,Office,South,8,18,0.1,129.6,Debit card,Completed
+T10031,2025-01-02,C456,P007,Trail backpack,Outdoors,West,7,86,0.05,571.9,Wallet,Completed
+T10032,2025-04-08,C377,P003,Notebook set,office,North,5,18,0,90,Credit card,Completed
+T10033,2025-01-30,C371,P006,Wireless keyboard,Technology,West,1,72,0.15,61.2,Debit card,Completed
+T10034,2025-09-18,C445,P001,Desk lamp,Home,North,2,28,0,56,Debit card,Completed
+T10035,2025-03-03,C314,P007,Trail backpack,Outdoors,North,4,86,0.15,292.4,Bank transfer,Completed
+T10036,2025-04-15,C443,P005,USB-C hub,Technology,East,6,58,0,348,Bank transfer,Completed
+T10037,2025-06-11,C388,P008,Insulated bottle,Outdoors,West,2,32,0,64,Credit card,Completed
+T10038,2025-10-03,C278,P002,Ceramic mug,Home,East,4,12,0.15,40.8,Credit card,Completed
+T10039,2025-07-09,C460,P004,Standing desk,Office,West,5,430,0,2150,Bank transfer,Completed
+T10040,12/08/2025,C168,P001,Desk lamp,Home,North,5,28,0.25,105.0,Bank transfer,Returned
+T10041,2025-02-24,C467,P002,Ceramic mug,Home,East,3,12,0.05,34.2,Bank transfer,Completed
+T10042,2025-12-18,C126,P004,Standing desk,Office,West,5,430,0.15,1827.5,Credit card,Completed
+T10043,2025-05-22,C426,P007,Trail backpack,Outdoors,East,1,86,0,86,Bank transfer,Completed
+T10044,2025-08-15,C453,P003,Notebook set,Office,North,7,18,0.15,107.1,Debit card,Completed
+T10045,2025-07-09,C286,P001,Desk lamp,Home,South,3,28,0.1,75.6,Credit card,Completed
+T10046,2025-04-18,C386,P006,Wireless keyboard,Technology,North,4,72,0.25,216.0,Wallet,Completed
+T10047,2025-05-02,C477,P003,Notebook set,Office,,3,18,0,54,Bank transfer,Completed
+T10048,2025-12-09,C155,P007,Trail backpack,Outdoors,South,-4,86,0.05,326.8,Wallet,Completed
+T10049,2025-08-29,C216,P001,Desk lamp,Home,West,4,28,0,112,Debit card,Completed
+T10050,2025-12-04,C135,P001,Desk lamp,Home,East,4,28,0.1,100.8,Bank transfer,Completed
+T10051,2025-11-25,C159,P006,Wireless keyboard,Technology,East,7,72,0.25,378.0,Bank transfer,Returned
+T10052,2025-10-25,C276,P003,Notebook set,Office,North,5,18,0,90,Bank transfer,Completed
+T10053,11/07/2025,C462,P007,Trail backpack,Outdoors,South,2,86,0.1,154.8,Wallet,Completed
+T10054,2025-09-24,C440,P001,Desk lamp,Home,West,4,28,0.05,,Bank transfer,Completed
+T10055,2025-12-06,C441,P006,Wireless keyboard,Technology,East,2,72,0.25,108.0,Wallet,Completed
+T10056,2025-07-26,C440,P006,Wireless keyboard,Technology,South,5,72,0.15,306.0,Wallet,Completed
+T10057,2025-11-12,C207,P003,Notebook set,Office,North,5,18,0.1,81.0,Wallet,Completed
+T10058,2025-08-27,C476,P006,Wireless keyboard,Technology,South,8,72,0.1,518.4,Debit card,Completed
+T10059,2025-05-26,C215,P002,Ceramic mug,Home,South,6,12,0,72,Debit card,Completed
+T10060,2025-01-13,C493,P003,Notebook set,Office,West,1,18,0,18,Credit card,Completed
+T10061,2025-08-01,C224,P008,Insulated bottle,Outdoors,West,4,32,0.25,96.0,Debit card,Completed
+T10062,2025-02-24,C456,P001,Desk lamp,Home,South,7,28,0,196,Wallet,Completed
+T10063,2025-10-13,C337,P001,Desk lamp,home,West,4,28,0,112,Bank transfer,Completed
+T10064,2025-11-10,C480,P008,Insulated bottle,Outdoors,West,7,32,0.15,190.4,Wallet,Returned
+T10065,2025-05-13,C366,P008,Insulated bottle,Outdoors,East,4,32,0.25,96.0,Wallet,Completed
+T10066,05/21/2025,C271,P004,Standing desk,Office,East,8,430,0,3440,Bank transfer,Completed
+T10067,2025-03-12,C461,P002,Ceramic mug,Home,West,3,12,0,36,Debit card,Completed
+T10068,2025-08-01,C205,P002,Ceramic mug,Home,West,7,12,0.05,79.8,Wallet,Completed
+T10069,2025-10-27,C280,P007,Trail backpack,Outdoors,West,1,86,0.15,73.1,Bank transfer,Completed
+T10070,2025-08-03,C348,P007,Trail backpack,Outdoors,,4,86,0.1,309.6,Credit card,Completed
+T10071,2025-06-22,C165,P007,Trail backpack,Outdoors,South,7,86,0.25,451.5,Credit card,Completed
+T10072,2025-10-31,C336,P007,Trail backpack,Outdoors,West,1,86,0,86,Debit card,Completed
+T10073,2025-05-14,C272,P001,Desk lamp,Home,South,7,28,0.05,186.2,Wallet,Completed
+T10074,2025-08-04,C376,P005,USB-C hub,Technology,West,5,58,0,290,Credit card,Completed
+T10075,2025-04-25,C226,P006,Wireless keyboard,Technology,North,2,72,0.25,108.0,Debit card,Completed
+T10076,2025-11-15,C158,P001,Desk lamp,Home,South,3,28,0,84,Debit card,Completed
+T10077,2025-12-25,C482,P008,Insulated bottle,Outdoors,South,5,32,0.05,152.0,Credit card,Completed
+T10078,2025-06-09,C394,P003,Notebook set,Office,North,2,18,0.15,30.6,Wallet,Returned
+T10079,04/12/2025,C495,P007,Trail backpack,Outdoors,South,2,86,0.15,146.2,Bank transfer,Completed
+T10080,2025-10-17,C135,P002,Ceramic mug,Home,West,1,12,0.05,11.4,Bank transfer,Completed
+T10081,2025-08-04,C425,P001,Desk lamp,Home,West,8,28,0,224,Wallet,Pending
+T10082,2025-08-11,C375,P003,Notebook set,Office,East,3,18,0.25,40.5,Wallet,Completed
+T10083,2025-08-12,C144,P008,Insulated bottle,Outdoors,South,5,32,0.05,152.0,Bank transfer,Completed
+T10084,2025-05-05,C353,P008,Insulated bottle,Outdoors,West,8,32,0.15,217.6,Bank transfer,Completed
+T10085,2025-09-07,C405,P003,Notebook set,Office,East,4,18,0.05,68.4,Bank transfer,Completed
+T10086,2025-09-22,C350,P001,Desk lamp,Home,South,4,28,0,112,Debit card,Completed
+T10087,2025-11-27,C213,P008,Insulated bottle,Outdoors,North,8,32,0.1,230.4,Wallet,Completed
+T10088,2025-06-06,C481,P004,Standing desk,Office,East,6,430,0.1,2322.0,Bank transfer,Completed
+T10089,2025-12-26,C161,P006,Wireless keyboard,Technology,East,8,72,0.05,547.2,Debit card,Completed
+T10090,2025-03-03,C241,P006,Wireless keyboard,Technology,South,3,72,0,216,Bank transfer,Completed
+T10091,2025-04-10,C107,P002,Ceramic mug,Home,East,5,12,0,60,Debit card,Completed
+T10092,01/24/2025,C164,P005,USB-C hub,Technology,East,1,58,0.15,49.3,Wallet,Completed
+T10093,2025-01-07,C194,P002,Ceramic mug,Home,,5,12,0.1,54.0,Credit card,Completed
+T10094,2025-09-02,C395,P005,USB-C hub,technology,West,2,58,0,116,Credit card,Completed
+T10095,2025-03-18,C491,P003,Notebook set,Office,South,-5,18,0,90,Wallet,Completed
+T10096,2025-09-25,C401,P004,Standing desk,Office,West,7,430,0.1,2709.0,Wallet,Completed
+T10097,2025-10-19,C206,P005,USB-C hub,Technology,North,1,58,0.15,49.3,Debit card,Returned
+T10098,2025-12-05,C138,P005,USB-C hub,Technology,South,2,58,0,116,Debit card,Completed
+T10099,2025-07-29,C218,P001,Desk lamp,Home,West,8,28,0.25,168.0,Bank transfer,Completed
+T10100,2025-12-26,C420,P005,USB-C hub,Technology,South,8,58,0,464,Debit card,Returned
+T10101,2025-02-28,C172,P007,Trail backpack,Outdoors,South,4,86,0.25,258.0,Credit card,Returned
+T10102,2025-03-26,C339,P001,Desk lamp,Home,East,5,unknown,0.15,119.0,Bank transfer,Completed
+T10103,2025-05-20,C321,P007,Trail backpack,Outdoors,North,8,86,0.1,619.2,Bank transfer,Completed
+T10104,2025-01-14,C444,P005,USB-C hub,Technology,North,2,58,0,116,Bank transfer,Pending
+T10105,03/31/2025,C192,P001,Desk lamp,Home,West,8,28,0.15,190.4,Wallet,Returned
+T10106,2025-02-16,C443,P008,Insulated bottle,Outdoors,West,8,32,0.05,243.2,Credit card,Completed
+T10107,2025-06-18,C305,P003,Notebook set,Office,West,7,18,0.25,,Credit card,Completed
+T10108,2025-02-15,C495,P008,Insulated bottle,Outdoors,East,6,32,0.05,182.4,Wallet,Completed
+T10109,2025-12-03,C285,P001,Desk lamp,Home,North,8,28,0.1,201.6,Wallet,Completed
+T10110,2025-01-27,C324,P008,Insulated bottle,Outdoors,South,4,32,0.05,121.6,Wallet,Returned
+T10111,2025-01-15,C107,P002,Ceramic mug,Home,South,4,12,0.25,36.0,Wallet,Completed
+T10112,2025-04-26,C178,P002,Ceramic mug,Home,North,2,12,0.1,21.6,Wallet,Completed
+T10113,2025-09-18,C224,P005,USB-C hub,Technology,West,5,58,0.1,261.0,Wallet,Pending
+T10114,2025-07-16,C241,P003,Notebook set,Office,South,4,18,0.15,61.2,Wallet,Completed
+T10115,2025-09-17,C400,P006,Wireless keyboard,Technology,East,5,72,0,360,Wallet,Completed
+T10116,2025-08-17,C378,P003,Notebook set,Office,,8,18,0.05,136.8,Wallet,Completed
+T10117,2025-06-14,C219,P008,Insulated bottle,Outdoors,South,4,32,0.25,96.0,Wallet,Completed
+T10118,06/12/2025,C439,P001,Desk lamp,Home,West,8,28,0.25,168.0,Debit card,Completed
+T10119,2025-01-19,C325,P008,Insulated bottle,Outdoors,East,3,32,0.15,81.6,Credit card,Completed
+T10120,2025-01-08,C235,P008,Insulated bottle,Outdoors,South,3,32,0.1,86.4,Bank transfer,Completed
+T10121,2025-11-29,C420,P007,Trail backpack,Outdoors,West,2,86,0.05,163.4,Wallet,Returned
+T10122,2025-11-13,C482,P001,Desk lamp,Home,East,2,28,0,56,Credit card,Pending
+T10123,2025-02-20,C114,P007,Trail backpack,Outdoors,South,2,86,0.1,154.8,Credit card,Completed
+T10124,2025-01-29,C225,P006,Wireless keyboard,Technology,East,5,72,0.05,342.0,Wallet,Completed
+T10125,2025-03-29,C223,P003,Notebook set,office,West,3,18,0,54,Wallet,Completed
+T10126,2025-04-29,C441,P003,Notebook set,Office,East,8,18,0.25,108.0,Credit card,Completed
+T10127,2025-05-28,C400,P008,Insulated bottle,Outdoors,West,3,32,0,96,Bank transfer,Returned
+T10128,2025-12-20,C296,P007,Trail backpack,Outdoors,East,5,86,0.1,36765.0,Wallet,Completed
+T10129,2025-05-02,C458,P002,Ceramic mug,Home,East,7,12,0.15,71.4,Bank transfer,Completed
+T10130,2025-12-04,C451,P001,Desk lamp,Home,North,7,28,0.05,186.2,Credit card,Completed
+T10131,05/27/2025,C197,P008,Insulated bottle,Outdoors,East,4,32,0.15,108.8,Bank transfer,Completed
+T10132,2025-11-18,C325,P003,Notebook set,Office,North,2,18,0.25,27.0,Credit card,Completed
+T10133,2025-03-09,C189,P006,Wireless keyboard,Technology,East,2,72,0.05,136.8,Debit card,Completed
+T10134,2025-10-04,C231,P003,Notebook set,Office,East,6,18,0.15,91.8,Wallet,Completed
+T10135,2025-06-23,C215,P005,USB-C hub,Technology,North,2,58,0.1,104.4,Wallet,Completed
+T10136,2025-02-16,C332,P006,Wireless keyboard,Technology,East,7,72,0,504,Bank transfer,Completed
+T10137,2025-10-27,C219,P005,USB-C hub,Technology,East,7,58,0.25,304.5,Wallet,Completed
+T10138,2025-11-14,C425,P001,Desk lamp,Home,South,6,28,0.15,142.8,Wallet,Completed
+T10139,2025-11-29,C119,P005,USB-C hub,Technology,,7,58,0,406,Bank transfer,Completed
+T10140,2025-03-01,C289,P008,Insulated bottle,Outdoors,South,2,32,0,64,Wallet,Completed
+T10141,2025-08-01,C243,P003,Notebook set,Office,West,2,18,0.1,32.4,Credit card,Returned
+T10142,2025-04-22,C150,P006,Wireless keyboard,Technology,South,-8,72,0.1,518.4,Bank transfer,Completed
+T10143,2025-02-01,C332,P006,Wireless keyboard,Technology,South,7,72,0.05,478.8,Credit card,Pending
+T10144,11/25/2025,C164,P004,Standing desk,Office,East,1,430,0,430,Debit card,Completed
+T10145,2025-10-11,C219,P002,Ceramic mug,Home,South,4,12,0.15,40.8,Bank transfer,Completed
+T10146,2025-11-02,C376,P003,Notebook set,Office,South,1,18,0.05,17.1,Bank transfer,Pending
+T10147,2025-02-26,C221,P003,Notebook set,Office,North,1,18,0,18,Bank transfer,Completed
+T10148,2025-03-31,C369,P001,Desk lamp,Home,South,5,28,0,140,Credit card,Completed
+T10149,2025-09-01,C213,P002,Ceramic mug,Home,North,8,12,0.05,91.2,Credit card,Completed
+T10150,2025-08-23,C318,P005,USB-C hub,Technology,West,1,58,0,58,Credit card,Completed
+T10151,2025-12-31,C175,P008,Insulated bottle,Outdoors,North,8,32,0,256,Credit card,Completed
+T10152,2025-05-21,C409,P003,Notebook set,Office,East,6,18,0.1,97.2,Wallet,Completed
+T10153,2025-12-26,C216,P002,Ceramic mug,Home,South,2,12,0.25,18.0,Wallet,Completed
+T10154,2025-08-21,C260,P006,Wireless keyboard,Technology,North,7,72,0.1,453.6,Bank transfer,Completed
+T10155,2025-03-20,C147,P006,Wireless keyboard,Technology,North,8,72,0,576,Wallet,Completed
+T10156,2025-07-10,C387,P002,Ceramic mug,home,North,3,12,0.15,30.6,Bank transfer,Completed
+T10157,07/30/2025,C469,P002,Ceramic mug,Home,West,6,12,0.25,54.0,Credit card,Completed
+T10158,2025-11-04,C208,P005,USB-C hub,Technology,North,5,58,0.05,275.5,Debit card,Completed
+T10159,2025-04-25,C242,P008,Insulated bottle,Outdoors,East,2,32,0.05,60.8,Debit card,Completed
+T10160,2025-10-15,C239,P007,Trail backpack,Outdoors,East,1,86,0.15,,Bank transfer,Completed
+T10161,2025-06-29,C305,P006,Wireless keyboard,Technology,South,1,72,0,72,Credit card,Completed
+T10162,2025-11-21,C332,P003,Notebook set,Office,,1,18,0,18,Bank transfer,Completed
+T10163,2025-07-09,C390,P003,Notebook set,Office,East,5,18,0.25,67.5,Credit card,Completed
+T10164,2025-03-21,C239,P001,Desk lamp,Home,North,3,28,0.15,71.4,Wallet,Completed
+T10165,2025-09-06,C362,P007,Trail backpack,Outdoors,East,8,86,0.1,619.2,Credit card,Completed
+T10166,2025-08-09,C257,P006,Wireless keyboard,Technology,West,2,72,0.05,136.8,Credit card,Completed
+T10167,2025-07-22,C208,P004,Standing desk,Office,South,1,430,0,430,Debit card,Completed
+T10168,2025-05-29,C320,P005,USB-C hub,Technology,North,6,58,0,348,Debit card,Completed
+T10169,2025-07-14,C479,P003,Notebook set,Office,East,4,18,0.15,61.2,Credit card,Completed
+T10170,01/10/2025,C393,P007,Trail backpack,Outdoors,East,8,86,0,688,Wallet,Completed
+T10171,2025-05-29,C187,P007,Trail backpack,Outdoors,North,2,86,0.1,154.8,Wallet,Pending
+T10172,2025-02-15,C305,P006,Wireless keyboard,Technology,South,7,72,0,504,Credit card,Completed
+T10173,2025-06-08,C139,P007,Trail backpack,Outdoors,East,6,86,0,516,Credit card,Completed
+T10174,2025-06-28,C174,P004,Standing desk,Office,South,6,430,0.25,1935.0,Bank transfer,Completed
+T10175,2025-03-30,C495,P004,Standing desk,Office,North,3,430,0.25,967.5,Wallet,Completed
+T10176,2025-10-16,C421,P008,Insulated bottle,Outdoors,East,8,32,0.25,192.0,Bank transfer,Completed
+T10177,2025-08-14,C240,P003,Notebook set,Office,West,2,18,0.1,32.4,Credit card,Completed
+T10178,2025-09-17,C129,P006,Wireless keyboard,Technology,West,2,72,0.05,136.8,Bank transfer,Completed
+T10179,2025-02-09,C383,P005,USB-C hub,Technology,West,2,58,0.15,98.6,Credit card,Completed
+T10180,2025-10-20,C131,P008,Insulated bottle,Outdoors,West,4,32,0.05,121.6,Wallet,Completed
+T10181,2025-06-25,C462,P002,Ceramic mug,Home,South,2,12,0.15,20.4,Wallet,Completed
+T10182,2025-09-26,C298,P008,Insulated bottle,Outdoors,East,3,32,0.05,91.2,Wallet,Returned
+T10183,12/14/2025,C148,P006,Wireless keyboard,Technology,East,1,72,0.25,54.0,Wallet,Completed
+T10184,2025-05-10,C172,P005,USB-C hub,Technology,North,3,58,0.05,165.3,Bank transfer,Completed
+T10185,2025-12-02,C292,P005,USB-C hub,Technology,,7,58,0,406,Bank transfer,Completed
+T10186,2025-12-10,C109,P003,Notebook set,Office,West,2,18,0.25,27.0,Bank transfer,Completed
+T10187,2025-04-03,C170,P005,USB-C hub,technology,West,4,58,0.05,220.4,Debit card,Completed
+T10188,2025-06-01,C492,P002,Ceramic mug,Home,North,2,12,0.15,20.4,Debit card,Completed
+T10189,2025-03-20,C122,P007,Trail backpack,Outdoors,South,-3,86,0,258,Wallet,Completed
+T10190,2025-12-13,C329,P006,Wireless keyboard,Technology,East,4,72,0.1,259.2,Debit card,Completed
+T10191,2025-06-08,C392,P004,Standing desk,Office,East,8,430,0,3440,Wallet,Completed
+T10192,2025-05-25,C202,P008,Insulated bottle,Outdoors,West,7,32,0.15,190.4,Debit card,Pending
+T10193,2025-01-27,C364,P005,USB-C hub,Technology,North,8,58,0.05,440.8,Credit card,Completed
+T10194,2025-02-12,C175,P005,USB-C hub,Technology,West,3,58,0.05,165.3,Wallet,Returned
+T10195,2025-04-24,C302,P002,Ceramic mug,Home,North,8,12,0.05,91.2,Bank transfer,Completed
+T10196,07/17/2025,C150,P004,Standing desk,Office,South,2,430,0.05,817.0,Bank transfer,Completed
+T10197,2025-03-12,C171,P003,Notebook set,Office,West,1,18,0.05,17.1,Wallet,Completed
+T10198,2025-11-12,C176,P008,Insulated bottle,Outdoors,North,1,32,0,32,Wallet,Completed
+T10199,2025-05-28,C314,P002,Ceramic mug,Home,North,4,12,0.05,45.6,Wallet,Completed
+T10200,2025-02-26,C394,P002,Ceramic mug,Home,North,8,12,0.15,81.6,Debit card,Completed
+T10201,2025-05-30,C313,P003,Notebook set,Office,East,7,18,0,126,Debit card,Completed
+T10202,2025-09-26,C340,P002,Ceramic mug,Home,North,6,12,0,72,Credit card,Completed
+T10203,2025-07-11,C134,P007,Trail backpack,Outdoors,North,5,unknown,0.25,322.5,Bank transfer,Completed
+T10204,2025-12-03,C280,P004,Standing desk,Office,East,2,430,0.15,731.0,Bank transfer,Completed
+T10205,2025-12-17,C169,P003,Notebook set,Office,West,8,18,0.25,108.0,Credit card,Completed
+T10206,2025-01-19,C121,P008,Insulated bottle,Outdoors,North,5,32,0,160,Bank transfer,Completed
+T10207,2025-09-21,C485,P005,USB-C hub,Technology,West,7,58,0.15,345.1,Debit card,Completed
+T10208,2025-07-02,C288,P005,USB-C hub,Technology,,1,58,0.25,43.5,Wallet,Completed
+T10209,08/14/2025,C354,P007,Trail backpack,Outdoors,South,7,86,0.05,571.9,Bank transfer,Completed
+T10210,2025-02-12,C192,P005,USB-C hub,Technology,West,7,58,0,406,Bank transfer,Completed
+T10211,2025-02-22,C408,P006,Wireless keyboard,Technology,East,2,72,0.05,136.8,Wallet,Completed
+T10212,2025-12-20,C280,P003,Notebook set,Office,West,8,18,0.05,136.8,Wallet,Completed
+T10213,2025-11-24,C483,P005,USB-C hub,Technology,West,1,58,0,,Debit card,Completed
+T10214,2025-03-15,C498,P001,Desk lamp,Home,South,8,28,0,224,Bank transfer,Completed
+T10215,2025-07-16,C289,P006,Wireless keyboard,Technology,South,1,72,0.15,61.2,Bank transfer,Completed
+T10216,2025-02-09,C432,P008,Insulated bottle,Outdoors,East,3,32,0.15,81.6,Bank transfer,Completed
+T10217,2025-02-28,C298,P004,Standing desk,Office,South,1,430,0.25,322.5,Credit card,Completed
+T10218,2025-05-14,C351,P005,USB-C hub,technology,East,8,58,0,464,Debit card,Completed
+T10219,2025-03-11,C327,P002,Ceramic mug,Home,South,2,12,0.1,21.6,Credit card,Returned
+T10220,2025-12-08,C248,P006,Wireless keyboard,Technology,North,6,72,0.25,324.0,Bank transfer,Completed
+T10221,2025-12-31,C202,P003,Notebook set,Office,South,3,18,0.05,51.3,Debit card,Completed
+T10222,09/10/2025,C382,P004,Standing desk,Office,East,1,430,0.05,408.5,Debit card,Completed
+T10223,2025-02-03,C493,P002,Ceramic mug,Home,West,5,12,0.1,54.0,Wallet,Completed
+T10224,2025-03-06,C448,P002,Ceramic mug,Home,North,6,12,0.25,54.0,Bank transfer,Completed
+T10225,2025-10-10,C128,P003,Notebook set,Office,West,3,18,0,54,Credit card,Completed
+T10226,2025-06-05,C215,P003,Notebook set,Office,East,3,18,0,54,Bank transfer,Returned
+T10227,2025-02-10,C255,P005,USB-C hub,Technology,East,5,58,0,290,Credit card,Completed
+T10228,2025-10-31,C388,P003,Notebook set,Office,East,3,18,0,54,Credit card,Completed
+T10229,2025-02-11,C492,P001,Desk lamp,Home,East,1,28,0.25,21.0,Wallet,Completed
+T10230,2025-09-12,C450,P001,Desk lamp,Home,East,5,28,0.25,105.0,Wallet,Completed
+T10231,2025-08-21,C312,P005,USB-C hub,Technology,,2,58,0.25,87.0,Wallet,Completed
+T10232,2025-04-15,C467,P008,Insulated bottle,Outdoors,South,6,32,0.15,163.2,Bank transfer,Completed
+T10233,2025-07-24,C338,P006,Wireless keyboard,Technology,North,3,72,0.05,205.2,Credit card,Completed
+T10234,2025-08-19,C296,P005,USB-C hub,Technology,North,4,58,0,232,Wallet,Completed
+T10235,03/23/2025,C181,P004,Standing desk,Office,East,6,430,0.15,2193.0,Wallet,Completed
+T10236,2025-09-13,C301,P008,Insulated bottle,Outdoors,North,-5,32,0.1,144.0,Wallet,Completed
+T10237,2025-04-21,C405,P004,Standing desk,Office,North,6,430,0,2580,Wallet,Completed
+T10238,2025-10-02,C235,P005,USB-C hub,Technology,West,1,58,0,58,Bank transfer,Completed
+T10239,2025-07-07,C199,P007,Trail backpack,Outdoors,North,1,86,0.1,77.4,Bank transfer,Completed
+T10240,2025-02-07,C243,P005,USB-C hub,Technology,West,7,58,0.15,345.1,Credit card,Completed
+T10241,2025-02-19,C287,P003,Notebook set,Office,East,7,18,0.05,119.7,Debit card,Completed
+T10242,2025-11-05,C170,P004,Standing desk,Office,North,7,430,0.15,2558.5,Bank transfer,Completed
+T10243,2025-09-23,C413,P008,Insulated bottle,Outdoors,South,8,32,0,256,Bank transfer,Completed
+T10244,2025-07-21,C360,P003,Notebook set,Office,East,5,18,0.15,76.5,Wallet,Completed
+T10245,2025-09-01,C313,P005,USB-C hub,Technology,East,1,58,0.05,55.1,Bank transfer,Completed
+T10246,2025-11-02,C398,P001,Desk lamp,Home,South,8,28,0.05,212.8,Wallet,Completed
+T10247,2025-09-26,C458,P003,Notebook set,Office,South,7,18,0,126,Credit card,Completed
+T10248,01/10/2025,C453,P004,Standing desk,Office,West,8,430,0.05,3268.0,Debit card,Completed
+T10249,2025-09-14,C365,P007,Trail backpack,outdoors,North,8,86,0.25,516.0,Debit card,Completed
+T10250,2025-12-06,C188,P006,Wireless keyboard,Technology,West,8,72,0.15,489.6,Wallet,Completed
+T10251,2025-10-07,C198,P006,Wireless keyboard,Technology,East,6,72,0.25,324.0,Debit card,Completed
+T10252,2025-10-13,C460,P005,USB-C hub,Technology,East,5,58,0,290,Debit card,Completed
+T10253,2025-06-12,C393,P008,Insulated bottle,Outdoors,East,8,32,0.05,243.2,Wallet,Completed
+T10254,2025-06-26,C465,P007,Trail backpack,Outdoors,,3,86,0.05,245.1,Credit card,Completed
+T10255,2025-08-15,C375,P006,Wireless keyboard,Technology,West,5,72,0.25,25650.0,Bank transfer,Completed
+T10256,2025-03-12,C442,P005,USB-C hub,Technology,South,2,58,0.15,98.6,Debit card,Completed
+T10257,2025-01-27,C151,P004,Standing desk,Office,East,2,430,0.1,774.0,Debit card,Completed
+T10258,2025-10-09,C202,P001,Desk lamp,Home,West,3,28,0.1,75.6,Bank transfer,Completed
+T10259,2025-05-27,C470,P006,Wireless keyboard,Technology,South,1,72,0,72,Credit card,Completed
+T10260,2025-08-02,C195,P003,Notebook set,Office,West,3,18,0,54,Bank transfer,Completed
+T10261,01/05/2025,C271,P001,Desk lamp,Home,North,5,28,0.15,119.0,Bank transfer,Returned
+T10262,2025-11-25,C157,P008,Insulated bottle,Outdoors,West,8,32,0,256,Bank transfer,Completed
+T10263,2025-08-23,C272,P003,Notebook set,Office,South,5,18,0.25,67.5,Bank transfer,Completed
+T10264,2025-03-31,C442,P004,Standing desk,Office,East,7,430,0.1,2709.0,Credit card,Completed
+T10265,2025-03-13,C296,P003,Notebook set,Office,South,8,18,0.05,136.8,Debit card,Completed
+T10266,2025-05-17,C284,P008,Insulated bottle,Outdoors,North,6,32,0.05,,Debit card,Completed
+T10267,2025-12-08,C451,P001,Desk lamp,Home,East,2,28,0.1,50.4,Bank transfer,Completed
+T10268,2025-11-24,C168,P002,Ceramic mug,Home,South,5,12,0.05,57.0,Wallet,Completed
+T10269,2025-08-21,C440,P003,Notebook set,Office,West,6,18,0.1,97.2,Debit card,Completed
+T10270,2025-12-15,C285,P004,Standing desk,Office,West,2,430,0.15,731.0,Credit card,Completed
+T10271,2025-02-01,C366,P002,Ceramic mug,Home,South,4,12,0.15,40.8,Wallet,Completed
+T10272,2025-12-15,C361,P002,Ceramic mug,Home,West,4,12,0.25,36.0,Wallet,Completed
+T10273,2025-08-21,C129,P001,Desk lamp,Home,West,3,28,0.15,71.4,Wallet,Completed
+T10274,01/12/2025,C396,P005,USB-C hub,Technology,North,7,58,0.05,385.7,Credit card,Completed
+T10275,2025-08-05,C130,P001,Desk lamp,Home,North,6,28,0.25,126.0,Credit card,Completed
+T10276,2025-01-17,C492,P008,Insulated bottle,Outdoors,South,5,32,0.1,144.0,Wallet,Completed
+T10277,2025-07-15,C438,P006,Wireless keyboard,Technology,,8,72,0.1,518.4,Debit card,Completed
+T10278,2025-03-02,C472,P006,Wireless keyboard,Technology,West,3,72,0.15,183.6,Debit card,Completed
+T10279,2025-01-12,C217,P001,Desk lamp,Home,West,5,28,0.1,126.0,Debit card,Completed
+T10280,2025-06-27,C471,P008,Insulated bottle,outdoors,South,3,32,0.05,91.2,Credit card,Returned
+T10281,2025-12-05,C134,P001,Desk lamp,Home,North,7,28,0.15,166.6,Credit card,Completed
+T10282,2025-08-17,C219,P001,Desk lamp,Home,North,1,28,0,28,Debit card,Completed
+T10283,2025-03-13,C495,P001,Desk lamp,Home,East,-5,28,0,140,Bank transfer,Completed
+T10284,2025-06-04,C240,P004,Standing desk,Office,South,3,430,0.25,967.5,Credit card,Completed
+T10285,2025-11-17,C276,P003,Notebook set,Office,West,7,18,0.15,107.1,Wallet,Completed
+T10286,2025-12-23,C194,P006,Wireless keyboard,Technology,South,7,72,0.1,453.6,Wallet,Completed
+T10287,04/26/2025,C129,P004,Standing desk,Office,South,5,430,0.25,1612.5,Wallet,Completed
+T10288,2025-10-13,C269,P007,Trail backpack,Outdoors,South,3,86,0.1,232.2,Credit card,Completed
+T10289,2025-07-09,C293,P008,Insulated bottle,Outdoors,South,2,32,0.15,54.4,Credit card,Completed
+T10290,2025-04-07,C270,P002,Ceramic mug,Home,South,4,12,0.1,43.2,Bank transfer,Completed
+T10291,2025-04-19,C486,P001,Desk lamp,Home,North,4,28,0.25,84.0,Wallet,Completed
+T10292,2025-12-23,C497,P004,Standing desk,Office,South,4,430,0.1,1548.0,Bank transfer,Completed
+T10293,2025-08-27,C354,P007,Trail backpack,Outdoors,East,6,86,0.05,490.2,Wallet,Completed
+T10294,2025-08-29,C123,P002,Ceramic mug,Home,East,6,12,0,72,Debit card,Completed
+T10295,2025-01-09,C200,P003,Notebook set,Office,West,5,18,0.15,76.5,Bank transfer,Completed
+T10296,2025-07-14,C350,P004,Standing desk,Office,East,4,430,0.1,1548.0,Wallet,Completed
+T10297,2025-03-28,C350,P008,Insulated bottle,Outdoors,South,6,32,0,192,Debit card,Completed
+T10298,2025-09-26,C311,P001,Desk lamp,Home,North,1,28,0,28,Debit card,Completed
+T10299,2025-02-04,C291,P004,Standing desk,Office,South,3,430,0,1290,Credit card,Completed
+T10300,12/04/2025,C310,P008,Insulated bottle,Outdoors,,8,32,0,256,Credit card,Completed
+T10301,2025-09-29,C457,P001,Desk lamp,Home,East,5,28,0.15,119.0,Wallet,Completed
+T10302,2025-02-24,C417,P003,Notebook set,Office,South,2,18,0.15,30.6,Bank transfer,Completed
+T10303,2025-05-17,C335,P006,Wireless keyboard,Technology,East,7,72,0,504,Debit card,Returned
+T10304,2025-06-03,C294,P004,Standing desk,Office,North,2,unknown,0.25,645.0,Wallet,Completed
+T10305,2025-01-29,C322,P008,Insulated bottle,Outdoors,South,1,32,0.25,24.0,Bank transfer,Completed
+T10306,2025-09-28,C454,P002,Ceramic mug,Home,South,1,12,0,12,Wallet,Returned
+T10307,2025-01-24,C388,P005,USB-C hub,Technology,East,2,58,0.25,87.0,Credit card,Returned
+T10308,2025-06-11,C464,P003,Notebook set,Office,South,1,18,0,18,Wallet,Completed
+T10309,2025-06-03,C299,P002,Ceramic mug,Home,South,3,12,0.15,30.6,Bank transfer,Completed
+T10310,2025-03-13,C323,P007,Trail backpack,Outdoors,East,2,86,0.15,146.2,Debit card,Completed
+T10311,2025-06-24,C330,P002,Ceramic mug,home,North,7,12,0.05,79.8,Wallet,Completed
+T10312,2025-07-02,C438,P004,Standing desk,Office,South,7,430,0.1,2709.0,Wallet,Completed
+T10313,11/13/2025,C178,P002,Ceramic mug,Home,North,5,12,0,60,Wallet,Completed
+T10314,2025-07-19,C257,P003,Notebook set,Office,North,6,18,0.05,102.6,Wallet,Completed
+T10315,2025-05-19,C329,P006,Wireless keyboard,Technology,North,2,72,0,144,Wallet,Completed
+T10316,2025-01-14,C266,P002,Ceramic mug,Home,North,2,12,0.05,22.8,Wallet,Completed
+T10317,2025-05-30,C386,P001,Desk lamp,Home,North,7,28,0.1,176.4,Debit card,Completed
+T10318,2025-12-17,C237,P003,Notebook set,Office,South,7,18,0,126,Wallet,Completed
+T10319,2025-02-02,C347,P003,Notebook set,Office,East,3,18,0.1,,Credit card,Completed
+T10320,2025-05-09,C200,P006,Wireless keyboard,Technology,West,4,72,0.25,216.0,Wallet,Completed
+T10321,2025-03-11,C417,P002,Ceramic mug,Home,West,5,12,0,60,Wallet,Completed
+T10322,2025-08-14,C408,P006,Wireless keyboard,Technology,South,6,72,0.1,388.8,Debit card,Completed
+T10323,2025-06-10,C455,P008,Insulated bottle,Outdoors,,3,32,0.1,86.4,Wallet,Completed
+T10324,2025-06-16,C388,P004,Standing desk,Office,West,7,430,0.05,2859.5,Debit card,Completed
+T10325,2025-12-16,C207,P003,Notebook set,Office,West,1,18,0.25,13.5,Wallet,Returned
+T10326,12/21/2025,C255,P005,USB-C hub,Technology,West,2,58,0.1,104.4,Debit card,Completed
+T10327,2025-12-04,C137,P005,USB-C hub,Technology,West,3,58,0.25,130.5,Wallet,Completed
+T10328,2025-10-26,C284,P008,Insulated bottle,Outdoors,West,7,32,0.15,190.4,Credit card,Completed
+T10329,2025-05-08,C430,P002,Ceramic mug,Home,North,6,12,0,72,Wallet,Completed
+T10330,2025-08-09,C361,P006,Wireless keyboard,Technology,North,-2,72,0,144,Debit card,Completed
+T10331,2025-07-11,C112,P008,Insulated bottle,Outdoors,South,7,32,0.1,201.6,Wallet,Completed
+T10332,2025-06-01,C473,P002,Ceramic mug,Home,North,7,12,0,84,Debit card,Completed
+T10333,2025-06-09,C278,P006,Wireless keyboard,Technology,South,6,72,0.1,388.8,Wallet,Completed
+T10334,2025-08-13,C463,P002,Ceramic mug,Home,North,8,12,0.05,91.2,Credit card,Completed
+T10335,2025-06-25,C479,P001,Desk lamp,Home,South,2,28,0.25,42.0,Debit card,Returned
+T10336,2025-10-10,C218,P003,Notebook set,Office,West,3,18,0.05,51.3,Wallet,Returned
+T10337,2025-04-06,C201,P003,Notebook set,Office,North,7,18,0.1,113.4,Wallet,Completed
+T10338,2025-07-19,C485,P007,Trail backpack,Outdoors,South,1,86,0.25,64.5,Credit card,Completed
+T10339,10/02/2025,C158,P002,Ceramic mug,Home,East,3,12,0.05,34.2,Bank transfer,Completed
+T10340,2025-09-28,C400,P008,Insulated bottle,Outdoors,West,6,32,0.15,163.2,Credit card,Completed
+T10341,2025-06-30,C461,P006,Wireless keyboard,Technology,South,8,72,0.15,489.6,Bank transfer,Completed
+T10342,2025-12-11,C159,P002,Ceramic mug,home,North,3,12,0.05,34.2,Debit card,Completed
+T10343,2025-12-22,C170,P006,Wireless keyboard,Technology,West,3,72,0.15,183.6,Wallet,Completed
+T10344,2025-04-06,C350,P007,Trail backpack,Outdoors,South,8,86,0.25,516.0,Bank transfer,Completed
+T10345,2025-04-06,C104,P003,Notebook set,Office,North,6,18,0.1,97.2,Wallet,Completed
+T10346,2025-04-10,C351,P003,Notebook set,Office,,7,18,0.15,107.1,Wallet,Completed
+T10347,2025-09-08,C212,P008,Insulated bottle,Outdoors,North,3,32,0,96,Bank transfer,Completed
+T10348,2025-05-21,C334,P001,Desk lamp,Home,East,4,28,0.15,95.2,Wallet,Completed
+T10349,2025-10-21,C487,P002,Ceramic mug,Home,East,2,12,0.05,22.8,Credit card,Completed
+T10350,2025-10-07,C434,P008,Insulated bottle,Outdoors,North,4,32,0.1,115.2,Debit card,Completed
+T10351,2025-01-17,C144,P005,USB-C hub,Technology,East,8,58,0.05,440.8,Wallet,Completed
+T10352,05/02/2025,C412,P002,Ceramic mug,Home,East,4,12,0.25,36.0,Wallet,Completed
+T10353,2025-11-12,C391,P003,Notebook set,Office,South,3,18,0,54,Bank transfer,Completed
+T10354,2025-11-02,C236,P005,USB-C hub,Technology,East,3,58,0.05,165.3,Credit card,Completed
+T10355,2025-07-30,C167,P003,Notebook set,Office,South,1,18,0.05,17.1,Debit card,Completed
+T10356,2025-12-31,C395,P003,Notebook set,Office,West,6,18,0,108,Bank transfer,Completed
+T10357,2025-07-12,C483,P007,Trail backpack,Outdoors,North,8,86,0,688,Bank transfer,Completed
+T10358,2025-08-21,C475,P006,Wireless keyboard,Technology,North,8,72,0.05,547.2,Credit card,Completed
+T10359,2025-11-22,C319,P008,Insulated bottle,Outdoors,West,6,32,0,192,Debit card,Completed
+T10360,2025-05-18,C166,P008,Insulated bottle,Outdoors,East,6,32,0.05,182.4,Wallet,Completed
+T10361,2025-12-16,C335,P006,Wireless keyboard,Technology,North,1,72,0,72,Credit card,Completed
+T10362,2025-03-22,C319,P002,Ceramic mug,Home,North,8,12,0.1,86.4,Debit card,Pending
+T10363,2025-11-29,C284,P003,Notebook set,Office,East,5,18,0,90,Bank transfer,Completed
+T10364,2025-07-10,C471,P002,Ceramic mug,Home,West,3,12,0,36,Debit card,Completed
+T10365,12/02/2025,C344,P007,Trail backpack,Outdoors,North,2,86,0.25,129.0,Credit card,Completed
+T10366,2025-10-31,C456,P003,Notebook set,Office,West,4,18,0.15,61.2,Bank transfer,Completed
+T10367,2025-08-05,C145,P002,Ceramic mug,Home,North,3,12,0.1,32.4,Credit card,Completed
+T10368,2025-06-10,C485,P002,Ceramic mug,Home,South,6,12,0.05,68.4,Debit card,Completed
+T10369,2025-02-05,C469,P003,Notebook set,Office,,1,18,0.15,15.3,Debit card,Completed
+T10370,2025-07-30,C171,P003,Notebook set,Office,North,8,18,0,144,Credit card,Returned
+T10371,2025-06-29,C430,P007,Trail backpack,Outdoors,South,7,86,0.05,571.9,Credit card,Completed
+T10372,2025-10-11,C437,P004,Standing desk,Office,North,5,430,0.25,,Bank transfer,Completed
+T10373,2025-09-23,C127,P004,Standing desk,office,West,4,430,0.25,1290.0,Debit card,Completed
+T10374,2025-07-17,C136,P008,Insulated bottle,Outdoors,West,2,32,0,64,Credit card,Completed
+T10375,2025-06-12,C449,P006,Wireless keyboard,Technology,West,3,72,0.1,194.4,Debit card,Completed
+T10376,2025-02-07,C210,P008,Insulated bottle,Outdoors,North,1,32,0.15,27.2,Credit card,Completed
+T10377,2025-07-23,C305,P001,Desk lamp,Home,West,-5,28,0.25,105.0,Credit card,Completed
+T10378,05/23/2025,C204,P003,Notebook set,Office,North,2,18,0.05,34.2,Debit card,Completed
+T10379,2025-07-20,C222,P006,Wireless keyboard,Technology,West,2,72,0.05,136.8,Credit card,Completed
+T10380,2025-02-14,C128,P004,Standing desk,Office,West,7,430,0,3010,Bank transfer,Completed
+T10381,2025-03-03,C183,P003,Notebook set,Office,South,1,18,0.25,13.5,Wallet,Completed
+T10382,2025-09-25,C499,P006,Wireless keyboard,Technology,East,5,72,0,34200,Bank transfer,Completed
+T10383,2025-01-16,C234,P002,Ceramic mug,Home,East,6,12,0.1,64.8,Credit card,Completed
+T10384,2025-08-22,C185,P008,Insulated bottle,Outdoors,West,6,32,0,192,Bank transfer,Completed
+T10385,2025-05-11,C360,P003,Notebook set,Office,North,2,18,0.15,30.6,Credit card,Completed
+T10386,2025-01-07,C176,P001,Desk lamp,Home,West,4,28,0,112,Debit card,Completed
+T10387,2025-10-11,C468,P001,Desk lamp,Home,East,7,28,0,196,Bank transfer,Completed
+T10388,2025-02-09,C364,P005,USB-C hub,Technology,North,6,58,0,348,Credit card,Completed
+T10389,2025-02-05,C383,P007,Trail backpack,Outdoors,East,8,86,0.05,653.6,Wallet,Completed
+T10390,2025-07-08,C224,P001,Desk lamp,Home,East,4,28,0.05,106.4,Wallet,Completed
+T10391,10/30/2025,C309,P006,Wireless keyboard,Technology,South,8,72,0,576,Credit card,Completed
+T10392,2025-10-05,C100,P004,Standing desk,Office,,6,430,0.25,1935.0,Wallet,Returned
+T10393,2025-02-23,C130,P005,USB-C hub,Technology,South,4,58,0.15,197.2,Debit card,Completed
+T10394,2025-02-17,C290,P005,USB-C hub,Technology,West,1,58,0,58,Wallet,Completed
+T10395,2025-10-25,C301,P002,Ceramic mug,Home,South,2,12,0.15,20.4,Credit card,Completed
+T10396,2025-08-11,C261,P001,Desk lamp,Home,East,3,28,0,84,Wallet,Completed
+T10397,2025-06-12,C203,P006,Wireless keyboard,Technology,South,8,72,0.05,547.2,Debit card,Completed
+T10398,2025-03-21,C308,P002,Ceramic mug,Home,West,2,12,0,24,Credit card,Completed
+T10399,2025-04-17,C161,P006,Wireless keyboard,Technology,West,8,72,0.05,547.2,Credit card,Completed
+T10400,2025-12-18,C267,P003,Notebook set,Office,North,5,18,0.25,67.5,Debit card,Completed
+T10401,2025-12-31,C446,P002,Ceramic mug,Home,West,4,12,0.05,45.6,Bank transfer,Completed
+T10402,2025-03-31,C381,P005,USB-C hub,Technology,West,1,58,0.1,52.2,Debit card,Completed
+T10403,2025-08-25,C499,P002,Ceramic mug,Home,North,2,12,0,24,Debit card,Completed
+T10404,04/12/2025,C232,P003,Notebook set,office,North,7,18,0.05,119.7,Credit card,Completed
+T10405,2025-02-03,C147,P001,Desk lamp,Home,West,4,unknown,0.25,84.0,Bank transfer,Completed
+T10406,2025-01-22,C321,P002,Ceramic mug,Home,South,8,12,0,96,Wallet,Returned
+T10407,2025-01-16,C209,P008,Insulated bottle,Outdoors,West,7,32,0.25,168.0,Debit card,Completed
+T10408,2025-05-24,C415,P005,USB-C hub,Technology,North,8,58,0,464,Debit card,Completed
+T10409,2025-09-13,C243,P005,USB-C hub,Technology,West,7,58,0.15,345.1,Wallet,Completed
+T10410,2025-08-03,C378,P003,Notebook set,Office,South,4,18,0.25,54.0,Credit card,Completed
+T10411,2025-07-03,C389,P007,Trail backpack,Outdoors,West,8,86,0.15,584.8,Bank transfer,Completed
+T10412,2025-05-19,C115,P007,Trail backpack,Outdoors,East,3,86,0,258,Bank transfer,Completed
+T10413,2025-08-30,C151,P001,Desk lamp,Home,South,6,28,0.15,142.8,Debit card,Pending
+T10414,2025-05-17,C188,P004,Standing desk,Office,West,1,430,0,430,Debit card,Completed
+T10415,2025-10-31,C114,P004,Standing desk,Office,,6,430,0.25,1935.0,Bank transfer,Returned
+T10416,2025-10-16,C119,P003,Notebook set,Office,East,4,18,0.1,64.8,Credit card,Completed
+T10417,04/30/2025,C414,P001,Desk lamp,Home,West,4,28,0,112,Debit card,Completed
+T10418,2025-06-24,C400,P003,Notebook set,Office,North,3,18,0.05,51.3,Debit card,Completed
+T10419,2025-09-27,C439,P002,Ceramic mug,Home,East,6,12,0,72,Wallet,Completed
+T10420,2025-06-22,C474,P002,Ceramic mug,Home,South,5,12,0.05,57.0,Wallet,Pending
+T10421,2025-11-29,C401,P008,Insulated bottle,Outdoors,East,6,32,0,192,Debit card,Completed
+T10422,2025-06-07,C459,P007,Trail backpack,Outdoors,South,5,86,0,430,Wallet,Completed
+T10423,2025-04-04,C153,P001,Desk lamp,Home,South,6,28,0.15,142.8,Wallet,Completed
+T10424,2025-06-19,C185,P003,Notebook set,Office,East,-2,18,0,36,Credit card,Pending
+T10425,2025-08-17,C134,P006,Wireless keyboard,Technology,South,1,72,0.05,,Bank transfer,Completed
+T10426,2025-02-25,C314,P005,USB-C hub,Technology,West,1,58,0,58,Debit card,Completed
+T10427,2025-09-10,C345,P007,Trail backpack,Outdoors,West,7,86,0.05,571.9,Debit card,Completed
+T10428,2025-08-20,C233,P003,Notebook set,Office,East,2,18,0,36,Credit card,Completed
+T10429,2025-06-25,C380,P002,Ceramic mug,Home,South,3,12,0.1,32.4,Credit card,Completed
+T10430,11/01/2025,C434,P006,Wireless keyboard,Technology,North,8,72,0.25,432.0,Debit card,Completed
+T10431,2025-03-22,C197,P007,Trail backpack,Outdoors,East,1,86,0,86,Wallet,Completed
+T10432,2025-12-05,C301,P005,USB-C hub,Technology,South,5,58,0.05,275.5,Wallet,Completed
+T10433,2025-01-28,C438,P003,Notebook set,Office,West,6,18,0,108,Wallet,Completed
+T10434,2025-02-19,C141,P004,Standing desk,Office,South,1,430,0,430,Wallet,Completed
+T10435,2025-06-07,C235,P002,Ceramic mug,home,West,7,12,0.1,75.6,Credit card,Returned
+T10436,2025-04-05,C122,P007,Trail backpack,Outdoors,East,6,86,0.1,464.4,Bank transfer,Completed
+T10437,2025-08-27,C177,P008,Insulated bottle,Outdoors,East,5,32,0,160,Credit card,Completed
+T10438,2025-12-09,C401,P002,Ceramic mug,Home,,6,12,0.15,61.2,Debit card,Pending
+T10439,2025-07-18,C220,P001,Desk lamp,Home,West,7,28,0.15,166.6,Wallet,Completed
+T10440,2025-02-10,C364,P005,USB-C hub,Technology,North,7,58,0.25,304.5,Debit card,Completed
+T10441,2025-08-18,C164,P002,Ceramic mug,Home,South,3,12,0,36,Credit card,Completed
+T10442,2025-02-10,C232,P007,Trail backpack,Outdoors,South,7,86,0,602,Bank transfer,Completed
+T10443,02/14/2025,C241,P002,Ceramic mug,Home,West,7,12,0.15,71.4,Wallet,Completed
+T10444,2025-12-25,C390,P001,Desk lamp,Home,West,7,28,0,196,Credit card,Completed
+T10445,2025-10-16,C235,P002,Ceramic mug,Home,East,2,12,0.05,22.8,Wallet,Completed
+T10446,2025-10-20,C173,P008,Insulated bottle,Outdoors,South,8,32,0,256,Wallet,Completed
+T10447,2025-07-22,C343,P001,Desk lamp,Home,South,6,28,0.25,126.0,Bank transfer,Completed
+T10448,2025-01-11,C351,P006,Wireless keyboard,Technology,East,6,72,0.05,410.4,Credit card,Completed
+T10449,2025-03-10,C264,P004,Standing desk,Office,West,5,430,0.25,1612.5,Bank transfer,Completed
+T10450,2025-11-06,C308,P007,Trail backpack,Outdoors,West,2,86,0,172,Wallet,Completed
+T10451,2025-01-29,C306,P006,Wireless keyboard,Technology,East,3,72,0,216,Debit card,Completed
+T10452,2025-03-30,C333,P001,Desk lamp,Home,North,4,28,0,112,Credit card,Completed
+T10453,2025-12-27,C358,P006,Wireless keyboard,Technology,East,4,72,0.05,273.6,Wallet,Completed
+T10454,2025-12-15,C328,P002,Ceramic mug,Home,East,1,12,0,12,Debit card,Completed
+T10455,2025-10-28,C232,P008,Insulated bottle,Outdoors,South,6,32,0.05,182.4,Credit card,Completed
+T10456,01/15/2025,C499,P005,USB-C hub,Technology,South,7,58,0,406,Debit card,Completed
+T10457,2025-11-28,C309,P004,Standing desk,Office,South,4,430,0.25,1290.0,Credit card,Completed
+T10458,2025-08-31,C104,P001,Desk lamp,Home,South,3,28,0.25,63.0,Debit card,Completed
+T10459,2025-11-08,C292,P005,USB-C hub,Technology,East,5,58,0.25,217.5,Bank transfer,Completed
+T10460,2025-05-10,C419,P008,Insulated bottle,Outdoors,East,4,32,0.1,115.2,Wallet,Completed
+T10461,2025-01-04,C155,P002,Ceramic mug,Home,,6,12,0.15,61.2,Wallet,Completed
+T10462,2025-06-22,C233,P002,Ceramic mug,Home,East,5,12,0.25,45.0,Bank transfer,Completed
+T10463,2025-03-18,C448,P004,Standing desk,Office,West,4,430,0,1720,Debit card,Completed
+T10464,2025-12-02,C307,P001,Desk lamp,Home,East,8,28,0.05,212.8,Wallet,Returned
+T10465,2025-10-26,C426,P001,Desk lamp,Home,South,4,28,0.05,106.4,Wallet,Completed
+T10466,2025-09-17,C341,P006,Wireless keyboard,technology,South,5,72,0,360,Debit card,Completed
+T10467,2025-10-14,C213,P005,USB-C hub,Technology,East,3,58,0.25,130.5,Bank transfer,Completed
+T10468,2025-06-07,C250,P004,Standing desk,Office,East,7,430,0.05,2859.5,Wallet,Completed
+T10469,08/29/2025,C199,P002,Ceramic mug,Home,North,1,12,0.25,9.0,Credit card,Completed
+T10470,2025-09-29,C177,P007,Trail backpack,Outdoors,North,5,86,0.1,387.0,Debit card,Completed
+T10471,2025-06-25,C466,P004,Standing desk,Office,West,-7,430,0.15,2558.5,Debit card,Completed
+T10472,2025-09-07,C129,P002,Ceramic mug,Home,South,6,12,0.25,54.0,Credit card,Completed
+T10473,2025-05-21,C490,P008,Insulated bottle,Outdoors,South,4,32,0,128,Credit card,Completed
+T10474,2025-11-11,C344,P003,Notebook set,Office,West,7,18,0.25,94.5,Wallet,Completed
+T10475,2025-01-20,C264,P001,Desk lamp,Home,East,4,28,0.25,84.0,Debit card,Returned
+T10476,2025-12-13,C276,P001,Desk lamp,Home,South,1,28,0.25,21.0,Bank transfer,Completed
+T10477,2025-02-22,C123,P003,Notebook set,Office,East,7,18,0.15,107.1,Bank transfer,Completed
+T10478,2025-08-22,C350,P005,USB-C hub,Technology,South,6,58,0.1,,Bank transfer,Completed
+T10479,2025-03-26,C167,P004,Standing desk,Office,South,7,430,0,3010,Debit card,Completed
+T10480,2025-10-29,C119,P001,Desk lamp,Home,East,3,28,0,84,Wallet,Completed
+T10481,2025-10-01,C434,P005,USB-C hub,Technology,North,1,58,0.15,49.3,Credit card,Completed
+T10482,12/20/2025,C380,P001,Desk lamp,Home,West,2,28,0.1,50.4,Bank transfer,Completed
+T10483,2025-12-26,C438,P008,Insulated bottle,Outdoors,North,3,32,0,96,Credit card,Completed
+T10484,2025-11-15,C416,P005,USB-C hub,Technology,,3,58,0.1,156.6,Credit card,Completed
+T10485,2025-02-28,C498,P005,USB-C hub,Technology,South,2,58,0.1,104.4,Bank transfer,Completed
+T10486,2025-07-03,C354,P004,Standing desk,Office,South,7,430,0.05,2859.5,Debit card,Completed
+T10487,2025-06-19,C156,P008,Insulated bottle,Outdoors,North,4,32,0,128,Wallet,Completed
+T10488,2025-02-16,C429,P003,Notebook set,Office,North,2,18,0.25,27.0,Debit card,Returned
+T10489,2025-06-01,C189,P008,Insulated bottle,Outdoors,North,5,32,0.1,144.0,Credit card,Completed
+T10490,2025-07-04,C488,P005,USB-C hub,Technology,North,6,58,0.1,313.2,Credit card,Completed
+T10491,2025-03-12,C418,P001,Desk lamp,Home,East,3,28,0.05,79.8,Bank transfer,Returned
+T10492,2025-07-10,C333,P002,Ceramic mug,Home,North,6,12,0,72,Bank transfer,Completed
+T10493,2025-12-20,C456,P007,Trail backpack,Outdoors,South,8,86,0.1,619.2,Credit card,Completed
+T10494,2025-02-23,C447,P003,Notebook set,Office,West,7,18,0.15,107.1,Wallet,Completed
+T10495,11/09/2025,C472,P003,Notebook set,Office,North,7,18,0.05,119.7,Debit card,Completed
+T10496,2025-09-07,C233,P008,Insulated bottle,Outdoors,West,2,32,0.1,57.6,Bank transfer,Completed
+T10497,2025-12-27,C452,P001,Desk lamp,home,East,4,28,0.25,84.0,Credit card,Completed
+T10498,2025-12-05,C428,P007,Trail backpack,Outdoors,East,4,86,0.1,309.6,Wallet,Completed
+T10499,2025-10-13,C340,P003,Notebook set,Office,South,1,18,0,18,Wallet,Completed
+T10500,2025-02-08,C242,P003,Notebook set,Office,South,8,18,0.05,136.8,Credit card,Completed
+T10501,2025-10-09,C327,P004,Standing desk,Office,South,7,430,0.1,2709.0,Wallet,Completed
+T10502,2025-09-13,C481,P002,Ceramic mug,Home,North,8,12,0.05,91.2,Credit card,Pending
+T10503,2025-07-26,C409,P002,Ceramic mug,Home,North,7,12,0,84,Bank transfer,Completed
+T10504,2025-12-02,C214,P004,Standing desk,Office,East,8,430,0.05,3268.0,Wallet,Completed
+T10505,2025-10-14,C158,P006,Wireless keyboard,Technology,East,8,72,0.25,432.0,Credit card,Completed
+T10506,2025-01-02,C291,P004,Standing desk,Office,East,6,unknown,0.05,2451.0,Credit card,Completed
+T10507,2025-03-26,C412,P001,Desk lamp,Home,,8,28,0,224,Debit card,Completed
+T10508,03/03/2025,C197,P004,Standing desk,Office,West,7,430,0,3010,Bank transfer,Completed
+T10509,2025-08-01,C330,P002,Ceramic mug,Home,North,1,12,0.25,855.0,Wallet,Completed
+T10510,2025-09-13,C321,P003,Notebook set,Office,North,1,18,0.15,15.3,Wallet,Completed
+T10511,2025-12-21,C436,P003,Notebook set,Office,South,3,18,0.25,40.5,Bank transfer,Completed
+T10512,2025-08-03,C250,P007,Trail backpack,Outdoors,West,4,86,0.05,326.8,Wallet,Pending
+T10513,2025-03-12,C380,P003,Notebook set,Office,East,7,18,0.15,107.1,Bank transfer,Completed
+T10514,2025-04-13,C444,P004,Standing desk,Office,East,4,430,0.15,1462.0,Debit card,Completed
+T10515,2025-09-15,C387,P003,Notebook set,Office,North,6,18,0.25,81.0,Wallet,Completed
+T10516,2025-12-12,C112,P007,Trail backpack,Outdoors,North,5,86,0.1,387.0,Wallet,Completed
+T10517,2025-01-28,C182,P003,Notebook set,Office,East,1,18,0,18,Bank transfer,Completed
+T10518,2025-03-16,C377,P005,USB-C hub,Technology,East,-1,58,0.25,43.5,Credit card,Completed
+T10519,2025-08-20,C387,P006,Wireless keyboard,Technology,South,2,72,0.15,122.4,Wallet,Completed
+T10520,2025-09-19,C298,P004,Standing desk,Office,North,5,430,0.25,1612.5,Wallet,Returned
+T10521,10/10/2025,C499,P006,Wireless keyboard,Technology,East,1,72,0,72,Wallet,Completed
+T10522,2025-11-21,C199,P004,Standing desk,Office,South,6,430,0.15,2193.0,Bank transfer,Completed
+T10523,2025-04-01,C161,P008,Insulated bottle,Outdoors,South,2,32,0,64,Wallet,Completed
+T10524,2025-08-08,C399,P001,Desk lamp,Home,East,5,28,0.15,119.0,Bank transfer,Completed
+T10525,2025-06-19,C265,P001,Desk lamp,Home,South,8,28,0.25,168.0,Credit card,Completed
+T10526,2025-09-09,C194,P005,USB-C hub,Technology,East,6,58,0,348,Credit card,Completed
+T10527,2025-08-01,C209,P003,Notebook set,Office,East,7,18,0,126,Bank transfer,Completed
+T10528,2025-07-04,C485,P006,Wireless keyboard,technology,West,5,72,0,360,Credit card,Pending
+T10529,2025-12-09,C414,P002,Ceramic mug,Home,South,6,12,0.1,64.8,Debit card,Returned
+T10530,2025-12-16,C376,P001,Desk lamp,Home,,6,28,0.1,151.2,Bank transfer,Completed
+T10531,2025-09-22,C251,P001,Desk lamp,Home,West,6,28,0.15,,Debit card,Completed
+T10532,2025-09-21,C495,P006,Wireless keyboard,Technology,South,2,72,0,144,Credit card,Pending
+T10533,2025-04-18,C205,P002,Ceramic mug,Home,West,4,12,0.25,36.0,Wallet,Completed
+T10534,12/18/2025,C119,P002,Ceramic mug,Home,West,3,12,0,36,Credit card,Completed
+T10535,2025-01-28,C216,P002,Ceramic mug,Home,North,3,12,0.05,34.2,Bank transfer,Completed
+T10536,2025-07-18,C108,P007,Trail backpack,Outdoors,West,8,86,0.25,516.0,Wallet,Completed
+T10537,2025-10-01,C399,P002,Ceramic mug,Home,North,1,12,0.25,9.0,Credit card,Completed
+T10538,2025-07-03,C244,P002,Ceramic mug,Home,East,2,12,0.05,22.8,Wallet,Completed
+T10539,2025-07-22,C169,P007,Trail backpack,Outdoors,South,1,86,0.1,77.4,Wallet,Completed
+T10540,2025-11-21,C105,P005,USB-C hub,Technology,East,3,58,0.05,165.3,Debit card,Returned
+T10541,2025-01-22,C143,P002,Ceramic mug,Home,West,1,12,0.15,10.2,Bank transfer,Completed
+T10542,2025-06-26,C213,P004,Standing desk,Office,South,4,430,0.1,1548.0,Bank transfer,Completed
+T10543,2025-02-28,C381,P004,Standing desk,Office,North,3,430,0.25,967.5,Wallet,Completed
+T10544,2025-05-29,C397,P002,Ceramic mug,Home,North,2,12,0.05,22.8,Wallet,Completed
+T10545,2025-07-02,C417,P006,Wireless keyboard,Technology,South,3,72,0.25,162.0,Credit card,Completed
+T10546,2025-06-12,C256,P004,Standing desk,Office,East,8,430,0.1,3096.0,Debit card,Completed
+T10547,06/11/2025,C213,P006,Wireless keyboard,Technology,North,7,72,0,504,Wallet,Completed
+T10548,2025-07-04,C336,P005,USB-C hub,Technology,East,3,58,0.25,130.5,Wallet,Completed
+T10549,2025-06-06,C410,P006,Wireless keyboard,Technology,North,8,72,0.15,489.6,Credit card,Completed
+T10550,2025-03-13,C109,P005,USB-C hub,Technology,North,4,58,0.05,220.4,Credit card,Completed
+T10551,2025-10-30,C376,P007,Trail backpack,Outdoors,East,4,86,0,344,Wallet,Completed
+T10552,2025-07-07,C356,P003,Notebook set,Office,East,7,18,0,126,Credit card,Completed
+T10553,2025-07-06,C414,P007,Trail backpack,Outdoors,,1,86,0.25,64.5,Debit card,Completed
+T10554,2025-08-17,C347,P003,Notebook set,Office,South,3,18,0,54,Bank transfer,Completed
+T10555,2025-04-23,C219,P001,Desk lamp,Home,North,8,28,0,224,Credit card,Completed
+T10556,2025-09-23,C123,P004,Standing desk,Office,West,6,430,0.1,2322.0,Credit card,Returned
+T10557,2025-02-22,C391,P006,Wireless keyboard,Technology,East,5,72,0.25,270.0,Debit card,Completed
+T10558,2025-12-01,C292,P007,Trail backpack,Outdoors,North,7,86,0.05,571.9,Debit card,Completed
+T10559,2025-06-30,C103,P007,Trail backpack,outdoors,West,6,86,0.1,464.4,Debit card,Completed
+T10560,03/26/2025,C195,P008,Insulated bottle,Outdoors,East,4,32,0,128,Debit card,Completed
+T10561,2025-11-05,C269,P006,Wireless keyboard,Technology,South,2,72,0.25,108.0,Credit card,Completed
+T10562,2025-12-12,C431,P008,Insulated bottle,Outdoors,South,8,32,0.1,230.4,Wallet,Completed
+T10563,2025-05-05,C362,P001,Desk lamp,Home,South,1,28,0,28,Credit card,Completed
+T10564,2025-01-29,C307,P003,Notebook set,Office,South,3,18,0.05,51.3,Credit card,Completed
+T10565,2025-02-13,C187,P005,USB-C hub,Technology,West,-4,58,0.1,208.8,Debit card,Completed
+T10566,2025-11-04,C361,P007,Trail backpack,Outdoors,South,3,86,0.15,219.3,Bank transfer,Completed
+T10567,2025-12-18,C297,P003,Notebook set,Office,North,6,18,0.1,97.2,Debit card,Completed
+T10568,2025-01-09,C410,P002,Ceramic mug,Home,West,4,12,0.15,40.8,Credit card,Completed
+T10569,2025-09-01,C437,P003,Notebook set,Office,North,1,18,0.15,15.3,Debit card,Completed
+T10570,2025-12-14,C122,P001,Desk lamp,Home,West,7,28,0.15,166.6,Wallet,Completed
+T10571,2025-09-04,C230,P004,Standing desk,Office,North,7,430,0.05,2859.5,Wallet,Completed
+T10572,2025-02-12,C102,P004,Standing desk,Office,West,5,430,0.15,1827.5,Credit card,Completed
+T10573,09/24/2025,C261,P002,Ceramic mug,Home,South,1,12,0.1,10.8,Wallet,Completed
+T10574,2025-02-24,C374,P006,Wireless keyboard,Technology,East,3,72,0.1,194.4,Wallet,Completed
+T10575,2025-11-10,C311,P006,Wireless keyboard,Technology,West,5,72,0.25,270.0,Wallet,Completed
+T10576,2025-07-09,C496,P003,Notebook set,Office,,8,18,0.05,136.8,Wallet,Completed
+T10577,2025-12-04,C458,P003,Notebook set,Office,South,2,18,0.25,27.0,Debit card,Completed
+T10578,2025-04-20,C425,P002,Ceramic mug,Home,North,7,12,0.05,79.8,Credit card,Completed
+T10579,2025-03-16,C234,P002,Ceramic mug,Home,West,8,12,0.15,81.6,Debit card,Completed
+T10580,2025-02-10,C305,P006,Wireless keyboard,Technology,West,1,72,0.25,54.0,Bank transfer,Returned
+T10581,2025-03-31,C436,P001,Desk lamp,Home,North,8,28,0.1,201.6,Bank transfer,Completed
+T10582,2025-01-18,C284,P004,Standing desk,Office,South,4,430,0.15,1462.0,Debit card,Completed
+T10583,2025-03-22,C302,P001,Desk lamp,Home,West,2,28,0.05,53.2,Wallet,Completed
+T10584,2025-09-23,C381,P004,Standing desk,Office,North,1,430,0.25,,Bank transfer,Returned
+T10585,2025-06-27,C306,P006,Wireless keyboard,Technology,South,5,72,0,360,Credit card,Completed
+T10586,03/31/2025,C357,P005,USB-C hub,Technology,North,7,58,0.15,345.1,Bank transfer,Completed
+T10587,2025-03-01,C293,P006,Wireless keyboard,Technology,East,5,72,0.15,306.0,Wallet,Completed
+T10588,2025-06-23,C114,P004,Standing desk,Office,West,8,430,0.25,2580.0,Wallet,Returned
+T10589,2025-05-13,C217,P002,Ceramic mug,Home,South,2,12,0.1,21.6,Bank transfer,Completed
+T10590,2025-06-30,C147,P007,Trail backpack,outdoors,East,1,86,0.25,64.5,Wallet,Completed
+T10591,2025-02-08,C393,P006,Wireless keyboard,Technology,East,3,72,0.1,194.4,Bank transfer,Completed
+T10592,2025-12-16,C223,P003,Notebook set,Office,South,4,18,0.1,64.8,Bank transfer,Completed
+T10593,2025-04-28,C154,P004,Standing desk,Office,East,4,430,0,1720,Credit card,Completed
+T10594,2025-12-13,C377,P002,Ceramic mug,Home,North,8,12,0.15,81.6,Credit card,Completed
+T10595,2025-07-10,C491,P008,Insulated bottle,Outdoors,East,6,32,0.1,172.8,Bank transfer,Completed
+T10596,2025-04-24,C376,P007,Trail backpack,Outdoors,West,3,86,0,258,Credit card,Completed
+T10597,2025-07-21,C335,P006,Wireless keyboard,Technology,North,3,72,0.1,194.4,Bank transfer,Completed
+T10598,2025-01-07,C413,P001,Desk lamp,Home,North,4,28,0.1,100.8,Bank transfer,Completed
+T10599,10/08/2025,C413,P003,Notebook set,Office,,5,18,0,90,Bank transfer,Completed
+T10600,2025-04-05,C485,P006,Wireless keyboard,Technology,South,8,72,0.1,518.4,Bank transfer,Completed
+T10601,2025-07-25,C394,P006,Wireless keyboard,Technology,South,5,72,0.1,324.0,Debit card,Completed
+T10602,2025-05-19,C200,P002,Ceramic mug,Home,West,4,12,0.15,40.8,Debit card,Completed
+T10603,2025-08-31,C422,P003,Notebook set,Office,West,1,18,0,18,Bank transfer,Completed
+T10604,2025-06-03,C453,P008,Insulated bottle,Outdoors,North,5,32,0.15,136.0,Debit card,Completed
+T10605,2025-04-21,C271,P001,Desk lamp,Home,North,5,28,0.1,126.0,Bank transfer,Completed
+T10606,2025-07-04,C279,P006,Wireless keyboard,Technology,North,5,72,0.05,342.0,Debit card,Completed
+T10607,2025-05-26,C328,P003,Notebook set,Office,West,6,unknown,0.05,102.6,Credit card,Completed
+T10608,2025-11-11,C427,P007,Trail backpack,Outdoors,South,5,86,0.1,387.0,Bank transfer,Completed
+T10609,2025-11-20,C216,P007,Trail backpack,Outdoors,North,7,86,0,602,Bank transfer,Completed
+T10610,2025-12-01,C302,P006,Wireless keyboard,Technology,East,5,72,0.25,270.0,Bank transfer,Completed
+T10611,2025-07-05,C111,P008,Insulated bottle,Outdoors,South,8,32,0.1,230.4,Debit card,Completed
+T10612,12/05/2025,C303,P004,Standing desk,Office,North,-5,430,0.25,1612.5,Credit card,Completed
+T10613,2025-02-02,C303,P002,Ceramic mug,Home,North,8,12,0.15,81.6,Credit card,Completed
+T10614,2025-05-15,C226,P002,Ceramic mug,Home,West,3,12,0,36,Bank transfer,Completed
+T10615,2025-11-17,C439,P008,Insulated bottle,Outdoors,South,3,32,0,96,Bank transfer,Completed
+T10616,2025-09-01,C169,P006,Wireless keyboard,Technology,East,8,72,0.15,489.6,Debit card,Completed
+T10617,2025-11-20,C346,P008,Insulated bottle,Outdoors,East,7,32,0.15,190.4,Debit card,Returned
+T10618,2025-08-15,C255,P002,Ceramic mug,Home,West,5,12,0.05,57.0,Credit card,Completed
+T10619,2025-09-25,C104,P001,Desk lamp,Home,East,3,28,0.05,79.8,Wallet,Completed
+T10620,2025-06-03,C103,P008,Insulated bottle,Outdoors,East,1,32,0.1,28.8,Bank transfer,Completed
+T10621,2025-07-30,C477,P004,Standing desk,office,South,7,430,0.1,2709.0,Wallet,Completed
+T10622,2025-04-23,C364,P007,Trail backpack,Outdoors,,5,86,0,430,Bank transfer,Completed
+T10623,2025-11-29,C193,P005,USB-C hub,Technology,South,5,58,0.1,261.0,Debit card,Completed
+T10624,2025-02-26,C418,P005,USB-C hub,Technology,West,8,58,0.15,394.4,Wallet,Completed
+T10625,06/14/2025,C111,P004,Standing desk,Office,North,1,430,0,430,Debit card,Pending
+T10626,2025-05-25,C219,P002,Ceramic mug,Home,West,5,12,0,60,Credit card,Completed
+T10627,2025-01-08,C355,P003,Notebook set,Office,East,8,18,0,144,Bank transfer,Completed
+T10628,2025-12-23,C174,P008,Insulated bottle,Outdoors,North,1,32,0.05,30.4,Credit card,Completed
+T10629,2025-07-20,C228,P005,USB-C hub,Technology,West,2,58,0.15,98.6,Wallet,Completed
+T10630,2025-03-04,C117,P001,Desk lamp,Home,West,4,28,0.1,100.8,Debit card,Completed
+T10631,2025-02-18,C259,P008,Insulated bottle,Outdoors,West,4,32,0.1,115.2,Bank transfer,Completed
+T10632,2025-11-19,C426,P003,Notebook set,Office,North,1,18,0.25,13.5,Bank transfer,Completed
+T10633,2025-07-04,C220,P004,Standing desk,Office,South,1,430,0.25,322.5,Wallet,Pending
+T10634,2025-01-08,C224,P006,Wireless keyboard,Technology,North,3,72,0.05,205.2,Credit card,Completed
+T10635,2025-10-25,C145,P001,Desk lamp,Home,South,8,28,0.25,168.0,Debit card,Completed
+T10636,2025-09-13,C488,P003,Notebook set,Office,East,2,18,0.25,2565.0,Credit card,Returned
+T10637,2025-07-02,C219,P001,Desk lamp,Home,North,3,28,0.25,,Bank transfer,Completed
+T10638,08/13/2025,C168,P006,Wireless keyboard,Technology,West,4,72,0,288,Bank transfer,Completed
+T10639,2025-09-06,C350,P001,Desk lamp,Home,East,8,28,0.15,190.4,Debit card,Completed
+T10640,2025-10-06,C406,P003,Notebook set,Office,West,6,18,0.05,102.6,Debit card,Completed
+T10641,2025-09-29,C377,P002,Ceramic mug,Home,East,3,12,0.1,32.4,Bank transfer,Completed
+T10642,2025-01-01,C417,P008,Insulated bottle,Outdoors,South,7,32,0.25,168.0,Bank transfer,Completed
+T10643,2025-06-14,C449,P004,Standing desk,Office,West,2,430,0.25,645.0,Wallet,Completed
+T10644,2025-11-10,C156,P003,Notebook set,Office,West,5,18,0.05,85.5,Credit card,Completed
+T10645,2025-01-23,C348,P002,Ceramic mug,Home,,3,12,0,36,Debit card,Completed
+T10646,2025-01-17,C459,P002,Ceramic mug,Home,West,7,12,0.25,63.0,Bank transfer,Completed
+T10647,2025-07-07,C206,P001,Desk lamp,Home,North,4,28,0.15,95.2,Wallet,Completed
+T10648,2025-08-28,C462,P002,Ceramic mug,Home,West,1,12,0.05,11.4,Credit card,Completed
+T10649,2025-09-28,C139,P005,USB-C hub,Technology,North,1,58,0.25,43.5,Debit card,Completed
+T10650,2025-02-21,C369,P002,Ceramic mug,Home,West,4,12,0.15,40.8,Debit card,Completed
+T10651,10/13/2025,C395,P003,Notebook set,Office,North,7,18,0.25,94.5,Bank transfer,Completed
+T10652,2025-12-26,C381,P008,Insulated bottle,outdoors,South,7,32,0,224,Wallet,Completed
+T10653,2025-12-03,C261,P006,Wireless keyboard,Technology,West,3,72,0.15,183.6,Bank transfer,Returned
+T10654,2025-07-31,C388,P006,Wireless keyboard,Technology,East,7,72,0.25,378.0,Debit card,Completed
+T10655,2025-10-09,C303,P007,Trail backpack,Outdoors,West,5,86,0.05,408.5,Credit card,Completed
+T10656,2025-05-26,C254,P001,Desk lamp,Home,South,1,28,0.15,23.8,Credit card,Pending
+T10657,2025-04-24,C453,P005,USB-C hub,Technology,North,4,58,0.05,220.4,Bank transfer,Completed
+T10658,2025-02-18,C235,P003,Notebook set,Office,East,1,18,0.1,16.2,Bank transfer,Completed
+T10659,2025-04-30,C391,P004,Standing desk,Office,North,-5,430,0.05,2042.5,Debit card,Completed
+T10660,2025-06-16,C453,P002,Ceramic mug,Home,West,8,12,0,96,Credit card,Completed
+T10661,2025-01-20,C271,P005,USB-C hub,Technology,North,7,58,0,406,Bank transfer,Returned
+T10662,2025-08-02,C423,P007,Trail backpack,Outdoors,North,2,86,0,172,Wallet,Completed
+T10663,2025-06-06,C457,P001,Desk lamp,Home,South,1,28,0.05,26.6,Debit card,Completed
+T10664,01/26/2025,C248,P003,Notebook set,Office,North,7,18,0.1,113.4,Wallet,Completed
+T10665,2025-03-09,C125,P003,Notebook set,Office,West,6,18,0,108,Wallet,Completed
+T10666,2025-02-13,C166,P005,USB-C hub,Technology,West,7,58,0.15,345.1,Debit card,Completed
+T10667,2025-10-14,C200,P008,Insulated bottle,Outdoors,West,4,32,0.1,115.2,Debit card,Completed
+T10668,2025-02-06,C394,P004,Standing desk,Office,,5,430,0.1,1935.0,Credit card,Completed
+T10669,2025-12-10,C264,P002,Ceramic mug,Home,East,7,12,0.1,75.6,Bank transfer,Completed
+T10670,2025-06-06,C325,P001,Desk lamp,Home,West,3,28,0.05,79.8,Credit card,Completed
+T10671,2025-04-13,C127,P004,Standing desk,Office,North,6,430,0,2580,Debit card,Completed
+T10672,2025-05-28,C341,P003,Notebook set,Office,North,1,18,0.05,17.1,Credit card,Completed
+T10673,2025-04-18,C418,P006,Wireless keyboard,Technology,East,4,72,0,288,Debit card,Completed
+T10674,2025-07-12,C202,P001,Desk lamp,Home,South,1,28,0.05,26.6,Bank transfer,Completed
+T10675,2025-08-27,C439,P001,Desk lamp,Home,West,1,28,0,28,Bank transfer,Completed
+T10676,2025-01-10,C294,P002,Ceramic mug,Home,West,5,12,0.25,45.0,Credit card,Completed
+T10677,09/06/2025,C334,P006,Wireless keyboard,Technology,South,2,72,0,144,Credit card,Completed
+T10678,2025-05-07,C180,P001,Desk lamp,Home,West,5,28,0.05,133.0,Credit card,Completed
+T10679,2025-12-17,C356,P006,Wireless keyboard,Technology,East,6,72,0.05,410.4,Bank transfer,Completed
+T10680,2025-11-17,C243,P001,Desk lamp,Home,North,5,28,0.1,126.0,Debit card,Returned
+T10681,2025-06-24,C295,P003,Notebook set,Office,South,7,18,0.25,94.5,Debit card,Completed
+T10682,2025-05-04,C268,P007,Trail backpack,Outdoors,East,3,86,0.1,232.2,Wallet,Returned
+T10683,2025-04-16,C258,P003,Notebook set,office,South,3,18,0.15,45.9,Debit card,Completed
+T10684,2025-03-16,C468,P007,Trail backpack,Outdoors,North,3,86,0.05,245.1,Credit card,Completed
+T10685,2025-06-12,C311,P003,Notebook set,Office,North,3,18,0.25,40.5,Wallet,Completed
+T10686,2025-08-15,C194,P005,USB-C hub,Technology,South,5,58,0,290,Credit card,Completed
+T10687,2025-11-07,C113,P005,USB-C hub,Technology,South,4,58,0.15,197.2,Bank transfer,Completed
+T10688,2025-12-19,C291,P002,Ceramic mug,Home,West,8,12,0,96,Debit card,Completed
+T10689,2025-09-09,C116,P007,Trail backpack,Outdoors,South,8,86,0,688,Wallet,Completed
+T10690,05/19/2025,C133,P001,Desk lamp,Home,South,7,28,0,,Debit card,Completed
+T10691,2025-11-12,C226,P008,Insulated bottle,Outdoors,,8,32,0.25,192.0,Wallet,Completed
+T10692,2025-01-22,C480,P007,Trail backpack,Outdoors,East,7,86,0.25,451.5,Credit card,Completed
+T10693,2025-08-20,C302,P002,Ceramic mug,Home,South,8,12,0,96,Credit card,Completed
+T10694,2025-09-22,C255,P007,Trail backpack,Outdoors,East,1,86,0,86,Bank transfer,Completed
+T10695,2025-03-27,C172,P008,Insulated bottle,Outdoors,North,7,32,0.05,212.8,Wallet,Completed
+T10696,2025-02-16,C265,P008,Insulated bottle,Outdoors,South,2,32,0,64,Wallet,Completed
+T10697,2025-04-02,C146,P001,Desk lamp,Home,South,8,28,0.15,190.4,Bank transfer,Completed
+T10698,2025-12-21,C461,P006,Wireless keyboard,Technology,North,3,72,0.25,162.0,Wallet,Completed
+T10699,2025-02-13,C294,P006,Wireless keyboard,Technology,South,7,72,0.25,378.0,Credit card,Completed
+T10700,2025-06-21,C464,P003,Notebook set,Office,South,3,18,0,54,Credit card,Completed
+T10701,2025-06-07,C192,P007,Trail backpack,Outdoors,West,5,86,0.25,322.5,Credit card,Completed
+T10702,2025-04-14,C354,P003,Notebook set,Office,East,1,18,0.15,15.3,Wallet,Completed
+T10703,11/08/2025,C343,P001,Desk lamp,Home,South,8,28,0,224,Wallet,Completed
+T10704,2025-08-15,C380,P007,Trail backpack,Outdoors,North,2,86,0.15,146.2,Bank transfer,Completed
+T10705,2025-01-26,C118,P004,Standing desk,Office,North,3,430,0,1290,Debit card,Completed
+T10706,2025-12-08,C313,P001,Desk lamp,Home,North,-5,28,0.05,133.0,Debit card,Completed
+T10707,2025-12-11,C483,P003,Notebook set,Office,South,5,18,0.15,76.5,Bank transfer,Pending
+T10708,2025-02-17,C134,P001,Desk lamp,Home,East,5,unknown,0.05,133.0,Wallet,Returned
+T10709,2025-05-30,C240,P002,Ceramic mug,Home,North,8,12,0,96,Bank transfer,Completed
+T10710,2025-09-26,C155,P007,Trail backpack,Outdoors,South,4,86,0.25,258.0,Credit card,Completed
+T10711,2025-12-19,C394,P008,Insulated bottle,Outdoors,East,5,32,0.1,144.0,Bank transfer,Completed
+T10712,2025-11-11,C192,P003,Notebook set,Office,West,8,18,0.15,122.4,Debit card,Completed
+T10713,2025-04-10,C160,P005,USB-C hub,Technology,North,1,58,0,58,Debit card,Completed
+T10714,2025-07-31,C426,P007,Trail backpack,outdoors,,1,86,0.05,81.7,Debit card,Completed
+T10715,2025-11-24,C134,P001,Desk lamp,Home,East,4,28,0.25,84.0,Bank transfer,Completed
+T10716,09/17/2025,C274,P005,USB-C hub,Technology,North,6,58,0,348,Wallet,Completed
+T10717,2025-03-31,C345,P001,Desk lamp,Home,East,4,28,0.05,106.4,Wallet,Returned
+T10718,2025-11-27,C374,P001,Desk lamp,Home,South,3,28,0.1,75.6,Bank transfer,Completed
+T10719,2025-07-31,C447,P008,Insulated bottle,Outdoors,East,1,32,0.15,27.2,Bank transfer,Completed
+T10720,2025-04-17,C243,P001,Desk lamp,Home,North,6,28,0.05,159.6,Credit card,Pending
+T10721,2025-07-12,C159,P006,Wireless keyboard,Technology,West,3,72,0.15,183.6,Bank transfer,Completed
+T10722,2025-12-30,C221,P006,Wireless keyboard,Technology,West,1,72,0.05,68.4,Bank transfer,Completed
+T10723,2025-06-04,C291,P008,Insulated bottle,Outdoors,East,4,32,0.15,108.8,Credit card,Completed
+T10724,2025-02-17,C356,P004,Standing desk,Office,North,8,430,0.15,2924.0,Debit card,Completed
+T10725,2025-06-24,C173,P004,Standing desk,Office,East,8,430,0.25,2580.0,Credit card,Completed
+T10726,2025-04-16,C367,P003,Notebook set,Office,West,1,18,0.1,16.2,Credit card,Completed
+T10727,2025-06-09,C123,P001,Desk lamp,Home,North,1,28,0.25,21.0,Credit card,Completed
+T10728,2025-01-12,C198,P005,USB-C hub,Technology,South,5,58,0.25,217.5,Bank transfer,Completed
+T10729,09/30/2025,C180,P005,USB-C hub,Technology,North,6,58,0.1,313.2,Bank transfer,Completed
+T10730,2025-01-08,C238,P002,Ceramic mug,Home,East,2,12,0,24,Debit card,Completed
+T10731,2025-10-21,C273,P005,USB-C hub,Technology,North,4,58,0,232,Wallet,Completed
+T10732,2025-03-08,C127,P001,Desk lamp,Home,North,1,28,0.1,25.2,Credit card,Completed
+T10733,2025-07-20,C259,P007,Trail backpack,Outdoors,West,3,86,0.25,193.5,Bank transfer,Completed
+T10734,2025-12-10,C457,P004,Standing desk,Office,South,2,430,0.1,774.0,Wallet,Completed
+T10735,2025-08-22,C214,P002,Ceramic mug,Home,West,5,12,0.25,45.0,Debit card,Completed
+T10736,2025-07-06,C266,P005,USB-C hub,Technology,East,7,58,0,406,Wallet,Completed
+T10737,2025-01-16,C336,P008,Insulated bottle,Outdoors,,2,32,0.1,57.6,Debit card,Completed
+T10738,2025-06-28,C465,P005,USB-C hub,Technology,North,3,58,0.15,147.9,Credit card,Completed
+T10739,2025-10-12,C311,P006,Wireless keyboard,Technology,West,2,72,0.05,136.8,Debit card,Completed
+T10740,2025-10-08,C206,P004,Standing desk,Office,West,3,430,0.1,1161.0,Wallet,Completed
+T10741,2025-10-18,C442,P007,Trail backpack,Outdoors,South,6,86,0.15,438.6,Credit card,Completed
+T10742,02/28/2025,C190,P008,Insulated bottle,Outdoors,North,8,32,0.05,243.2,Bank transfer,Completed
+T10743,2025-02-05,C430,P007,Trail backpack,Outdoors,West,2,86,0.25,,Credit card,Completed
+T10744,2025-04-22,C438,P002,Ceramic mug,Home,North,3,12,0.15,30.6,Debit card,Completed
+T10745,2025-09-30,C448,P008,Insulated bottle,outdoors,West,5,32,0.1,144.0,Bank transfer,Completed
+T10746,2025-10-19,C398,P005,USB-C hub,Technology,East,5,58,0.1,261.0,Credit card,Pending
+T10747,2025-03-07,C127,P007,Trail backpack,Outdoors,East,5,86,0,430,Credit card,Returned
+T10748,2025-02-26,C402,P006,Wireless keyboard,Technology,South,5,72,0,360,Wallet,Completed
+T10749,2025-12-31,C208,P006,Wireless keyboard,Technology,West,7,72,0.1,453.6,Debit card,Completed
+T10750,2025-03-13,C284,P008,Insulated bottle,Outdoors,West,4,32,0.15,108.8,Wallet,Completed
+T10751,2025-05-28,C108,P003,Notebook set,Office,North,3,18,0,54,Debit card,Completed
+T10752,2025-12-03,C312,P008,Insulated bottle,Outdoors,North,7,32,0,224,Wallet,Completed
+T10753,2025-11-16,C330,P007,Trail backpack,Outdoors,West,-3,86,0.1,232.2,Wallet,Completed
+T10754,2025-04-26,C474,P006,Wireless keyboard,Technology,North,3,72,0.1,194.4,Debit card,Completed
+T10755,07/30/2025,C460,P005,USB-C hub,Technology,North,6,58,0,348,Bank transfer,Completed
+T10756,2025-10-25,C474,P002,Ceramic mug,Home,North,8,12,0.25,72.0,Bank transfer,Completed
+T10757,2025-09-22,C422,P008,Insulated bottle,Outdoors,North,2,32,0.15,54.4,Credit card,Completed
+T10758,2025-11-10,C362,P005,USB-C hub,Technology,North,1,58,0.05,55.1,Wallet,Completed
+T10759,2025-08-04,C455,P006,Wireless keyboard,Technology,East,6,72,0.05,410.4,Bank transfer,Completed
+T10760,2025-02-01,C436,P005,USB-C hub,Technology,,8,58,0.15,394.4,Bank transfer,Completed
+T10761,2025-05-27,C242,P001,Desk lamp,Home,South,8,28,0,224,Bank transfer,Completed
+T10762,2025-11-12,C157,P003,Notebook set,Office,East,5,18,0.05,85.5,Debit card,Completed
+T10763,2025-12-04,C458,P003,Notebook set,Office,South,8,18,0.05,12996.000000000002,Debit card,Completed
+T10764,2025-04-03,C404,P008,Insulated bottle,Outdoors,North,1,32,0.05,30.4,Debit card,Pending
+T10765,2025-07-31,C185,P008,Insulated bottle,Outdoors,West,7,32,0,224,Debit card,Completed
+T10766,2025-01-28,C304,P006,Wireless keyboard,Technology,North,5,72,0,360,Wallet,Completed
+T10767,2025-09-01,C174,P005,USB-C hub,Technology,West,4,58,0.1,208.8,Wallet,Completed
+T10768,05/28/2025,C449,P001,Desk lamp,Home,East,8,28,0.1,201.6,Credit card,Pending
+T10769,2025-09-30,C236,P002,Ceramic mug,Home,East,6,12,0.1,64.8,Credit card,Completed
+T10770,2025-12-02,C401,P005,USB-C hub,Technology,South,7,58,0.1,365.4,Debit card,Completed
+T10771,2025-12-13,C134,P006,Wireless keyboard,Technology,North,3,72,0.05,205.2,Credit card,Completed
+T10772,2025-02-20,C471,P007,Trail backpack,Outdoors,West,2,86,0.25,129.0,Bank transfer,Completed
+T10773,2025-04-09,C404,P005,USB-C hub,Technology,North,1,58,0,58,Debit card,Completed
+T10774,2025-12-29,C491,P002,Ceramic mug,Home,South,2,12,0,24,Debit card,Completed
+T10775,2025-12-23,C138,P002,Ceramic mug,Home,East,3,12,0.05,34.2,Wallet,Completed
+T10776,2025-08-07,C241,P005,USB-C hub,technology,South,6,58,0.05,330.6,Credit card,Completed
+T10777,2025-07-18,C235,P007,Trail backpack,Outdoors,East,6,86,0,516,Debit card,Returned
+T10778,2025-02-05,C351,P008,Insulated bottle,Outdoors,West,8,32,0,256,Credit card,Completed
+T10779,2025-10-04,C466,P003,Notebook set,Office,North,7,18,0,126,Bank transfer,Returned
+T10780,2025-01-18,C109,P002,Ceramic mug,Home,East,2,12,0,24,Wallet,Completed
+T10781,12/01/2025,C458,P003,Notebook set,Office,West,1,18,0,18,Bank transfer,Completed
+T10782,2025-10-22,C306,P007,Trail backpack,Outdoors,West,1,86,0.15,73.1,Credit card,Completed
+T10783,2025-01-02,C374,P004,Standing desk,Office,,7,430,0.25,2257.5,Bank transfer,Completed
+T10784,2025-12-16,C431,P006,Wireless keyboard,Technology,North,5,72,0.1,324.0,Credit card,Completed
+T10785,2025-10-01,C248,P006,Wireless keyboard,Technology,West,6,72,0,432,Debit card,Completed
+T10786,2025-10-11,C299,P003,Notebook set,Office,South,1,18,0.1,16.2,Credit card,Completed
+T10787,2025-09-07,C171,P006,Wireless keyboard,Technology,West,2,72,0.25,108.0,Credit card,Completed
+T10788,2025-01-13,C376,P004,Standing desk,Office,West,4,430,0.1,1548.0,Bank transfer,Completed
+T10789,2025-10-01,C272,P008,Insulated bottle,Outdoors,North,8,32,0,256,Credit card,Completed
+T10790,2025-03-02,C374,P007,Trail backpack,Outdoors,West,4,86,0.25,258.0,Debit card,Returned
+T10791,2025-02-06,C109,P004,Standing desk,Office,South,1,430,0.25,322.5,Wallet,Completed
+T10792,2025-05-05,C257,P001,Desk lamp,Home,South,3,28,0,84,Credit card,Completed
+T10793,2025-11-09,C154,P008,Insulated bottle,Outdoors,North,3,32,0.15,81.6,Credit card,Completed
+T10794,11/01/2025,C477,P008,Insulated bottle,Outdoors,South,4,32,0,128,Wallet,Completed
+T10795,2025-03-03,C403,P006,Wireless keyboard,Technology,South,3,72,0.05,205.2,Debit card,Completed
+T10796,2025-02-02,C186,P006,Wireless keyboard,Technology,South,2,72,0.05,,Bank transfer,Completed
+T10797,2025-08-13,C423,P003,Notebook set,Office,North,4,18,0.15,61.2,Wallet,Completed
+T10798,2025-01-09,C145,P003,Notebook set,Office,North,8,18,0,144,Bank transfer,Completed
+T10799,2025-12-22,C427,P007,Trail backpack,Outdoors,South,8,86,0.25,516.0,Bank transfer,Completed
+T10800,2025-07-30,C467,P008,Insulated bottle,Outdoors,North,-4,32,0,128,Wallet,Completed
+T10801,2025-11-18,C220,P002,Ceramic mug,Home,West,5,12,0.05,57.0,Debit card,Completed
+T10802,2025-09-29,C376,P002,Ceramic mug,Home,East,2,12,0.15,20.4,Debit card,Completed
+T10803,2025-11-17,C176,P008,Insulated bottle,Outdoors,North,4,32,0.05,121.6,Wallet,Completed
+T10804,2025-04-01,C286,P008,Insulated bottle,Outdoors,North,3,32,0.25,72.0,Bank transfer,Completed
+T10805,2025-08-11,C479,P004,Standing desk,Office,West,5,430,0.05,2042.5,Credit card,Completed
+T10806,2025-03-22,C220,P003,Notebook set,Office,,1,18,0.1,16.2,Wallet,Completed
+T10807,08/03/2025,C156,P006,Wireless keyboard,technology,East,4,72,0.25,216.0,Bank transfer,Completed
+T10808,2025-02-20,C292,P004,Standing desk,Office,West,4,430,0.25,1290.0,Debit card,Completed
+T10809,2025-08-30,C412,P002,Ceramic mug,Home,West,8,unknown,0,96,Wallet,Completed
+T10810,2025-07-18,C423,P003,Notebook set,Office,West,6,18,0,108,Bank transfer,Completed
+T10811,2025-04-14,C130,P005,USB-C hub,Technology,North,6,58,0,348,Bank transfer,Completed
+T10812,2025-02-26,C275,P003,Notebook set,Office,West,8,18,0.1,129.6,Debit card,Completed
+T10813,2025-11-06,C383,P005,USB-C hub,Technology,South,3,58,0.25,130.5,Debit card,Completed
+T10814,2025-07-30,C242,P002,Ceramic mug,Home,West,8,12,0,96,Credit card,Completed
+T10815,2025-05-07,C402,P007,Trail backpack,Outdoors,West,4,86,0.05,326.8,Debit card,Completed
+T10816,2025-08-02,C358,P001,Desk lamp,Home,West,1,28,0,28,Credit card,Completed
+T10817,2025-09-29,C223,P007,Trail backpack,Outdoors,North,7,86,0.1,541.8,Credit card,Completed
+T10818,2025-12-21,C222,P001,Desk lamp,Home,South,7,28,0,196,Credit card,Completed
+T10819,2025-09-03,C482,P001,Desk lamp,Home,West,5,28,0,140,Credit card,Completed
+T10820,08/26/2025,C289,P008,Insulated bottle,Outdoors,West,3,32,0.25,72.0,Wallet,Completed
+T10821,2025-11-18,C251,P001,Desk lamp,Home,East,2,28,0.1,50.4,Wallet,Completed
+T10822,2025-12-24,C271,P005,USB-C hub,Technology,North,4,58,0.25,174.0,Credit card,Completed
+T10823,2025-01-27,C120,P006,Wireless keyboard,Technology,East,2,72,0.1,129.6,Bank transfer,Completed
+T10824,2025-03-31,C271,P006,Wireless keyboard,Technology,South,2,72,0.15,122.4,Debit card,Completed
+T10825,2025-11-29,C489,P002,Ceramic mug,Home,South,8,12,0.25,72.0,Debit card,Completed
+T10826,2025-06-30,C132,P006,Wireless keyboard,Technology,West,5,72,0.15,306.0,Bank transfer,Completed
+T10827,2025-08-20,C372,P006,Wireless keyboard,Technology,North,8,72,0.15,489.6,Bank transfer,Completed
+T10828,2025-11-14,C334,P008,Insulated bottle,Outdoors,North,6,32,0.25,144.0,Credit card,Completed
+T10829,2025-07-20,C241,P002,Ceramic mug,Home,,3,12,0.05,34.2,Credit card,Completed
+T10830,2025-09-12,C449,P003,Notebook set,Office,North,3,18,0,54,Debit card,Completed
+T10831,2025-06-27,C132,P008,Insulated bottle,Outdoors,North,7,32,0.1,201.6,Credit card,Completed
+T10832,2025-09-24,C267,P004,Standing desk,Office,East,6,430,0.1,2322.0,Wallet,Completed
+T10833,08/23/2025,C256,P008,Insulated bottle,Outdoors,South,5,32,0.15,136.0,Debit card,Returned
+T10834,2025-04-27,C124,P005,USB-C hub,Technology,East,8,58,0.05,440.8,Debit card,Completed
+T10835,2025-05-26,C246,P006,Wireless keyboard,Technology,South,8,72,0,576,Debit card,Completed
+T10836,2025-12-29,C262,P003,Notebook set,Office,South,3,18,0,54,Debit card,Completed
+T10837,2025-05-14,C117,P008,Insulated bottle,Outdoors,South,6,32,0,192,Bank transfer,Completed
+T10838,2025-03-17,C162,P006,Wireless keyboard,technology,South,6,72,0.1,388.8,Credit card,Completed
+T10839,2025-09-13,C478,P007,Trail backpack,Outdoors,East,3,86,0.1,232.2,Bank transfer,Completed
+T10840,2025-08-31,C473,P005,USB-C hub,Technology,South,5,58,0.15,246.5,Wallet,Completed
+T10841,2025-12-19,C171,P006,Wireless keyboard,Technology,West,2,72,0.25,108.0,Credit card,Returned
+T10842,2025-01-13,C147,P005,USB-C hub,Technology,South,7,58,0.15,345.1,Bank transfer,Completed
+T10843,2025-11-08,C492,P001,Desk lamp,Home,South,4,28,0.15,95.2,Bank transfer,Completed
+T10844,2025-01-12,C144,P004,Standing desk,Office,West,2,430,0.15,731.0,Wallet,Completed
+T10845,2025-09-09,C284,P004,Standing desk,Office,North,6,430,0.15,2193.0,Wallet,Returned
+T10846,08/07/2025,C276,P003,Notebook set,Office,East,6,18,0.1,97.2,Bank transfer,Completed
+T10847,2025-08-17,C312,P005,USB-C hub,Technology,West,-2,58,0,116,Wallet,Completed
+T10848,2025-03-25,C400,P005,USB-C hub,Technology,West,7,58,0.25,304.5,Credit card,Completed
+T10849,2025-04-17,C402,P003,Notebook set,Office,East,5,18,0.1,,Wallet,Completed
+T10850,2025-01-04,C384,P002,Ceramic mug,Home,East,7,12,0.25,63.0,Wallet,Completed
+T10851,2025-04-13,C121,P003,Notebook set,Office,East,3,18,0.1,48.6,Bank transfer,Completed
+T10852,2025-09-10,C178,P005,USB-C hub,Technology,,8,58,0,464,Bank transfer,Completed
+T10853,2025-11-24,C351,P005,USB-C hub,Technology,East,8,58,0,464,Debit card,Completed
+T10854,2025-03-03,C285,P001,Desk lamp,Home,North,5,28,0.1,126.0,Wallet,Completed
+T10855,2025-05-13,C475,P007,Trail backpack,Outdoors,North,8,86,0.25,516.0,Credit card,Completed
+T10856,2025-03-25,C454,P005,USB-C hub,Technology,East,1,58,0,58,Debit card,Completed
+T10857,2025-03-25,C282,P006,Wireless keyboard,Technology,East,1,72,0.05,68.4,Credit card,Completed
+T10858,2025-05-30,C193,P005,USB-C hub,Technology,South,2,58,0.15,98.6,Credit card,Completed
+T10859,10/06/2025,C457,P003,Notebook set,Office,East,6,18,0.05,102.6,Bank transfer,Completed
+T10860,2025-10-01,C244,P002,Ceramic mug,Home,North,6,12,0,72,Bank transfer,Completed
+T10861,2025-07-30,C357,P008,Insulated bottle,Outdoors,North,6,32,0,192,Debit card,Completed
+T10862,2025-10-14,C159,P004,Standing desk,Office,West,2,430,0.1,774.0,Debit card,Returned
+T10863,2025-09-03,C326,P001,Desk lamp,Home,East,6,28,0.05,159.6,Bank transfer,Completed
+T10864,2025-12-30,C455,P003,Notebook set,Office,North,5,18,0,90,Debit card,Completed
+T10865,2025-06-07,C317,P004,Standing desk,Office,South,3,430,0,1290,Credit card,Pending
+T10866,2025-01-10,C116,P002,Ceramic mug,Home,North,8,12,0.1,86.4,Credit card,Completed
+T10867,2025-03-02,C105,P008,Insulated bottle,Outdoors,North,5,32,0,160,Credit card,Completed
+T10868,2025-11-05,C279,P002,Ceramic mug,Home,South,4,12,0.15,40.8,Credit card,Completed
+T10869,2025-03-16,C356,P002,Ceramic mug,home,East,5,12,0.15,51.0,Debit card,Completed
+T10870,2025-02-20,C244,P002,Ceramic mug,Home,South,1,12,0.15,10.2,Debit card,Completed
+T10871,2025-02-20,C401,P001,Desk lamp,Home,West,4,28,0.15,95.2,Debit card,Completed
+T10872,12/11/2025,C317,P008,Insulated bottle,Outdoors,East,2,32,0,64,Debit card,Pending
+T10873,2025-07-28,C366,P004,Standing desk,Office,North,2,430,0.05,817.0,Debit card,Completed
+T10874,2025-07-04,C352,P008,Insulated bottle,Outdoors,North,5,32,0.15,136.0,Credit card,Completed
+T10875,2025-05-26,C327,P007,Trail backpack,Outdoors,,8,86,0.15,584.8,Debit card,Completed
+T10876,2025-05-29,C343,P007,Trail backpack,Outdoors,North,7,86,0,602,Bank transfer,Returned
+T10877,2025-01-07,C367,P003,Notebook set,Office,North,8,18,0.25,108.0,Credit card,Completed
+T10878,2025-03-15,C186,P002,Ceramic mug,Home,North,7,12,0.1,75.6,Credit card,Completed
+T10879,2025-04-12,C317,P006,Wireless keyboard,Technology,West,6,72,0,432,Wallet,Completed
+T10880,2025-10-25,C441,P005,USB-C hub,Technology,West,5,58,0.25,217.5,Wallet,Completed
+T10881,2025-09-19,C228,P008,Insulated bottle,Outdoors,West,5,32,0,160,Wallet,Completed
+T10882,2025-04-29,C134,P008,Insulated bottle,Outdoors,North,3,32,0,96,Wallet,Completed
+T10883,2025-04-02,C418,P001,Desk lamp,Home,East,7,28,0.15,166.6,Credit card,Completed
+T10884,2025-12-05,C354,P002,Ceramic mug,Home,South,8,12,0.1,86.4,Wallet,Completed
+T10885,10/05/2025,C116,P005,USB-C hub,Technology,North,6,58,0.15,295.8,Wallet,Returned
+T10886,2025-07-16,C118,P002,Ceramic mug,Home,West,8,12,0.05,91.2,Credit card,Completed
+T10887,2025-10-13,C168,P003,Notebook set,Office,South,5,18,0.25,67.5,Bank transfer,Completed
+T10888,2025-09-07,C450,P007,Trail backpack,Outdoors,West,2,86,0.15,146.2,Wallet,Completed
+T10889,2025-10-15,C353,P008,Insulated bottle,Outdoors,North,3,32,0.15,81.6,Wallet,Completed
+T10890,2025-05-26,C165,P006,Wireless keyboard,Technology,North,6,72,0,41040,Bank transfer,Completed
+T10891,2025-10-26,C319,P006,Wireless keyboard,Technology,East,1,72,0.25,54.0,Bank transfer,Completed
+T10892,2025-07-30,C431,P006,Wireless keyboard,Technology,South,6,72,0,432,Bank transfer,Completed
+T10893,2025-12-19,C110,P002,Ceramic mug,Home,North,2,12,0.05,22.8,Bank transfer,Completed
+T10894,2025-08-24,C456,P001,Desk lamp,Home,West,-7,28,0.15,166.6,Wallet,Completed
+T10895,2025-06-12,C150,P001,Desk lamp,Home,West,7,28,0.15,166.6,Wallet,Completed
+T10896,2025-12-20,C491,P002,Ceramic mug,Home,West,4,12,0.05,45.6,Bank transfer,Completed
+T10897,2025-11-11,C425,P003,Notebook set,Office,West,5,18,0.05,85.5,Credit card,Completed
+T10898,05/28/2025,C305,P004,Standing desk,Office,,5,430,0,2150,Debit card,Pending
+T10899,2025-10-24,C390,P002,Ceramic mug,Home,East,2,12,0.15,20.4,Wallet,Completed
+T10900,2025-04-18,C253,P007,Trail backpack,outdoors,East,6,86,0,516,Wallet,Completed
+T10901,2025-04-13,C332,P006,Wireless keyboard,Technology,East,7,72,0.1,453.6,Debit card,Completed
+T10902,2025-11-18,C480,P001,Desk lamp,Home,West,3,28,0.15,,Wallet,Completed
+T10903,2025-11-23,C286,P005,USB-C hub,Technology,North,7,58,0.15,345.1,Wallet,Completed
+T10904,2025-05-04,C310,P003,Notebook set,Office,East,3,18,0.25,40.5,Bank transfer,Completed
+T10905,2025-11-21,C430,P002,Ceramic mug,Home,East,4,12,0.1,43.2,Debit card,Completed
+T10906,2025-12-18,C198,P005,USB-C hub,Technology,South,4,58,0.1,208.8,Credit card,Completed
+T10907,2025-06-08,C118,P004,Standing desk,Office,West,8,430,0.1,3096.0,Debit card,Completed
+T10908,2025-05-20,C242,P003,Notebook set,Office,East,3,18,0,54,Debit card,Completed
+T10909,2025-09-06,C252,P001,Desk lamp,Home,North,1,28,0,28,Credit card,Completed
+T10910,2025-07-06,C392,P007,Trail backpack,Outdoors,South,2,unknown,0.1,154.8,Credit card,Completed
+T10911,09/12/2025,C260,P005,USB-C hub,Technology,North,2,58,0,116,Bank transfer,Completed
+T10912,2025-05-01,C209,P007,Trail backpack,Outdoors,South,7,86,0,602,Bank transfer,Completed
+T10913,2025-07-29,C291,P008,Insulated bottle,Outdoors,North,5,32,0.15,136.0,Credit card,Completed
+T10914,2025-10-07,C174,P006,Wireless keyboard,Technology,South,7,72,0.1,453.6,Bank transfer,Pending
+T10915,2025-07-08,C439,P008,Insulated bottle,Outdoors,North,5,32,0,160,Credit card,Completed
+T10916,2025-05-10,C450,P004,Standing desk,Office,East,7,430,0.05,2859.5,Credit card,Returned
+T10917,2025-08-15,C230,P004,Standing desk,Office,West,7,430,0,3010,Bank transfer,Returned
+T10918,2025-05-01,C423,P002,Ceramic mug,Home,South,5,12,0,60,Bank transfer,Returned
+T10919,2025-01-18,C311,P007,Trail backpack,Outdoors,West,5,86,0,430,Bank transfer,Completed
+T10920,2025-02-21,C280,P007,Trail backpack,Outdoors,East,3,86,0.25,193.5,Wallet,Completed
+T10921,2025-08-21,C428,P006,Wireless keyboard,Technology,,1,72,0,72,Debit card,Completed
+T10922,2025-07-25,C142,P001,Desk lamp,Home,East,4,28,0.25,84.0,Credit card,Completed
+T10923,2025-05-08,C263,P003,Notebook set,Office,West,3,18,0.15,45.9,Wallet,Completed
+T10924,03/10/2025,C201,P008,Insulated bottle,Outdoors,East,5,32,0,160,Credit card,Completed
+T10925,2025-07-08,C392,P007,Trail backpack,Outdoors,West,3,86,0.1,232.2,Debit card,Returned
+T10926,2025-01-12,C459,P001,Desk lamp,Home,West,4,28,0,112,Debit card,Completed
+T10927,2025-07-25,C288,P001,Desk lamp,Home,East,7,28,0.15,166.6,Debit card,Completed
+T10928,2025-01-08,C465,P002,Ceramic mug,Home,West,7,12,0.1,75.6,Debit card,Completed
+T10929,2025-05-17,C320,P004,Standing desk,Office,West,5,430,0.25,1612.5,Debit card,Completed
+T10930,2025-05-25,C174,P004,Standing desk,Office,South,4,430,0.1,1548.0,Credit card,Completed
+T10931,2025-05-15,C289,P005,USB-C hub,technology,West,4,58,0.15,197.2,Wallet,Returned
+T10932,2025-01-06,C303,P002,Ceramic mug,Home,East,8,12,0,96,Debit card,Pending
+T10933,2025-12-29,C385,P007,Trail backpack,Outdoors,East,7,86,0.25,451.5,Credit card,Completed
+T10934,2025-06-20,C443,P001,Desk lamp,Home,East,4,28,0.1,100.8,Credit card,Pending
+T10935,2025-05-10,C167,P001,Desk lamp,Home,West,7,28,0.05,186.2,Credit card,Completed
+T10936,2025-05-14,C339,P003,Notebook set,Office,West,3,18,0.15,45.9,Debit card,Returned
+T10937,06/12/2025,C122,P002,Ceramic mug,Home,East,7,12,0,84,Debit card,Completed
+T10938,2025-05-24,C234,P008,Insulated bottle,Outdoors,East,6,32,0.1,172.8,Bank transfer,Returned
+T10939,2025-08-12,C177,P006,Wireless keyboard,Technology,West,3,72,0.05,205.2,Wallet,Completed
+T10940,2025-04-07,C340,P001,Desk lamp,Home,South,3,28,0,84,Bank transfer,Completed
+T10941,2025-12-28,C353,P003,Notebook set,Office,North,-8,18,0.1,129.6,Credit card,Pending
+T10942,2025-07-02,C468,P008,Insulated bottle,Outdoors,West,8,32,0.1,230.4,Debit card,Completed
+T10943,2025-06-28,C186,P002,Ceramic mug,Home,East,2,12,0,24,Bank transfer,Completed
+T10944,2025-10-26,C139,P004,Standing desk,Office,,1,430,0.15,365.5,Debit card,Completed
+T10945,2025-12-13,C448,P008,Insulated bottle,Outdoors,North,2,32,0.05,60.8,Credit card,Completed
+T10946,2025-07-11,C335,P007,Trail backpack,Outdoors,South,2,86,0.05,163.4,Wallet,Completed
+T10947,2025-11-18,C122,P008,Insulated bottle,Outdoors,North,5,32,0.15,136.0,Wallet,Completed
+T10948,2025-10-19,C244,P006,Wireless keyboard,Technology,North,3,72,0,216,Bank transfer,Completed
+T10949,2025-02-06,C222,P001,Desk lamp,Home,West,7,28,0,196,Wallet,Completed
+T10950,01/11/2025,C245,P002,Ceramic mug,Home,West,4,12,0,48,Debit card,Completed
+T10951,2025-06-02,C408,P002,Ceramic mug,Home,East,8,12,0.1,86.4,Debit card,Returned
+T10952,2025-12-07,C298,P006,Wireless keyboard,Technology,South,2,72,0.05,136.8,Wallet,Completed
+T10953,2025-10-16,C414,P005,USB-C hub,Technology,West,7,58,0,406,Debit card,Completed
+T10954,2025-11-19,C337,P007,Trail backpack,Outdoors,North,7,86,0,602,Debit card,Completed
+T10955,2025-09-11,C344,P003,Notebook set,Office,West,2,18,0.05,,Bank transfer,Completed
+T10956,2025-03-07,C124,P003,Notebook set,Office,West,5,18,0,90,Credit card,Completed
+T10957,2025-09-20,C337,P001,Desk lamp,Home,West,2,28,0.15,47.6,Bank transfer,Completed
+T10958,2025-05-11,C438,P006,Wireless keyboard,Technology,North,2,72,0.15,122.4,Wallet,Completed
+T10959,2025-04-04,C460,P003,Notebook set,Office,North,7,18,0,126,Bank transfer,Completed
+T10960,2025-10-28,C235,P006,Wireless keyboard,Technology,West,8,72,0.25,432.0,Bank transfer,Completed
+T10961,2025-04-19,C154,P003,Notebook set,Office,East,3,18,0,54,Wallet,Completed
+T10962,2025-01-03,C344,P001,Desk lamp,home,North,7,28,0,196,Wallet,Completed
+T10963,12/03/2025,C453,P007,Trail backpack,Outdoors,East,8,86,0.05,653.6,Wallet,Completed
+T10964,2025-02-14,C108,P005,USB-C hub,Technology,North,3,58,0,174,Debit card,Completed
+T10965,2025-04-18,C323,P001,Desk lamp,Home,South,8,28,0.25,168.0,Debit card,Completed
+T10966,2025-06-04,C159,P002,Ceramic mug,Home,West,8,12,0,96,Debit card,Completed
+T10967,2025-12-26,C330,P003,Notebook set,Office,,8,18,0.1,129.6,Debit card,Completed
+T10968,2025-05-31,C422,P004,Standing desk,Office,East,7,430,0,3010,Wallet,Completed
+T10969,2025-09-11,C362,P007,Trail backpack,Outdoors,West,5,86,0,430,Wallet,Completed
+T10970,2025-02-01,C237,P004,Standing desk,Office,East,1,430,0.1,387.0,Wallet,Completed
+T10971,2025-03-01,C323,P008,Insulated bottle,Outdoors,East,8,32,0.15,217.6,Credit card,Completed
+T10972,2025-05-28,C359,P003,Notebook set,Office,East,4,18,0.1,64.8,Debit card,Completed
+T10973,2025-11-05,C299,P006,Wireless keyboard,Technology,East,8,72,0,576,Wallet,Completed
+T10974,2025-08-30,C483,P006,Wireless keyboard,Technology,South,3,72,0.15,183.6,Credit card,Completed
+T10975,2025-03-08,C151,P008,Insulated bottle,Outdoors,South,3,32,0,96,Wallet,Completed
+T10976,06/05/2025,C283,P008,Insulated bottle,Outdoors,North,4,32,0,128,Bank transfer,Pending
+T10977,2025-12-13,C272,P006,Wireless keyboard,Technology,North,3,72,0,216,Wallet,Completed
+T10978,2025-11-13,C274,P002,Ceramic mug,Home,South,4,12,0,48,Bank transfer,Completed
+T10979,2025-10-13,C324,P001,Desk lamp,Home,North,5,28,0,140,Wallet,Completed
+T10980,2025-02-24,C185,P002,Ceramic mug,Home,North,2,12,0.15,20.4,Credit card,Completed
+T10981,2025-07-05,C490,P004,Standing desk,Office,East,3,430,0.25,967.5,Wallet,Completed
+T10982,2025-03-20,C203,P002,Ceramic mug,Home,South,6,12,0.05,68.4,Wallet,Completed
+T10983,2025-01-04,C187,P007,Trail backpack,Outdoors,East,4,86,0.1,309.6,Credit card,Completed
+T10984,2025-07-10,C485,P005,USB-C hub,Technology,South,7,58,0.05,385.7,Wallet,Completed
+T10985,2025-03-12,C364,P004,Standing desk,Office,West,7,430,0.1,2709.0,Bank transfer,Returned
+T10986,2025-08-15,C261,P001,Desk lamp,Home,North,3,28,0,84,Wallet,Completed
+T10987,2025-08-11,C428,P003,Notebook set,Office,North,1,18,0.1,16.2,Debit card,Completed
+T10988,2025-11-20,C458,P001,Desk lamp,Home,West,-5,28,0.1,126.0,Bank transfer,Completed
+T10989,06/26/2025,C328,P006,Wireless keyboard,Technology,South,1,72,0.05,68.4,Debit card,Completed
+T10990,2025-12-24,C254,P008,Insulated bottle,Outdoors,,6,32,0.25,144.0,Credit card,Completed
+T10991,2025-10-03,C376,P001,Desk lamp,Home,South,6,28,0.1,151.2,Bank transfer,Completed
+T10992,2025-02-17,C181,P004,Standing desk,Office,East,5,430,0.15,1827.5,Credit card,Completed
+T10993,2025-10-04,C358,P001,Desk lamp,home,East,5,28,0,140,Credit card,Completed
+T10994,2025-07-10,C487,P001,Desk lamp,Home,East,5,28,0.25,105.0,Credit card,Completed
+T10995,2025-06-02,C481,P008,Insulated bottle,Outdoors,East,1,32,0.1,28.8,Debit card,Pending
+T10996,2025-06-03,C366,P006,Wireless keyboard,Technology,South,5,72,0.25,270.0,Debit card,Completed
+T10997,2025-06-17,C464,P002,Ceramic mug,Home,West,4,12,0.05,45.6,Wallet,Completed
+T10998,2025-02-11,C343,P007,Trail backpack,Outdoors,West,2,86,0,172,Debit card,Completed
+T10999,2025-02-09,C365,P008,Insulated bottle,Outdoors,West,6,32,0.25,144.0,Wallet,Completed
+T11000,2025-10-27,C452,P005,USB-C hub,Technology,West,8,58,0.25,348.0,Wallet,Pending
+T11001,2025-03-25,C334,P007,Trail backpack,Outdoors,South,3,86,0.15,219.3,Debit card,Completed
+T11002,12/22/2025,C180,P002,Ceramic mug,Home,West,4,12,0.1,43.2,Bank transfer,Completed
+T11003,2025-11-05,C248,P002,Ceramic mug,Home,North,7,12,0,84,Credit card,Completed
+T11004,2025-03-02,C348,P003,Notebook set,Office,East,6,18,0.05,102.6,Credit card,Completed
+T11005,2025-03-14,C210,P003,Notebook set,Office,East,7,18,0,126,Debit card,Completed
+T11006,2025-01-02,C122,P008,Insulated bottle,Outdoors,East,2,32,0.15,54.4,Wallet,Completed
+T11007,2025-10-21,C293,P008,Insulated bottle,Outdoors,West,5,32,0.15,136.0,Wallet,Returned
+T11008,2025-03-12,C472,P003,Notebook set,Office,West,8,18,0.1,,Bank transfer,Completed
+T11009,2025-11-16,C273,P002,Ceramic mug,Home,South,7,12,0.1,75.6,Credit card,Returned
+T11010,2025-05-23,C495,P008,Insulated bottle,Outdoors,North,2,32,0,64,Bank transfer,Completed
+T11011,2025-11-26,C367,P002,Ceramic mug,Home,North,2,unknown,0,24,Debit card,Returned
+T11012,2025-09-15,C240,P008,Insulated bottle,Outdoors,South,1,32,0,32,Debit card,Pending
+T11013,2025-12-28,C123,P004,Standing desk,Office,,8,430,0,3440,Wallet,Completed
+T11014,2025-06-24,C370,P001,Desk lamp,Home,West,7,28,0,196,Bank transfer,Completed
+T11015,05/12/2025,C246,P007,Trail backpack,Outdoors,North,2,86,0,172,Debit card,Completed
+T11016,2025-05-11,C447,P003,Notebook set,Office,East,2,18,0,36,Debit card,Returned
+T11017,2025-11-11,C252,P001,Desk lamp,Home,North,6,28,0,15960,Wallet,Completed
+T11018,2025-06-13,C161,P002,Ceramic mug,Home,East,3,12,0.1,32.4,Credit card,Completed
+T11019,2025-05-03,C237,P004,Standing desk,Office,West,4,430,0.1,1548.0,Credit card,Returned
+T11020,2025-08-26,C424,P006,Wireless keyboard,Technology,West,7,72,0,504,Debit card,Completed
+T11021,2025-05-18,C308,P001,Desk lamp,Home,South,2,28,0,56,Wallet,Completed
+T11022,2025-11-22,C186,P002,Ceramic mug,Home,East,4,12,0,48,Debit card,Completed
+T11023,2025-10-12,C417,P007,Trail backpack,Outdoors,North,8,86,0,688,Bank transfer,Completed
+T11024,2025-01-01,C448,P003,Notebook set,office,East,1,18,0.1,16.2,Wallet,Completed
+T11025,2025-11-20,C478,P006,Wireless keyboard,Technology,East,4,72,0.15,244.8,Credit card,Completed
+T11026,2025-02-15,C471,P005,USB-C hub,Technology,North,7,58,0.25,304.5,Bank transfer,Completed
+T11027,2025-04-18,C485,P007,Trail backpack,Outdoors,East,6,86,0.25,387.0,Wallet,Completed
+T11028,05/06/2025,C406,P005,USB-C hub,Technology,South,6,58,0.05,330.6,Bank transfer,Completed
+T11029,2025-12-21,C102,P001,Desk lamp,Home,North,3,28,0.25,63.0,Credit card,Completed
+T11030,2025-07-31,C432,P003,Notebook set,Office,North,8,18,0.1,129.6,Credit card,Completed
+T11031,2025-12-10,C292,P001,Desk lamp,Home,North,8,28,0.25,168.0,Bank transfer,Completed
+T11032,2025-04-01,C198,P007,Trail backpack,Outdoors,West,1,86,0,86,Wallet,Completed
+T11033,2025-04-24,C414,P001,Desk lamp,Home,East,1,28,0.05,26.6,Bank transfer,Completed
+T11034,2025-04-30,C460,P004,Standing desk,Office,North,8,430,0.05,3268.0,Debit card,Completed
+T11035,2025-04-11,C352,P001,Desk lamp,Home,East,-7,28,0,196,Debit card,Completed
+T11036,2025-12-04,C165,P004,Standing desk,Office,,3,430,0,1290,Bank transfer,Completed
+T11037,2025-09-25,C454,P004,Standing desk,Office,North,5,430,0,2150,Bank transfer,Pending
+T11038,2025-01-02,C265,P008,Insulated bottle,Outdoors,North,7,32,0.25,168.0,Wallet,Completed
+T11039,2025-05-21,C364,P007,Trail backpack,Outdoors,West,2,86,0.25,129.0,Credit card,Completed
+T11040,2025-01-25,C300,P004,Standing desk,Office,West,5,430,0.1,1935.0,Debit card,Completed
+T11041,02/11/2025,C316,P006,Wireless keyboard,Technology,South,1,72,0.25,54.0,Credit card,Pending
+T11042,2025-04-11,C420,P004,Standing desk,Office,East,3,430,0.05,1225.5,Credit card,Completed
+T11043,2025-09-03,C226,P001,Desk lamp,Home,East,7,28,0,196,Credit card,Completed
+T11044,2025-05-03,C221,P008,Insulated bottle,Outdoors,East,6,32,0,192,Credit card,Completed
+T11045,2025-02-18,C131,P008,Insulated bottle,Outdoors,North,8,32,0.15,217.6,Credit card,Completed
+T11046,2025-06-10,C326,P007,Trail backpack,Outdoors,North,2,86,0,172,Credit card,Returned
+T11047,2025-11-09,C386,P005,USB-C hub,Technology,North,7,58,0,406,Credit card,Completed
+T11048,2025-07-15,C406,P005,USB-C hub,Technology,West,7,58,0,406,Credit card,Completed
+T11049,2025-07-16,C445,P008,Insulated bottle,Outdoors,North,8,32,0.1,230.4,Credit card,Completed
+T11050,2025-09-22,C106,P008,Insulated bottle,Outdoors,South,6,32,0.15,163.2,Credit card,Completed
+T11051,2025-10-21,C346,P004,Standing desk,Office,East,3,430,0.25,967.5,Wallet,Completed
+T11052,2025-05-05,C399,P003,Notebook set,Office,North,3,18,0,54,Wallet,Completed
+T11053,2025-06-09,C275,P006,Wireless keyboard,Technology,West,3,72,0,216,Bank transfer,Completed
+T11054,01/05/2025,C386,P006,Wireless keyboard,Technology,South,3,72,0,216,Credit card,Completed
+T11055,2025-06-26,C274,P007,Trail backpack,outdoors,South,4,86,0,344,Debit card,Completed
+T11056,2025-12-22,C389,P008,Insulated bottle,Outdoors,East,8,32,0.15,217.6,Bank transfer,Completed
+T11057,2025-08-03,C121,P005,USB-C hub,Technology,North,6,58,0,348,Wallet,Completed
+T11058,2025-01-02,C209,P004,Standing desk,Office,South,4,430,0.25,1290.0,Debit card,Completed
+T11059,2025-06-19,C103,P008,Insulated bottle,Outdoors,,7,32,0,224,Bank transfer,Completed
+T11060,2025-02-07,C325,P001,Desk lamp,Home,North,6,28,0,168,Debit card,Completed
+T11061,2025-01-23,C212,P006,Wireless keyboard,Technology,South,1,72,0,,Bank transfer,Completed
+T11062,2025-06-23,C234,P003,Notebook set,Office,South,4,18,0,72,Credit card,Completed
+T11063,2025-12-13,C207,P001,Desk lamp,Home,North,3,28,0.1,75.6,Bank transfer,Completed
+T11064,2025-05-03,C419,P008,Insulated bottle,Outdoors,South,6,32,0.05,182.4,Wallet,Returned
+T11065,2025-03-02,C293,P002,Ceramic mug,Home,South,3,12,0,36,Bank transfer,Completed
+T11066,2025-11-03,C490,P006,Wireless keyboard,Technology,South,7,72,0.25,378.0,Debit card,Returned
+T11067,03/18/2025,C243,P005,USB-C hub,Technology,North,6,58,0,348,Debit card,Completed
+T11068,2025-04-18,C298,P008,Insulated bottle,Outdoors,North,2,32,0.1,57.6,Bank transfer,Completed
+T11069,2025-09-23,C369,P008,Insulated bottle,Outdoors,East,8,32,0,256,Wallet,Completed
+T11070,2025-08-31,C398,P008,Insulated bottle,Outdoors,West,5,32,0.15,136.0,Credit card,Completed
+T11071,2025-04-23,C256,P004,Standing desk,Office,South,4,430,0.1,1548.0,Wallet,Completed
+T11072,2025-10-20,C168,P007,Trail backpack,Outdoors,East,3,86,0.05,245.1,Credit card,Completed
+T11073,2025-08-16,C418,P005,USB-C hub,Technology,North,6,58,0,348,Bank transfer,Completed
+T11074,2025-08-19,C354,P007,Trail backpack,Outdoors,West,8,86,0.1,619.2,Bank transfer,Completed
+T11075,2025-07-15,C430,P005,USB-C hub,Technology,West,1,58,0,58,Credit card,Completed
+T11076,2025-02-12,C216,P006,Wireless keyboard,Technology,North,5,72,0.15,306.0,Credit card,Completed
+T11077,2025-02-06,C445,P002,Ceramic mug,Home,South,6,12,0,72,Bank transfer,Completed
+T11078,2025-06-04,C485,P005,USB-C hub,Technology,South,5,58,0,290,Bank transfer,Pending
+T11079,2025-06-03,C396,P001,Desk lamp,Home,West,5,28,0.05,133.0,Credit card,Returned
+T11080,12/01/2025,C483,P008,Insulated bottle,Outdoors,South,3,32,0.1,86.4,Debit card,Completed
+T11081,2025-04-30,C143,P008,Insulated bottle,Outdoors,West,8,32,0.25,192.0,Bank transfer,Completed
+T11082,2025-08-08,C385,P004,Standing desk,Office,,-7,430,0,3010,Credit card,Completed
+T11083,2025-03-13,C437,P006,Wireless keyboard,Technology,North,3,72,0.05,205.2,Bank transfer,Completed
+T11084,2025-04-26,C453,P006,Wireless keyboard,Technology,West,7,72,0.1,453.6,Bank transfer,Completed
+T11085,2025-10-28,C178,P006,Wireless keyboard,Technology,North,1,72,0.15,61.2,Bank transfer,Returned
+T11086,2025-07-15,C196,P007,Trail backpack,outdoors,North,4,86,0.1,309.6,Wallet,Completed
+T11087,2025-06-18,C153,P002,Ceramic mug,Home,East,8,12,0.25,72.0,Debit card,Completed
+T11088,2025-12-19,C297,P001,Desk lamp,Home,South,8,28,0,224,Bank transfer,Completed
+T11089,2025-04-30,C288,P004,Standing desk,Office,North,5,430,0.25,1612.5,Credit card,Completed
+T11090,2025-06-17,C166,P003,Notebook set,Office,South,7,18,0.1,113.4,Wallet,Pending
+T11091,2025-02-05,C258,P008,Insulated bottle,Outdoors,South,7,32,0,224,Wallet,Completed
+T11092,2025-03-23,C450,P008,Insulated bottle,Outdoors,South,5,32,0.15,136.0,Wallet,Completed
+T11093,04/14/2025,C304,P005,USB-C hub,Technology,West,1,58,0,58,Debit card,Completed
+T11094,2025-10-19,C477,P006,Wireless keyboard,Technology,West,8,72,0.1,518.4,Credit card,Completed
+T11095,2025-11-27,C189,P005,USB-C hub,Technology,East,8,58,0.05,440.8,Wallet,Completed
+T11096,2025-04-02,C193,P004,Standing desk,Office,West,7,430,0.1,2709.0,Credit card,Returned
+T11097,2025-12-24,C421,P007,Trail backpack,Outdoors,South,1,86,0,86,Bank transfer,Completed
+T11098,2025-12-24,C383,P002,Ceramic mug,Home,West,4,12,0.1,43.2,Credit card,Pending
+T11099,2025-02-09,C184,P006,Wireless keyboard,Technology,East,2,72,0.15,122.4,Bank transfer,Completed
+T11100,2025-09-17,C455,P004,Standing desk,Office,North,1,430,0.1,387.0,Wallet,Completed
+T11101,2025-06-25,C228,P007,Trail backpack,Outdoors,West,7,86,0,602,Credit card,Completed
+T11102,2025-06-17,C380,P003,Notebook set,Office,West,8,18,0.1,129.6,Debit card,Completed
+T11103,2025-03-13,C109,P008,Insulated bottle,Outdoors,South,8,32,0.05,243.2,Credit card,Completed
+T11104,2025-05-31,C443,P003,Notebook set,Office,West,2,18,0.15,30.6,Credit card,Completed
+T11105,2025-03-20,C117,P005,USB-C hub,Technology,,8,58,0.05,440.8,Debit card,Completed
+T11106,12/23/2025,C257,P008,Insulated bottle,Outdoors,North,1,32,0.25,24.0,Wallet,Completed
+T11107,2025-11-03,C227,P001,Desk lamp,Home,West,1,28,0,28,Bank transfer,Completed
+T11108,2025-04-13,C107,P004,Standing desk,Office,West,2,430,0,860,Bank transfer,Completed
+T11109,2025-12-15,C440,P004,Standing desk,Office,North,2,430,0,860,Debit card,Completed
+T11110,2025-01-23,C265,P003,Notebook set,Office,North,7,18,0.15,107.1,Debit card,Completed
+T11111,2025-10-05,C154,P004,Standing desk,Office,North,7,430,0.1,2709.0,Bank transfer,Completed
+T11112,2025-03-30,C208,P006,Wireless keyboard,Technology,East,1,unknown,0.1,64.8,Wallet,Completed
+T11113,2025-02-03,C211,P004,Standing desk,Office,East,5,430,0.25,1612.5,Wallet,Completed
+T11114,2025-11-03,C148,P005,USB-C hub,Technology,South,8,58,0,,Bank transfer,Completed
+T11115,2025-12-14,C452,P007,Trail backpack,Outdoors,South,3,86,0.05,245.1,Bank transfer,Completed
+T11116,2025-02-04,C427,P008,Insulated bottle,Outdoors,West,6,32,0,192,Debit card,Completed
+T11117,2025-04-30,C477,P001,Desk lamp,home,North,1,28,0.15,23.8,Wallet,Completed
+T11118,2025-11-14,C251,P004,Standing desk,Office,South,2,430,0,860,Debit card,Completed
+T11119,07/12/2025,C471,P003,Notebook set,Office,North,4,18,0.25,54.0,Wallet,Completed
+T11120,2025-03-10,C312,P006,Wireless keyboard,Technology,North,5,72,0.05,342.0,Bank transfer,Completed
+T11121,2025-04-28,C127,P001,Desk lamp,Home,South,6,28,0.05,159.6,Debit card,Completed
+T11122,2025-11-08,C422,P004,Standing desk,Office,East,7,430,0.15,2558.5,Credit card,Completed
+T11123,2025-09-09,C172,P002,Ceramic mug,Home,North,2,12,0,24,Debit card,Completed
+T11124,2025-02-16,C140,P003,Notebook set,Office,South,3,18,0.15,45.9,Wallet,Completed
+T11125,2025-06-09,C190,P008,Insulated bottle,Outdoors,South,3,32,0.25,72.0,Debit card,Completed
+T11126,2025-05-27,C346,P005,USB-C hub,Technology,South,8,58,0.25,348.0,Credit card,Completed
+T11127,2025-07-23,C358,P006,Wireless keyboard,Technology,West,7,72,0,504,Wallet,Completed
+T11128,2025-09-04,C488,P003,Notebook set,Office,,1,18,0.1,16.2,Bank transfer,Completed
+T11129,2025-10-11,C332,P003,Notebook set,Office,West,-3,18,0.05,51.3,Bank transfer,Completed
+T11130,2025-10-15,C340,P007,Trail backpack,Outdoors,East,8,86,0,688,Debit card,Completed
+T11131,2025-04-08,C312,P003,Notebook set,Office,East,1,18,0,18,Wallet,Completed
+T11132,07/16/2025,C119,P006,Wireless keyboard,Technology,North,8,72,0.05,547.2,Credit card,Completed
+T11133,2025-10-17,C494,P007,Trail backpack,Outdoors,West,3,86,0,258,Bank transfer,Returned
+T11134,2025-11-22,C317,P008,Insulated bottle,Outdoors,North,6,32,0.25,144.0,Debit card,Completed
+T11135,2025-09-02,C430,P004,Standing desk,Office,North,1,430,0.05,408.5,Debit card,Completed
+T11136,2025-11-06,C408,P005,USB-C hub,Technology,South,8,58,0.25,348.0,Debit card,Completed
+T11137,2025-03-01,C400,P001,Desk lamp,Home,West,2,28,0.25,42.0,Credit card,Completed
+T11138,2025-08-05,C356,P004,Standing desk,Office,East,3,430,0.1,1161.0,Wallet,Completed
+T11139,2025-07-30,C237,P005,USB-C hub,Technology,East,2,58,0,116,Debit card,Completed
+T11140,2025-12-24,C100,P007,Trail backpack,Outdoors,South,5,86,0,430,Credit card,Completed
+T11141,2025-12-23,C475,P002,Ceramic mug,Home,West,7,12,0.15,71.4,Wallet,Completed
+T11142,2025-04-01,C193,P003,Notebook set,Office,South,6,18,0,108,Credit card,Completed
+T11143,2025-10-18,C193,P008,Insulated bottle,Outdoors,South,4,32,0,128,Debit card,Completed
+T11144,2025-07-29,C185,P005,USB-C hub,Technology,North,8,58,0.25,33060.0,Credit card,Completed
+T11145,02/13/2025,C115,P005,USB-C hub,Technology,East,7,58,0,406,Debit card,Completed
+T11146,2025-09-06,C103,P008,Insulated bottle,Outdoors,North,2,32,0,64,Credit card,Completed
+T11147,2025-04-19,C342,P002,Ceramic mug,Home,East,1,12,0.1,10.8,Bank transfer,Returned
+T11148,2025-06-22,C222,P007,Trail backpack,outdoors,East,6,86,0.25,387.0,Bank transfer,Pending
+T11149,2025-07-13,C101,P007,Trail backpack,Outdoors,East,1,86,0.05,81.7,Wallet,Completed
+T11150,2025-03-13,C243,P007,Trail backpack,Outdoors,North,1,86,0.15,73.1,Debit card,Completed
+T11151,2025-08-20,C101,P006,Wireless keyboard,Technology,,8,72,0.15,489.6,Bank transfer,Completed
+T11152,2025-11-21,C219,P001,Desk lamp,Home,East,6,28,0,168,Wallet,Completed
+T11153,2025-11-10,C343,P007,Trail backpack,Outdoors,West,2,86,0.05,163.4,Credit card,Returned
+T11154,2025-05-31,C392,P007,Trail backpack,Outdoors,South,4,86,0.25,258.0,Credit card,Completed
+T11155,2025-09-12,C328,P003,Notebook set,Office,West,2,18,0.05,34.2,Credit card,Completed
+T11156,2025-12-06,C437,P008,Insulated bottle,Outdoors,South,4,32,0,128,Credit card,Completed
+T11157,2025-08-11,C492,P002,Ceramic mug,Home,East,1,12,0,12,Bank transfer,Returned
+T11158,05/12/2025,C373,P004,Standing desk,Office,North,8,430,0.25,2580.0,Wallet,Completed
+T11159,2025-12-21,C293,P002,Ceramic mug,Home,North,6,12,0,72,Wallet,Completed
+T11160,2025-04-30,C157,P007,Trail backpack,Outdoors,North,4,86,0.05,326.8,Credit card,Completed
+T11161,2025-10-31,C165,P006,Wireless keyboard,Technology,North,4,72,0.25,216.0,Bank transfer,Completed
+T11162,2025-10-23,C197,P007,Trail backpack,Outdoors,North,1,86,0.05,81.7,Wallet,Completed
+T11163,2025-06-13,C408,P007,Trail backpack,Outdoors,South,6,86,0.25,387.0,Debit card,Completed
+T11164,2025-07-22,C251,P002,Ceramic mug,Home,West,1,12,0.15,10.2,Debit card,Completed
+T11165,2025-12-15,C440,P008,Insulated bottle,Outdoors,East,8,32,0,256,Credit card,Completed
+T11166,2025-06-08,C210,P006,Wireless keyboard,Technology,West,2,72,0.05,136.8,Wallet,Completed
+T11167,2025-12-27,C466,P005,USB-C hub,Technology,East,7,58,0,,Debit card,Completed
+T11168,2025-12-25,C253,P004,Standing desk,Office,West,1,430,0,430,Debit card,Completed
+T11169,2025-10-08,C278,P001,Desk lamp,Home,West,7,28,0.05,186.2,Wallet,Completed
+T11170,2025-02-06,C380,P007,Trail backpack,Outdoors,South,5,86,0.05,408.5,Wallet,Completed
+T11171,03/09/2025,C463,P002,Ceramic mug,Home,North,6,12,0.15,61.2,Bank transfer,Completed
+T11172,2025-12-02,C347,P008,Insulated bottle,Outdoors,South,3,32,0.15,81.6,Bank transfer,Completed
+T11173,2025-04-18,C104,P003,Notebook set,Office,South,4,18,0.25,54.0,Bank transfer,Completed
+T11174,2025-12-14,C186,P002,Ceramic mug,Home,,3,12,0.1,32.4,Credit card,Completed
+T11175,2025-07-02,C363,P002,Ceramic mug,Home,North,8,12,0,96,Bank transfer,Completed
+T11176,2025-03-18,C303,P007,Trail backpack,Outdoors,North,-7,86,0,602,Wallet,Completed
+T11177,2025-12-19,C443,P005,USB-C hub,Technology,West,3,58,0.25,130.5,Credit card,Completed
+T11178,2025-11-29,C161,P008,Insulated bottle,Outdoors,West,7,32,0.05,212.8,Credit card,Completed
+T11179,2025-03-04,C393,P002,Ceramic mug,home,South,8,12,0.25,72.0,Wallet,Completed
+T11180,2025-12-22,C430,P005,USB-C hub,Technology,South,2,58,0.15,98.6,Wallet,Completed
+T11181,2025-10-20,C375,P005,USB-C hub,Technology,East,3,58,0,174,Debit card,Completed
+T11182,2025-12-25,C399,P007,Trail backpack,Outdoors,West,1,86,0.1,77.4,Credit card,Completed
+T11183,2025-12-04,C328,P004,Standing desk,Office,South,2,430,0,860,Bank transfer,Completed
+T11184,01/21/2025,C144,P002,Ceramic mug,Home,South,3,12,0.15,30.6,Bank transfer,Completed
+T11185,2025-02-13,C378,P001,Desk lamp,Home,East,2,28,0.15,47.6,Debit card,Completed
+T11186,2025-12-03,C365,P007,Trail backpack,Outdoors,East,1,86,0,86,Bank transfer,Completed
+T11187,2025-03-13,C280,P008,Insulated bottle,Outdoors,East,8,32,0.25,192.0,Debit card,Completed
+T11188,2025-12-06,C253,P002,Ceramic mug,Home,North,1,12,0,12,Debit card,Completed
+T11189,2025-11-05,C473,P003,Notebook set,Office,East,4,18,0.15,61.2,Wallet,Completed
+T11190,2025-10-09,C183,P002,Ceramic mug,Home,West,5,12,0.05,57.0,Wallet,Completed
+T11191,2025-02-12,C173,P008,Insulated bottle,Outdoors,West,5,32,0.25,120.0,Debit card,Returned
+T11192,2025-11-19,C388,P002,Ceramic mug,Home,South,5,12,0.25,45.0,Debit card,Completed
+T11193,2025-03-20,C409,P007,Trail backpack,Outdoors,West,6,86,0.1,464.4,Debit card,Completed
+T11194,2025-05-19,C308,P002,Ceramic mug,Home,North,2,12,0.15,20.4,Credit card,Completed
+T11195,2025-11-24,C174,P006,Wireless keyboard,Technology,East,2,72,0.05,136.8,Debit card,Completed
+T11196,2025-01-06,C153,P005,USB-C hub,Technology,South,2,58,0.1,104.4,Credit card,Completed
+T11197,09/27/2025,C278,P003,Notebook set,Office,,5,18,0.15,76.5,Bank transfer,Completed
+T11198,2025-11-08,C484,P005,USB-C hub,Technology,South,2,58,0,116,Wallet,Completed
+T11199,2025-06-26,C451,P003,Notebook set,Office,South,7,18,0.1,113.4,Debit card,Completed
+T11200,2025-03-15,C471,P003,Notebook set,Office,East,7,18,0.15,107.1,Bank transfer,Completed
+T10001,01/13/2025,C152,P002,Ceramic mug,home,,-5,unknown,0,,Credit card,Completed
+T10002,2025-01-17,C408,P007,Trail backpack,Outdoors,South,1,86,0,86,Credit card,Completed
+T10003,2025-11-29,C103,P004,Standing desk,Office,West,7,430,0,3010,Debit card,Completed
+T10004,2025-06-24,C272,P007,Trail backpack,Outdoors,South,5,86,0,430,Credit card,Returned
+T10005,2025-07-14,C122,P002,Ceramic mug,Home,East,2,12,0.05,22.8,Wallet,Completed
+T10006,2025-07-13,C416,P002,Ceramic mug,Home,East,2,12,0.15,20.4,Bank transfer,Completed
+T10007,2025-12-27,C140,P004,Standing desk,Office,South,2,430,0,860,Debit card,Completed
+T10008,2025-07-14,C281,P002,Ceramic mug,Home,East,5,12,0.1,54.0,Debit card,Completed
+T10009,2025-12-26,C225,P005,USB-C hub,Technology,South,2,58,0.15,98.6,Debit card,Completed
+T10010,2025-07-14,C493,P008,Insulated bottle,Outdoors,South,5,32,0.25,120.0,Credit card,Completed
+T10011,2025-01-17,C390,P004,Standing desk,Office,East,6,430,0.1,2322.0,Bank transfer,Completed
+T10012,2025-12-02,C171,P004,Standing desk,Office,West,8,430,0.1,3096.0,Debit card,Completed

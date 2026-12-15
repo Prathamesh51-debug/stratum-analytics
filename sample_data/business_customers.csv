@@ -1,0 +1,6 @@
+CustomerID,Segment,Region,UpdatedAt
+c001,Enterprise,North,2025-12-01
+c001,Enterprise,West,2026-01-01
+c002,SMB,East,2026-01-01
+c003,SMB,West,2026-01-01
+c004,Enterprise,North,2026-01-01
