@@ -1,0 +1,69 @@
+name: Verify analytics workspace
+on:
+  push:
+  pull_request:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:16-alpine
+        env:
+          POSTGRES_PASSWORD: isolated-ci-password
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U postgres"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 10
+    env:
+      EDA_TEST_POSTGRES_DSN: postgresql://postgres:isolated-ci-password@localhost:5432/postgres
+      MPLBACKEND: Agg
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: pip install -r backend/requirements.lock.txt
+      - run: python -m pytest -q
+        working-directory: backend
+      - run: npm ci && npm run build
+        working-directory: frontend
+      - run: npx playwright install --with-deps chromium
+        working-directory: frontend
+      - name: Seed disposable refresh source
+        run: |
+          python - <<'PY'
+          import os, psycopg
+          with psycopg.connect(os.environ['EDA_TEST_POSTGRES_DSN']) as connection:
+              connection.execute('CREATE TABLE audit_sales (id text PRIMARY KEY, amount numeric NOT NULL, changed integer NOT NULL)')
+              connection.execute("INSERT INTO audit_sales VALUES ('001',10,1),('002',20,1)")
+          PY
+      - run: |
+          python -m uvicorn main:app --app-dir backend --host 127.0.0.1 --port 8000 > /tmp/eda-backend.log 2>&1 &
+          npm --prefix frontend run dev -- --host 127.0.0.1 > /tmp/eda-frontend.log 2>&1 &
+          for attempt in {1..30}; do
+            if curl -fsS http://127.0.0.1:5173/api/health; then break; fi
+            sleep 1
+          done
+        env:
+          EDA_USERNAME: analyst
+          EDA_PASSWORD: isolated-browser-ci-password
+          EDA_STORAGE_DIR: /tmp/eda-isolated-ci-data
+          EDA_CONNECTOR_TEST_DSN: ${{ env.EDA_TEST_POSTGRES_DSN }}
+          EDA_POSTGRES_DSN: ${{ env.EDA_TEST_POSTGRES_DSN }}
+      - run: npm run test:e2e
+        working-directory: frontend
+        env:
+          EDA_TEST_USERNAME: analyst
+          EDA_TEST_PASSWORD: isolated-browser-ci-password
+          EDA_TEST_CONNECTOR_SECRET: EDA_CONNECTOR_TEST_DSN
+      - uses: actions/upload-artifact@v4
+        if: failure()
+        with:
+          name: browser-failures
+          path: frontend/test-results/
