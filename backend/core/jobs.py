@@ -32,6 +32,7 @@ class JobManager:
         self._lock = threading.RLock()
         self._initialized = set()
         self._tasks = {}
+        self._cloud_pending = set()
 
     def _root(self, root):
         root = Path(root).resolve()
@@ -123,6 +124,28 @@ class JobManager:
         return job
 
     def _run(self, root, job_id, work, event):
+        from core import cloud_workspace
+        if cloud_workspace.active is None:
+            return self._run_local(root, job_id, work, event)
+        with self._lock:
+            self._cloud_pending.add((root, job_id))
+        try:
+            with cloud_workspace.active.transaction():
+                return self._run_local(root, job_id, work, event)
+        finally:
+            with self._lock:
+                self._cloud_pending.discard((root, job_id))
+
+    def visible(self, root, job):
+        """Do not expose terminal results before the cloud commit completes."""
+        with self._lock:
+            pending = (Path(root).resolve(), job['id']) in self._cloud_pending
+        if pending and job['status'] in {'succeeded', 'failed', 'cancelled'}:
+            return {**job, 'status': 'running', 'progress': .99,
+                    'message': 'Saving workspace securely', 'result': None}
+        return job
+
+    def _run_local(self, root, job_id, work, event):
         with self._lock:
             if self.get(root, job_id)["status"] == "cancelled":
                 self._tasks.pop((root, job_id), None)

@@ -28,6 +28,8 @@ from services.exports import make_report, make_excel
 from services.business import BusinessService, source
 
 ROOT = Path(__file__).resolve().parent
+from core import cloud_workspace
+cloud = cloud_workspace.configure(config.STORAGE_DIR)
 store = DatasetStore(config.STORAGE_DIR)
 MAX_UPLOAD = 25 * 1024 * 1024
 app = FastAPI(title="EDA Agent", version="1.0")
@@ -44,6 +46,8 @@ app.include_router(build_evaluation_router(store))
 app.include_router(build_preparation_router(store))
 app.include_router(build_delivery_router(store))
 app.include_router(build_platform_router(store))
+if cloud is not None:
+    app.add_middleware(cloud_workspace.CloudWorkspaceMiddleware, workspace=cloud)
 
 
 @app.get("/api/health")

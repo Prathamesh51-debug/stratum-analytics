@@ -156,7 +156,7 @@ def test_capacity_limits_readiness_and_atomic_reservations(client_store,monkeypa
     real_usage=platform.usage
     monkeypatch.setattr(platform,'MAX_STORAGE_BYTES',100)
     monkeypatch.setattr(platform,'MIN_FREE_BYTES',1)
-    monkeypatch.setattr(platform,'usage',lambda root:{'used_bytes':10,'free_bytes':10000,'over_quota':False})
+    monkeypatch.setattr(platform,'usage',lambda root:{'used_bytes':10,'free_bytes':10000,'quota_bytes':100,'over_quota':False})
     with platform.storage_reservation(store._base_root,60):
         with pytest.raises(HTTPException) as exc:
             with platform.storage_reservation(store._base_root,40):

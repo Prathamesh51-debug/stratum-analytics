@@ -173,6 +173,9 @@ def build_router(store):
             _save_schedule(root,value)
             return value
 
+    from core.cloud_workspace import durable_operation
+
+    @durable_operation
     def run_scheduled_once():
         try:
             # Background work shares the same admission limit as foreground requests.

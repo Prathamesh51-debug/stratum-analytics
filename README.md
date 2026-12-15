@@ -63,8 +63,9 @@ Alternatively build `frontend` with `npm ci` and `npm run build`, then run Pytho
 
 Use the included `render.yaml` to deploy the private repository as a free Docker
 web service. See [Render deployment instructions](docs/render-deployment.md).
-The free service loses local workspace data on restart or idle spin-down;
-external persistence is not implemented by this Blueprint.
+Set the required `EDA_WORKSPACE_DSN` secret to a dedicated Neon database.
+The bounded cloud mode checkpoints workspace changes to PostgreSQL and restores
+them after restarts. This is a single-writer demo with a 64 MiB workspace limit.
 
 ## Connect OpenAI
 

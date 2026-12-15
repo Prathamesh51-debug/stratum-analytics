@@ -27,12 +27,14 @@ def build_router(store):
 
     @router.get("/api/jobs")
     def list_jobs():
-        return jobs.list_jobs(store.root / ".system")
+        root = store.root / ".system"
+        return [jobs.manager.visible(root, job) for job in jobs.list_jobs(root)]
 
     @router.get("/api/jobs/{job_id}")
     def get_job(job_id: str):
         try:
-            return jobs.get(store.root / ".system", job_id)
+            root = store.root / ".system"
+            return jobs.manager.visible(root, jobs.get(root, job_id))
         except (ValueError, KeyError) as exc:
             raise HTTPException(404, "Job not found.") from exc
 

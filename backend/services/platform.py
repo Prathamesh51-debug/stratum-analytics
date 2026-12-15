@@ -149,6 +149,11 @@ def maintenance():
 
 def usage(root):
     root = Path(root)
+    from core.cloud_workspace import active
+    cloud = active if active is not None and root.resolve().is_relative_to(active.root) else None
+    if cloud is not None:
+        root = cloud.root
+    quota = min(MAX_STORAGE_BYTES, cloud.max_bytes) if cloud is not None else MAX_STORAGE_BYTES
     root.mkdir(parents=True, exist_ok=True)
     size = 0
     for path in root.rglob('*'):
@@ -159,13 +164,13 @@ def usage(root):
             # A concurrent retention/deletion can only reduce actual usage.
             continue
     disk = shutil.disk_usage(root)
-    return {'used_bytes': size, 'quota_bytes': MAX_STORAGE_BYTES, 'free_bytes': disk.free,
-            'minimum_free_bytes': MIN_FREE_BYTES, 'over_quota': size >= MAX_STORAGE_BYTES}
+    return {'used_bytes': size, 'quota_bytes': quota, 'free_bytes': disk.free,
+            'minimum_free_bytes': MIN_FREE_BYTES, 'over_quota': size >= quota}
 
 
 def check_quota(root, incoming=0):
     state = usage(root)
-    if state['used_bytes'] + incoming * 3 >= MAX_STORAGE_BYTES or state['free_bytes'] - incoming * 3 < MIN_FREE_BYTES:
+    if state['used_bytes'] + incoming * 3 >= state['quota_bytes'] or state['free_bytes'] - incoming * 3 < MIN_FREE_BYTES:
         raise HTTPException(507, 'Storage capacity is insufficient. Review retention or increase available disk space.')
 
 
@@ -177,7 +182,7 @@ def storage_reservation(root, expected_growth):
     with _lock:
         state = usage(root)
         reserved = _reserved_storage.get(namespace, 0)
-        if state['used_bytes'] + reserved + expected_growth >= MAX_STORAGE_BYTES or state['free_bytes'] - reserved - expected_growth < MIN_FREE_BYTES:
+        if state['used_bytes'] + reserved + expected_growth >= state['quota_bytes'] or state['free_bytes'] - reserved - expected_growth < MIN_FREE_BYTES:
             raise HTTPException(507, 'Storage capacity is insufficient for this dataset change.')
         _reserved_storage[namespace] = reserved + expected_growth
     try:
