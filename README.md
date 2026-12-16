@@ -39,7 +39,7 @@ Create a private root `.env` for Docker Compose:
 EDA_USERNAME=analyst
 EDA_PASSWORD=replace-with-a-long-random-password
 OPENAI_API_KEY=
-OPENAI_MODEL=gpt-5.4-mini
+OPENAI_MODEL=gpt-6-luna
 ```
 
 Build and start:
@@ -71,7 +71,7 @@ them after restarts. This is a single-writer demo with a 64 MiB workspace limit.
 
 ## Connect OpenAI
 
-Set `OPENAI_API_KEY` in `backend/.env` for local use, or deployment environment variables for Docker, and restart the API. `OPENAI_MODEL` defaults to `gpt-5.4-mini`. The key stays on the backend. OpenAI receives the question, recent conversation, column metadata and selected analytical summaries; Pandas reads the CSV locally. A funded, enabled key is required for live provider verification. Basic analysis works without it: overview, quality, category comparisons, monthly trends, correlations, cleaning and exports remain available.
+Set `OPENAI_API_KEY` in `backend/.env` for local use, or deployment environment variables for Docker, and restart the API. `OPENAI_MODEL` defaults to `gpt-6-luna`. The key stays on the backend. OpenAI receives the question, recent conversation, column metadata and selected analytical summaries; Pandas reads the CSV locally. A funded, enabled key is required for live provider verification. Basic analysis works without it: overview, quality, category comparisons, monthly trends, correlations, cleaning and exports remain available.
 
 ## Dataset lifecycle and navigation
 

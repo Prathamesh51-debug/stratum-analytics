@@ -18,7 +18,7 @@ the app requires an account to use its protected APIs.
    generated `EDA_PASSWORD` from the service's Environment settings. Keep it
    private; it is not a value stored in the repository.
 6. To enable AI responses later, add `OPENAI_API_KEY` in Render's Environment
-   settings and redeploy. OpenAI usage is billed separately. Without a key,
+   settings, set `OPENAI_MODEL=gpt-6-luna`, and redeploy. OpenAI usage is billed separately. Without a key,
    deterministic analytics and the other local tools remain available.
 
 The Dockerfile builds React and serves it through FastAPI on port 8000. Render

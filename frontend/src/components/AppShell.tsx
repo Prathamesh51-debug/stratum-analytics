@@ -65,7 +65,7 @@ export function AppShell({ children, view, onNavigate, menuOpen, onMenu, session
         <a className="brand" href="#overview" onClick={() => onNavigate('overview')} aria-label="Stratum Analytics workspace"><span className="brand-mark"><Layers3 size={21} /></span><span>Stratum Analytics</span></a>
         <span className="header-divider" /><span className="header-location">Analytics workspace <ChevronRight size={14} /> <strong>{view === 'accounts' ? 'Accounts and access' : current?.label}</strong></span>
       </div>
-      <div className="header-end"><span className={`connection-pill ${health ? 'connected' : ''}`}><i />{health?.analyst === 'openai' ? 'OpenAI connected' : health ? 'Local analysis' : 'Connecting'}</span>
+      <div className="header-end"><span className={`connection-pill ${health ? 'connected' : ''}`} title={health?.analyst === 'openai' ? `OpenAI model: ${health.model}. Provider access is verified when you ask a question.` : undefined}><i />{health?.analyst === 'openai' ? health.model === 'gpt-6-luna' ? 'GPT-6 Luna' : health.model || 'OpenAI analysis' : health ? 'Local analysis' : 'Connecting'}</span>
         <button className={`account-trigger ${view === 'accounts' ? 'selected' : ''}`} aria-label="Accounts and access" aria-pressed={view === 'accounts'} onClick={() => onNavigate('accounts')}><span className="avatar"><UserRound size={17} /></span><span className="account-name">{session.user?.username}<small>{session.user?.role === 'admin' ? 'Administrator' : session.user?.role}</small></span><ChevronRight size={14} /></button>
       </div>
     </header>

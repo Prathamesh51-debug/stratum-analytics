@@ -243,7 +243,7 @@ def test_openai_tool_exchange_returns_data_backed_reply(client, monkeypatch):
             })}
         return httpx.Response(200, json={
             "id": f"completion_{index}", "object": "chat.completion", "created": 0,
-            "model": "gpt-5.4-mini",
+            "model": "gpt-6-luna",
             "choices": [{"index": 0, "message": message, "finish_reason": "tool_calls" if index <= 2 else "stop"}],
             "usage": {"prompt_tokens": 10, "completion_tokens": 4, "total_tokens": 14},
         })
@@ -251,12 +251,15 @@ def test_openai_tool_exchange_returns_data_backed_reply(client, monkeypatch):
     http_client = httpx.Client(transport=httpx.MockTransport(transport))
     with OpenAI(api_key="test-key", http_client=http_client) as sdk:
         monkeypatch.setattr("core.agent.API_KEY", "test-key")
+        monkeypatch.setattr("core.agent.MODEL", "gpt-6-luna")
         monkeypatch.setattr("core.agent.OpenAI", lambda **kwargs: sdk)
         response = client.post("/api/agent/chat", json={
             "dataset_id": dataset, "message": "What is the top category by revenue?",
         })
     assert response.status_code == 200, response.text
-    assert requests[0]["model"] == "gpt-5.4-mini"
+    assert requests[0]["model"] == "gpt-6-luna"
+    assert all(request['reasoning_effort'] == 'none' for request in requests)
+    assert all(request['response_format']['json_schema']['strict'] for request in requests)
     assert json.loads(requests[1]["messages"][-1]["content"])["rows"] == 4
     reply = response.json()
     assert reply["summary"] == "Tech leads with 80% of revenue."

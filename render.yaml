@@ -30,4 +30,4 @@ services:
       - key: EDA_ALLOWED_ORIGINS
         sync: false
       - key: OPENAI_MODEL
-        value: gpt-5.4-mini
+        value: gpt-6-luna
