@@ -285,8 +285,11 @@ def build_router(store):
                 failure = None
                 try:
                     reservation_day = ledger.reserve()
+                    owner_ledger = UsageLedger(store._base_root / '.system' / 'provider-budget', site=True)
+                    owner_day = owner_ledger.reserve()
                     _, tokens = analyst.openai(agent.ChatRequest(dataset_id=metadata["id"], message=question))
                     ledger.record(tokens, day=reservation_day)
+                    owner_ledger.record(tokens, day=owner_day)
                     for key in usage:
                         usage[key] += tokens.get(key, 0)
                     actual = None

@@ -14,7 +14,10 @@ type SqlResult = {
 type SavedQuery = { id: string; name: string; query: string; source: 'uploads' | 'postgres'; dataset_ids: string[] }
 type SqlDraft = { source: 'uploads' | 'postgres'; selected: string[]; query: string; name: string; materialize: boolean; loadedId: string; edited: boolean }
 
-export function SqlWorkspace({ datasets, activeId, onDataset, allowPostgres = false, revision = 0, draftKey = 'local:sql' }: { datasets: Metadata[]; activeId?: string; onDataset: (dataset: Metadata) => void; allowPostgres?: boolean; revision?: number; draftKey?: string }) {
+export function SqlWorkspace({ datasets, activeId, onDataset, allowPostgres = false, allowServerPostgres=false, revision = 0, draftKey = 'local:sql' }: { datasets: Metadata[]; activeId?: string; onDataset: (dataset: Metadata) => void; allowPostgres?: boolean;allowServerPostgres?:boolean; revision?: number; draftKey?: string }) {
+  const [dsn,setDsn]=useState('')
+  const [useServer,setUseServer]=useState(false)
+  const postgresCredentials=dsn?{dsn}:{}
   const defaults: SqlDraft = { source: 'uploads', selected: activeId ? [activeId] : [], query: 'SELECT * FROM dataset_1 LIMIT 100', name: 'Saved analysis', materialize: false, loadedId: '', edited: false }
   const [draft, setDraft, draftState] = useDraft<SqlDraft>(draftKey, defaults, value => {
     const recovered = mergeDraft(defaults, value)
@@ -37,7 +40,7 @@ export function SqlWorkspace({ datasets, activeId, onDataset, allowPostgres = fa
   useEffect(() => {
     if (activeId && !draftDirty.current) setSelected([activeId])
   }, [activeId])
-  useEffect(() => { requestEpoch.current += 1; setResult(undefined) }, [source, selected, query, revision])
+  useEffect(() => { requestEpoch.current += 1; setResult(undefined);setSchema(undefined) }, [source, selected, query, revision,dsn,useServer])
   useEffect(() => () => { requestEpoch.current += 1 }, [])
   useEffect(() => { setSchema(undefined) }, [source, selected, revision])
   async function refreshSaved() {
@@ -51,7 +54,8 @@ export function SqlWorkspace({ datasets, activeId, onDataset, allowPostgres = fa
     const epoch = requestEpoch.current
     setError(''); setBusy(true)
     try {
-      const response = await client.get('/sql/schema', { params: { source, dataset_ids: selected.join(',') } })
+      if(source==='postgres'&&!dsn&&!useServer)throw new Error('Enter your database connection string first.')
+      const response = await client.post('/sql/schema', { source, dataset_ids:selected, ...(source==='postgres'?postgresCredentials:{}) })
       if (epoch === requestEpoch.current) setSchema(response.data)
     } catch (failure) { setError(errorText(failure)) }
     finally { setBusy(false) }
@@ -61,7 +65,8 @@ export function SqlWorkspace({ datasets, activeId, onDataset, allowPostgres = fa
     markDirty()
     const epoch = requestEpoch.current
     try {
-      const response = await client.post<SqlResult>('/sql/query', { query, source, dataset_ids: selected, materialize, name })
+      if(source==='postgres'&&!dsn&&!useServer)throw new Error('Enter your database connection string first.')
+      const response = await client.post<SqlResult>('/sql/query', { query, source, dataset_ids: selected, materialize, name, ...(source==='postgres'?postgresCredentials:{}) })
       if (epoch === requestEpoch.current) {
         setResult(response.data)
         if (response.data.dataset) onDataset(response.data.dataset)
@@ -94,7 +99,7 @@ export function SqlWorkspace({ datasets, activeId, onDataset, allowPostgres = fa
       try { await client.delete(`/sql/saved/${loadedId}`); setLoadedId(''); await refreshSaved(); setNotice('Saved query deleted. Source datasets are preserved.') }
       catch (failure) { setError(errorText(failure)) } finally { setBusy(false) }
     }}>Delete saved query</button>}</div></div>
-    <p className="muted">Query your uploaded tables or the read-only PostgreSQL source configured on the server. Results are limited to 1,000 rows.</p>
+    <p className="muted">Query uploaded tables or connect your own PostgreSQL database with a read-only account. Results are limited to 1,000 rows.</p>
     <p className="draft-note">{draftState.recovered ? 'Recovered draft. ' : ''}SQL drafts are saved on this device for your account and cleared on sign out. <button className="text-button" disabled={busy} onClick={() => { setDraft(defaults); draftDirty.current = false; setSourceRepairs({}); setResult(undefined); setNotice('Started a new SQL draft.') }}>New SQL draft</button></p>
     {draftState.error && <p className="notice error" role="alert">{draftState.error}</p>}
     {error && <p className="notice error" role="alert">{error}</p>}
@@ -104,11 +109,12 @@ export function SqlWorkspace({ datasets, activeId, onDataset, allowPostgres = fa
       <button type="button" disabled={busy || !!missing.length} onClick={() => void inspect()}>Inspect schema</button>
       {source === 'postgres' && <button type="button" disabled={busy} onClick={async () => {
         setBusy(true); setError('')
-        try { const response = await client.post<{ connected: boolean; read_only: boolean }>('/sql/connection/test', {}); setNotice(response.data.read_only ? 'Connected with a read-only transaction.' : 'The source did not confirm read-only access.') }
+        try { if(!dsn&&!useServer)throw new Error('Enter your database connection string first.');const response = await client.post<{ connected: boolean; read_only: boolean }>('/sql/connection/test', postgresCredentials); setNotice(response.data.read_only ? 'Connected with a read-only transaction.' : 'The source did not confirm read-only access.') }
         catch (failure) { setError(errorText(failure)) }
         finally { setBusy(false) }
       }}>Test connection</button>}
     </div>
+    {source==='postgres'&&<section className="database-session" aria-label="Database connection"><label>PostgreSQL connection string<input type="password" autoComplete="off" spellCheck={false} disabled={busy||useServer} maxLength={4096} placeholder="postgresql://readonly_user:password@public-host:5432/database" value={dsn} onChange={event=>setDsn(event.target.value)}/></label><p>Use a read-only database user and a publicly reachable host with a trusted TLS certificate. Credentials stay in this page's memory and are sent securely to the backend; they are not saved in drafts, reports, or browser storage. Refreshing the page clears them.</p>{allowServerPostgres&&<label className="check-label"><input type="checkbox" checked={useServer} onChange={event=>{setUseServer(event.target.checked);setDsn('')}}/>Use the administrator-configured reporting source</label>}<button disabled={busy||!dsn} onClick={()=>{setDsn('');setNotice('Connection credentials cleared.')}}>Clear credentials</button><p>Queries are read-only, limited to 5 seconds and 1,000 result rows. Select “Open result as a new dataset” to analyze a query result with Luna. Queries are not automatically sent to the AI provider.</p></section>}
     {source === 'uploads' && <fieldset className="dataset-checklist"><legend>Select tables in alias order</legend>{datasets.map(item => {
       const index = selected.indexOf(item.id)
       return <label key={item.id}><input type="checkbox" disabled={busy || !!missing.length || (index < 0 && selected.length >= 10)} checked={index >= 0} onChange={event => { markDirty(); setSelected(current => event.target.checked ? [...current, item.id] : current.filter(id => id !== item.id)) }} />{item.filename}{index >= 0 && <code>dataset_{index + 1}</code>}</label>

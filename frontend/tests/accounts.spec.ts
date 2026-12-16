@@ -13,7 +13,7 @@ test('administrator shares a dataset with an isolated read-only account', async 
     await page.getByRole('link', { name: 'Overview', exact: true }).click()
     await expect(page.getByRole('heading', { name: 'Analytics overview' })).toBeVisible()
   }
-  await page.goto('/')
+  await page.goto('/#signin')
   await expect(page.getByRole('heading', { name: /^(Analytics overview|Sign in to Stratum Analytics)$/ })).toBeVisible()
   if (await page.getByRole('heading', { name: 'Sign in to Stratum Analytics' }).isVisible()) {
     await login(process.env.EDA_TEST_USERNAME || 'analyst', process.env.EDA_TEST_PASSWORD!)

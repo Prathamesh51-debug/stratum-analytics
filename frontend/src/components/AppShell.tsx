@@ -62,7 +62,7 @@ export function AppShell({ children, view, onNavigate, menuOpen, onMenu, session
     <a className="skip-main" href="#main-content" onClick={event => { event.preventDefault(); document.getElementById('main-content')?.focus() }}>Skip to content</a>
     <header className="app-header">
       <div className="header-start"><button ref={menuButton} className="mobile-menu icon-button" aria-label={menuOpen ? 'Close navigation' : 'Open navigation'} aria-expanded={menuOpen} aria-controls="app-navigation" onClick={() => onMenu(!menuOpen)}>{menuOpen ? <X size={20} /> : <Menu size={20} />}</button>
-        <a className="brand" href="#overview" onClick={() => onNavigate('overview')} aria-label="Stratum Analytics workspace"><span className="brand-mark"><Layers3 size={21} /></span><span>Stratum Analytics</span></a>
+        <a className="brand" href="#home" aria-label="Stratum Analytics home"><span className="brand-mark"><Layers3 size={21} /></span><span>Stratum Analytics</span></a>
         <span className="header-divider" /><span className="header-location">Analytics workspace <ChevronRight size={14} /> <strong>{view === 'accounts' ? 'Accounts and access' : current?.label}</strong></span>
       </div>
       <div className="header-end"><span className={`connection-pill ${health ? 'connected' : ''}`} title={health?.analyst === 'openai' ? `OpenAI model: ${health.model}. Provider access is verified when you ask a question.` : undefined}><i />{health?.analyst === 'openai' ? health.model === 'gpt-6-luna' ? 'GPT-6 Luna' : health.model || 'OpenAI analysis' : health ? 'Local analysis' : 'Connecting'}</span>

@@ -179,11 +179,28 @@ def storage_reservation(root, expected_growth):
     """Reserve filesystem growth across concurrent dataset writers in this process."""
     namespace = str(Path(root).resolve())
     expected_growth = max(0, int(expected_growth))
+    from core.workspace_context import workspace_user
+    actor = workspace_user.get()
+    account_namespace = None
     with _lock:
         state = usage(root)
         reserved = _reserved_storage.get(namespace, 0)
         if state['used_bytes'] + reserved + expected_growth >= state['quota_bytes'] or state['free_bytes'] - reserved - expected_growth < MIN_FREE_BYTES:
             raise HTTPException(507, 'Storage capacity is insufficient for this dataset change.')
+        if actor and actor['role'] != 'admin':
+            account_root = Path(root) / 'workspaces' / actor['id']
+            account_namespace = namespace + ':' + actor['id']
+            used = 0
+            for path in account_root.rglob('*'):
+                try:
+                    if path.is_file() and not path.is_symlink():
+                        used += path.stat().st_size
+                except FileNotFoundError:
+                    continue
+            account_reserved = _reserved_storage.get(account_namespace, 0)
+            if used + account_reserved + expected_growth > 8 * 1024**2:
+                raise HTTPException(507, 'This demo account has an 8 MB storage limit. Delete unused datasets or import a smaller query result.')
+            _reserved_storage[account_namespace] = account_reserved + expected_growth
         _reserved_storage[namespace] = reserved + expected_growth
     try:
         yield
@@ -194,6 +211,12 @@ def storage_reservation(root, expected_growth):
                 _reserved_storage[namespace] = remaining
             else:
                 _reserved_storage.pop(namespace, None)
+            if account_namespace:
+                remaining = _reserved_storage.get(account_namespace, 0) - expected_growth
+                if remaining > 0:
+                    _reserved_storage[account_namespace] = remaining
+                else:
+                    _reserved_storage.pop(account_namespace, None)
 
 
 def metrics(root):

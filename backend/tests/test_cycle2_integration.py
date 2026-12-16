@@ -37,5 +37,6 @@ def test_live_evaluation_records_each_response_against_its_reservation_day(clien
     monkeypatch.setattr("core.agent.Analyst.openai", lambda self, request: (ReplyText(summary="Provider double"), {"input_tokens": 5, "output_tokens": 2}))
     response = client.post("/api/evaluation/live", json={"confirmed": True})
     assert response.status_code == 201, response.text
-    assert len(recorded) == 3
+    # Each provider response is charged to both its account and the site budget.
+    assert len(recorded) == 6
     assert all(day == "2026-11-30" for _, day in recorded)

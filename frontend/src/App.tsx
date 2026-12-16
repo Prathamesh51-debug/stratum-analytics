@@ -20,6 +20,7 @@ import { MetricLibrary, DecisionWorkspace, SharedMetricOverview } from './compon
 import { DeploymentWorkspace } from './components/DeploymentWorkspace'
 import { removeDraft, clearDrafts } from './services/drafts'
 import { listenForSessionChanges } from './services/session'
+import { Landing } from './components/Landing'
 
 const activeKey = 'eda-active-dataset'
 const operations: Record<CleaningOperation, string> = {
@@ -30,6 +31,9 @@ const operations: Record<CleaningOperation, string> = {
 }
 
 export default function App() {
+  const [publicRoute,setPublicRoute]=useState(()=>window.location.hash.slice(1))
+  const intendedView=useRef('overview')
+  useEffect(()=>{const changed=()=>setPublicRoute(window.location.hash.slice(1));window.addEventListener('hashchange',changed);return()=>window.removeEventListener('hashchange',changed)},[])
   const [session, setSession] = useState<Session>()
   const [sessionError, setSessionError] = useState('')
   function refreshSession() {
@@ -48,9 +52,11 @@ export default function App() {
     window.addEventListener('eda-auth-expired', expired)
     return () => window.removeEventListener('eda-auth-expired', expired)
   }, [])
-  if (sessionError) return <main><p className="notice error" role="alert">{sessionError}</p><button onClick={refreshSession}>Retry connection</button></main>
+  const go=(route:string)=>{window.location.hash=route;window.scrollTo({top:0,behavior:'instant'})}
+  if (publicRoute==='home'||(!session?.user&&publicRoute==='')) return <Landing signedIn={!!session?.user} onSignIn={()=>{intendedView.current='overview';go(session?.user?'overview':'signin')}} onSignUp={()=>{intendedView.current='overview';go(session?.user?'overview':'signup')}} onWorkspace={()=>go('overview')} onDatabase={()=>{intendedView.current='sql';go(session?.user?'sql':'signin')}}/>
+  if (sessionError) return <main><p className="notice error" role="alert">{sessionError}</p><button onClick={refreshSession}>Retry connection</button><button onClick={()=>go('home')}>Back to home</button></main>
   if (!session) return <main><p role="status">Opening your workspace…</p></main>
-  if (!session.user) return <LoginScreen onLogin={refreshSession} />
+  if (!session.user) return <LoginScreen onLogin={()=>{go(intendedView.current);refreshSession()}} mode={publicRoute==='signup'?'signup':'signin'} registrationEnabled={!!session.registration_enabled} onMode={mode=>go(mode)} onHome={()=>go('home')} />
   return <WorkspaceApp key={session.user.id} session={session} onSessionChange={refreshSession} />
 }
 
@@ -217,7 +223,7 @@ function WorkspaceApp({ session, onSessionChange }: { session: Session; onSessio
       {readOnly && <p className="notice">Viewer access. An administrator can share a working-copy dataset with your account.</p>}
       {!readOnly && <>
       <div className="view-panel" hidden={view !== 'sql'}>
-        <SqlWorkspace datasets={datasets} activeId={selected} onDataset={selectDerived} allowPostgres={session.user?.role === 'admin'} revision={dataRevision} draftKey={`${session.user!.id}:sql`} />
+        <SqlWorkspace datasets={datasets} activeId={selected} onDataset={selectDerived} allowPostgres allowServerPostgres={session.user?.role === 'admin'} revision={dataRevision} draftKey={`${session.user!.id}:sql`} />
       </div><div className="view-panel" hidden={view !== 'joins'}>
         <JoinWorkspace datasets={datasets} activeId={selected} onDataset={selectDerived} revision={dataRevision} />
       </div><div className="view-panel" hidden={view !== 'reports'}>

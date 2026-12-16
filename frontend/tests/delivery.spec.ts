@@ -6,7 +6,7 @@ test('SQL, joins, business definitions, quality rules, workflows and benchmark',
   const ids: string[] = []
   const errors: string[] = []
   page.on('pageerror', error => errors.push(error.message))
-  await page.goto('/')
+  await page.goto('/#signin')
   await expect(page.getByRole('heading', { name: /^(Analytics overview|Sign in to Stratum Analytics)$/ })).toBeVisible()
   if (await page.getByRole('heading', { name: 'Sign in to Stratum Analytics' }).isVisible()) {
     await page.getByLabel('Username', { exact: true }).fill(process.env.EDA_TEST_USERNAME || 'analyst')

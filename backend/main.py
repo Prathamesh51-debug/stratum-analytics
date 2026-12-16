@@ -147,8 +147,12 @@ def analyst(request: ChatRequest):
         folder = store.path(request.dataset_id)
         ledger = UsageLedger(store.root / ".system")
         reservation_day = ledger.reserve()
+        owner_ledger = UsageLedger(store._base_root / '.system' / 'provider-budget', site=True) if API_KEY else None
+        owner_day = owner_ledger.reserve() if owner_ledger else None
         result = chat(folder, store.frame(folder), request)
         ledger.record(result.usage, day=reservation_day)
+        if owner_ledger:
+            owner_ledger.record(result.usage, day=owner_day)
         return result
 
 

@@ -4,6 +4,7 @@ import secrets
 import time
 import hashlib
 import logging
+import os
 from uuid import uuid4
 from collections import defaultdict
 from threading import Lock
@@ -23,6 +24,11 @@ COOKIE = "eda_session"
 attempts = defaultdict(list)
 attempt_lock = Lock()
 MAX_ATTEMPT_KEYS = 4096
+registration_attempts = defaultdict(list)
+
+
+def signup_enabled():
+    return os.getenv('EDA_ALLOW_SIGNUP', 'true').lower() == 'true'
 
 
 def _authenticate(request, service, username, password):
@@ -114,7 +120,7 @@ def install_access(app, store):
                 response.headers['Cache-Control'] = 'no-store'
             platform.record(request_id, request.method, request.url.path, response.status_code, (time.monotonic() - started) * 1000)
             return response
-        public = request.url.path in {"/", "/favicon.png", "/favicon.svg", "/api/health", "/api/auth/login", "/api/auth/session", "/api/auth/setup"} or request.url.path.startswith("/assets/")
+        public = request.url.path in {"/", "/favicon.png", "/favicon.svg", "/api/health", "/api/auth/login", "/api/auth/register", "/api/auth/session", "/api/auth/setup"} or request.url.path.startswith("/assets/")
         if request.method not in {"GET", "HEAD", "OPTIONS"}:
             origin = request.headers.get("origin")
             allowed = {str(request.base_url).rstrip("/")}
@@ -211,6 +217,11 @@ class NewAccount(Login):
     role: Literal["admin", "analyst", "viewer"] = "analyst"
 
 
+class Registration(Login):
+    model_config = {'extra': 'forbid'}
+    password: str = Field(min_length=12, max_length=1024)
+
+
 class ShareDataset(BaseModel):
     dataset_id: str
 
@@ -241,7 +252,33 @@ def build_router(store):
 
     @router.get("/session")
     def session(request: Request):
-        return {"user": request.state.user, "authentication_enabled": bool(accounts(store).list_users())}
+        return {"user": request.state.user, "authentication_enabled": bool(accounts(store).list_users()),
+                "registration_enabled": signup_enabled() and bool(accounts(store).list_users())}
+
+    @router.post('/register', status_code=201)
+    def register(body: Registration, request: Request, response: Response):
+        if not signup_enabled():
+            raise HTTPException(403, 'Public registration is closed. Ask an administrator for an account.')
+        if request.state.user and request.state.user['id'] != 'local':
+            raise HTTPException(409, 'Sign out before creating a different account.')
+        address = request.client.host if request.client else 'unknown'
+        key = (str(store._base_root.resolve()), address)
+        now = time.monotonic()
+        with attempt_lock:
+            for current in list(registration_attempts):
+                registration_attempts[current] = [stamp for stamp in registration_attempts[current] if now - stamp < 3600]
+                if not registration_attempts[current]:
+                    del registration_attempts[current]
+            if len(registration_attempts.get(key, [])) >= 5 or len(registration_attempts) >= MAX_ATTEMPT_KEYS:
+                raise HTTPException(429, 'Registration limit reached. Please retry later.', headers={'Retry-After': '3600'})
+            registration_attempts[key].append(now)
+        service = accounts(store)
+        try:
+            user = service.register_user(body.username, body.password, limit=int(os.getenv('EDA_MAX_ACCOUNTS', '50')))
+        except ValueError as exc:
+            raise HTTPException(422, str(exc)) from None
+        cookie(response, service, user, request, body.password)
+        return user
 
     @router.post("/login")
     def login(body: Login, request: Request, response: Response):

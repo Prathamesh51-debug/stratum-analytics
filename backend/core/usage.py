@@ -6,9 +6,10 @@ from fastapi import HTTPException
 
 
 class UsageLedger:
-    def __init__(self, root):
+    def __init__(self, root, *, site=False):
         root.mkdir(parents=True, exist_ok=True)
         self.path = root / "usage.sqlite3"
+        self.prefix = 'EDA_SITE_DAILY' if site else 'EDA_DAILY'
 
     def connection(self):
         connection = sqlite3.connect(self.path, timeout=30)
@@ -24,8 +25,8 @@ class UsageLedger:
         finally:
             connection.close()
         return {**(dict(row) if row else {"day": day, "requests": 0, "input_tokens": 0, "output_tokens": 0}),
-                "request_limit": int(os.getenv("EDA_DAILY_CHAT_LIMIT", "100")),
-                "token_limit": int(os.getenv("EDA_DAILY_TOKEN_LIMIT", "1000000"))}
+                "request_limit": int(os.getenv(self.prefix + "_CHAT_LIMIT", "100")),
+                "token_limit": int(os.getenv(self.prefix + "_TOKEN_LIMIT", "1000000"))}
 
     def reserve(self):
         day = datetime.now(timezone.utc).date().isoformat()
@@ -36,9 +37,10 @@ class UsageLedger:
                 row = connection.execute("SELECT * FROM daily WHERE day=?", (day,)).fetchone()
                 requests = row["requests"] if row else 0
                 tokens = row["input_tokens"] + row["output_tokens"] if row else 0
-                if (requests >= int(os.getenv("EDA_DAILY_CHAT_LIMIT", "100")) or
-                        tokens >= int(os.getenv("EDA_DAILY_TOKEN_LIMIT", "1000000"))):
-                    raise HTTPException(429, "This workspace reached its daily analyst usage limit.")
+                if (requests >= int(os.getenv(self.prefix + "_CHAT_LIMIT", "100")) or
+                        tokens >= int(os.getenv(self.prefix + "_TOKEN_LIMIT", "1000000"))):
+                    message = "The site's shared daily AI allowance is reached. Local analytics and SQL remain available." if self.prefix == 'EDA_SITE_DAILY' else "This workspace reached its daily analyst usage limit."
+                    raise HTTPException(429, message)
                 connection.execute("INSERT INTO daily VALUES(?,1,0,0) ON CONFLICT(day) DO UPDATE SET requests=requests+1", (day,))
         finally:
             connection.close()

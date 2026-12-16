@@ -251,7 +251,9 @@ def _dsn(secret=None):
 def postgres_connection(secret=None):
     # Each request owns its connection. Credentials never enter dataset or saved-query metadata.
     try:
-        with psycopg.connect(_dsn(secret), connect_timeout=5, autocommit=True) as connection:
+        from services.database_boundary import connection_parameters
+        supplied = connection_parameters(_dsn(secret)) if secret is not None else {}
+        with psycopg.connect('' if secret is not None else _dsn(), **supplied, connect_timeout=5, autocommit=True) as connection:
             with connection.transaction():
                 with connection.cursor() as cursor:
                     cursor.execute('SET TRANSACTION READ ONLY')

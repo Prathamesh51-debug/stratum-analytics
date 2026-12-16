@@ -143,6 +143,20 @@ class AccountStore:
         safe_audit(self.root, "user.created", {"user_id": user["id"], "role": role})
         return user
 
+    def register_user(self, username, password, limit=50):
+        """Public registration cannot select a role or win an administrator race."""
+        self._validate(username, password, 'analyst')
+        with self._connect() as connection:
+            connection.execute('BEGIN IMMEDIATE')
+            count = connection.execute('SELECT COUNT(*) FROM users').fetchone()[0]
+            if not count:
+                raise ValueError('An administrator must initialize this service before registration opens.')
+            if count >= limit:
+                raise ValueError('Registration capacity is reached. Contact the workspace administrator.')
+            user = self._insert(connection, username, password, 'analyst')
+        safe_audit(self.root, 'user.registered', {'user_id': user['id'], 'role': 'analyst'})
+        return user
+
     def authenticate(self, username, password):
         if (not isinstance(username, str) or not 3 <= len(username) <= 64 or
                 not isinstance(password, str) or not 1 <= len(password) <= 1024):

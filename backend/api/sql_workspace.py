@@ -11,7 +11,7 @@ from core.workspace_context import workspace_user
 
 class ConnectionRequest(BaseModel):
     model_config = ConfigDict(extra='forbid')
-    dsn: SecretStr | None = None
+    dsn: SecretStr | None = Field(default=None, max_length=4096)
 
 
 class SchemaRequest(ConnectionRequest):
@@ -36,18 +36,19 @@ class SavedQueryRequest(BaseModel):
 def build_router(store):
     router = APIRouter(prefix='/api/sql', tags=['SQL workspace'])
 
-    def require_postgres_access():
+    def require_postgres_access(dsn=None):
         user = workspace_user.get()
-        if user and user["role"] != "admin":
+        if dsn is None and user and user["role"] != "admin":
             raise HTTPException(403, "Only administrators can access the server-configured PostgreSQL source. Share query-result datasets with other accounts.")
 
     @router.get('/connection')
     def connection_status():
-        return {'configured': bool(os.getenv('EDA_POSTGRES_DSN'))}
+        user = workspace_user.get()
+        return {'configured': bool(os.getenv('EDA_POSTGRES_DSN')) if not user or user['role'] == 'admin' else False}
 
     @router.post('/connection/test')
     def connection_test(request: ConnectionRequest):
-        require_postgres_access()
+        require_postgres_access(request.dsn)
         return sql.test_postgres(request.dsn)
 
     @router.get('/schema')
@@ -62,13 +63,13 @@ def build_router(store):
     @router.post('/schema')
     def request_schema(request: SchemaRequest):
         if request.source == 'postgres':
-            require_postgres_access()
+            require_postgres_access(request.dsn)
         return sql.upload_schema(store, request.dataset_ids) if request.source == 'uploads' else sql.postgres_schema(request.dsn)
 
     @router.post('/query')
     def query(request: QueryRequest):
         if request.source == 'postgres':
-            require_postgres_access()
+            require_postgres_access(request.dsn)
         return sql.execute_query(store, request)
 
     @router.get('/saved')

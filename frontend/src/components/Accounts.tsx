@@ -6,24 +6,31 @@ import { clearDrafts } from '../services/drafts'
 import { invalidateSession } from '../services/session'
 
 export type User = { id: string; username: string; role: 'admin' | 'analyst' | 'viewer'; disabled?: boolean }
-export type Session = { user: User | null; authentication_enabled: boolean }
+export type Session = { user: User | null; authentication_enabled: boolean; registration_enabled?: boolean }
 
-export function LoginScreen({ onLogin }: { onLogin: () => void }) {
+export function LoginScreen({ onLogin, mode='signin', registrationEnabled=false, onMode, onHome }: { onLogin: () => void; mode?:'signin'|'signup'; registrationEnabled?:boolean; onMode?:(mode:'signin'|'signup')=>void;onHome?:()=>void }) {
   const [username, setUsername] = useState('')
   const [password, setPassword] = useState('')
   const [error, setError] = useState('')
   const [busy, setBusy] = useState(false)
+  const [confirmation,setConfirmation]=useState('')
+  const signingUp=mode==='signup'
+  useEffect(()=>{setPassword('');setConfirmation('');setError('');document.title=`${mode==='signup'?'Create an account':'Sign in'} · Stratum Analytics`},[mode])
   async function submit(event: FormEvent) {
     event.preventDefault(); setBusy(true); setError('')
-    try { await client.post('/auth/login', { username, password }); setPassword(''); onLogin() }
+    if(signingUp&&password!==confirmation){setError('The passwords do not match.');setBusy(false);return}
+    try { await client.post(signingUp?'/auth/register':'/auth/login', { username, password }); setPassword('');setConfirmation(''); onLogin() }
     catch (failure) { setError(errorText(failure)) }
     finally { setBusy(false) }
   }
-  return <main className="login-page"><section className="panel"><LockKeyhole size={28} /><h1>Sign in to Stratum Analytics</h1><p className="muted">Access your datasets, saved reports, and analysis workspace.</p>
+  return <main className="login-page"><section className="panel"><div className="auth-brand"><LockKeyhole size={22}/>Stratum Analytics</div><h1>{signingUp?'Create your account':'Sign in to Stratum Analytics'}</h1><p className="muted login-context">{signingUp?'Get a separate workspace for your datasets, queries, and analysis.':'Sign in to upload a CSV, connect a database, or return to your analysis.'}</p>
     {error && <p className="notice error" role="alert">{error}</p>}
-    <form onSubmit={submit} className="login-form"><label>Username<input autoComplete="username" value={username} onChange={event => setUsername(event.target.value)} required autoFocus /></label>
-      <label>Password<input type="password" autoComplete="current-password" value={password} onChange={event => setPassword(event.target.value)} required /></label>
-      <button className="primary" disabled={busy}>{busy ? 'Signing in…' : 'Sign in'}</button></form>
+    {signingUp&&!registrationEnabled?<p className="notice">Registration is currently unavailable. Sign in with an existing account or ask the administrator for access.</p>:<form onSubmit={submit} className="login-form"><label>Username<input autoComplete="username" value={username} onChange={event => setUsername(event.target.value)} minLength={3} maxLength={64} pattern="[A-Za-z0-9][A-Za-z0-9_.\-]{2,63}" required autoFocus /></label>
+      <label>Password<input type="password" autoComplete={signingUp?'new-password':'current-password'} minLength={signingUp?12:1} maxLength={1024} value={password} onChange={event => setPassword(event.target.value)} required /></label>
+      {signingUp&&<label>Confirm password<input type="password" autoComplete="new-password" minLength={12} maxLength={1024} required value={confirmation} onChange={event=>setConfirmation(event.target.value)}/></label>}
+      <button className="primary" disabled={busy}>{busy?(signingUp?'Creating account…':'Signing in…'):(signingUp?'Create account':'Sign in')}</button></form>}
+    {signingUp&&<p className="signup-note">Choose a username and a password of at least 12 characters. This demo uses username accounts, not email accounts. Keep your password safe; contact the administrator if you lose access.</p>}
+    <div className="auth-public-links"><button onClick={onHome}>Back to home</button>{(signingUp||registrationEnabled)&&<button onClick={()=>onMode?.(signingUp?'signin':'signup')}>{signingUp?'Already have an account? Sign in':'New here? Create an account'}</button>}</div>
   </section></main>
 }
 

@@ -132,7 +132,8 @@ def test_sql_postgres_uses_read_only_transaction_and_private_credentials(sql_cli
         return Connection()
 
     monkeypatch.setattr(sql.psycopg, 'connect', connect)
-    secret = 'postgresql://analyst:secret-password@localhost/db'
+    monkeypatch.setattr('services.database_boundary.socket.getaddrinfo', lambda *args, **kwargs: [(2,1,6,'',('93.184.216.34',5432))])
+    secret = 'postgresql://analyst:secret-password@database.example/db'
     assert client.post('/api/sql/connection/test', json={'dsn': secret}).json() == {'connected': True, 'read_only': True}
     result = client.post('/api/sql/query', json={'source': 'postgres', 'dsn': secret, 'query': 'SELECT 123 AS value', 'materialize': True})
     assert result.status_code == 200, result.text
