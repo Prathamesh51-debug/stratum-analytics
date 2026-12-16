@@ -1,0 +1,19 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "vite",
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "routes": [
+    {
+      "src": "/api/(.*)",
+      "dest": "${EDA_BACKEND_URL}/api/$1",
+      "env": ["EDA_BACKEND_URL"],
+      "headers": {
+        "Cache-Control": "no-store",
+        "x-vercel-enable-rewrite-caching": "0"
+      }
+    },
+    { "handle": "filesystem" },
+    { "src": "/(.*)", "dest": "/index.html" }
+  ]
+}

@@ -118,6 +118,7 @@ def install_access(app, store):
         if request.method not in {"GET", "HEAD", "OPTIONS"}:
             origin = request.headers.get("origin")
             allowed = {str(request.base_url).rstrip("/")}
+            allowed.update(config.ALLOWED_ORIGINS)
             if not config.PRODUCTION:
                 allowed.update({"http://localhost:5173", "http://127.0.0.1:5173"})
             if origin and origin not in allowed:
