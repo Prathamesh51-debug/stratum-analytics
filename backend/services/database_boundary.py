@@ -1,12 +1,35 @@
 """Public PostgreSQL connections: restricted parameters, verified TLS, pinned public IP."""
 import ipaddress
 import socket
+import time
+from threading import Lock
 from urllib.parse import parse_qsl, unquote, urlsplit
 
 from fastapi import HTTPException
+from core.workspace_context import workspace_user
+
+_attempts = {}
+_attempt_lock = Lock()
+
+
+def connection_budget():
+    actor = workspace_user.get()
+    if not actor or actor['id'] == 'local':
+        return
+    now = time.monotonic()
+    with _attempt_lock:
+        for identifier in list(_attempts):
+            _attempts[identifier] = [stamp for stamp in _attempts[identifier] if now - stamp < 60]
+            if not _attempts[identifier]:
+                del _attempts[identifier]
+        recent = _attempts.get(actor['id'], [])
+        if len(recent) >= 20 or (actor['id'] not in _attempts and len(_attempts) >= 4096):
+            raise HTTPException(429, 'Database connection limit reached. Retry in a minute.', headers={'Retry-After': '60'})
+        _attempts[actor['id']] = [*recent, now]
 
 
 def connection_parameters(dsn):
+    connection_budget()
     try:
         parsed = urlsplit(dsn)
         parameters = parse_qsl(parsed.query, strict_parsing=True)

@@ -94,6 +94,22 @@ def test_public_database_connection_pins_dns_and_verifies_hostname(monkeypatch):
     assert result['password']=='p@ssword'
 
 
+def test_customer_database_attempts_are_rate_limited(monkeypatch):
+    from services import database_boundary as boundary
+    boundary._attempts.clear()
+    monkeypatch.setattr(boundary.socket,'getaddrinfo',lambda *a,**kw:[(2,1,6,'',('93.184.216.34',5432))])
+    token=workspace_user.set({'id':'connection-rate-test','role':'analyst','username':'alice'})
+    try:
+        for _ in range(20):
+            connection_parameters('postgresql://reader:password@db.example/reporting')
+        with pytest.raises(HTTPException) as failure:
+            connection_parameters('postgresql://reader:password@db.example/reporting')
+        assert failure.value.status_code==429 and failure.value.headers['Retry-After']=='60'
+    finally:
+        workspace_user.reset(token)
+        boundary._attempts.clear()
+
+
 def test_mixed_public_and_private_dns_answers_fail_closed(monkeypatch):
     monkeypatch.setattr('services.database_boundary.socket.getaddrinfo',lambda *a,**kw:[(2,1,6,'',('93.184.216.34',5432)),(2,1,6,'',('10.0.0.1',5432))])
     with pytest.raises(HTTPException):

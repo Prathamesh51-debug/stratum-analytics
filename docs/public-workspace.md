@@ -46,6 +46,8 @@ public; the actual connection pins a validated address while retaining hostname
 verification. TLS uses the system certificate roots and verifies the hostname.
 Internal addresses, cloud metadata endpoints, Unix sockets, arbitrary libpq
 parameters, certificate-file paths, and DNS rebinding to a private host are blocked.
+User-supplied database operations are limited to 20 connection attempts per
+account per minute, including failed attempts, with a bounded in-memory limiter.
 
 Credentials are held in component memory and sent only to the backend for each
 explicit operation. They are not put in saved queries, browser storage, reports,
