@@ -4,8 +4,8 @@ import type { Page } from '@playwright/test'
 async function enter(page: Page) {
   page.setDefaultTimeout(12000)
   await page.goto('/')
-  await expect(page.getByRole('heading', { name: /^(Dataset workspace|Sign in to EDA Agent)$/ })).toBeVisible()
-  if (await page.getByRole('heading', { name: 'Sign in to EDA Agent' }).isVisible()) {
+  await expect(page.getByRole('heading', { name: /^(Analytics overview|Sign in to Stratum Analytics)$/ })).toBeVisible()
+  if (await page.getByRole('heading', { name: 'Sign in to Stratum Analytics' }).isVisible()) {
     await page.getByLabel('Username', { exact: true }).fill(process.env.EDA_TEST_USERNAME || 'analyst')
     await page.getByLabel('Password', { exact: true }).fill(process.env.EDA_TEST_PASSWORD || '')
     await page.getByRole('button', { name: 'Sign in', exact: true }).click()
@@ -25,7 +25,7 @@ test('Excel validation appears inside the app with CSV recovery', async ({ page 
     await page.getByRole('button', { name: 'Excel', exact: true }).or(page.getByRole('link', { name: 'Excel', exact: true })).click()
     await expect(page.getByRole('alert')).toContainText('unsupported Excel/XML character')
     await expect(page.getByRole('link', { name: 'CSV', exact: true })).toBeVisible()
-    await expect(page.getByRole('heading', { name: 'Dataset workspace', exact: true })).toBeVisible()
+    await expect(page.getByRole('heading', { name: 'Analytics overview', exact: true })).toBeVisible()
   } finally { await page.request.delete(`/api/dataset/${id}`) }
 })
 test('sign out invalidates another tab and prevents private draft recreation', async ({ page, context }) => {
@@ -39,7 +39,7 @@ test('sign out invalidates another tab and prevents private draft recreation', a
     const key = `eda-draft:v1:${session.user.id}:sql`
     await page.getByRole('button', { name: 'Accounts and access', exact: true }).click()
     await page.getByRole('button', { name: 'Sign out', exact: true }).click()
-    await expect(other.getByRole('heading', { name: 'Sign in to EDA Agent' })).toBeVisible()
+    await expect(other.getByRole('heading', { name: 'Sign in to Stratum Analytics' })).toBeVisible()
     expect(await other.evaluate(key => localStorage.getItem(key), key)).toBeNull()
   } finally {
     await page.request.post('/api/auth/login', { data: { username: process.env.EDA_TEST_USERNAME || 'analyst', password: process.env.EDA_TEST_PASSWORD } })

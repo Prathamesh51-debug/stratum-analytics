@@ -1,7 +1,7 @@
 # Free demo: local workspace cache is checkpointed to external Neon PostgreSQL.
 services:
   - type: web
-    name: eda-agent
+    name: stratum-api
     runtime: docker
     plan: free
     branch: main
@@ -27,5 +27,7 @@ services:
         sync: false
       - key: EDA_WORKSPACE_NAME
         value: eda-agent
+      - key: EDA_ALLOWED_ORIGINS
+        sync: false
       - key: OPENAI_MODEL
         value: gpt-5.4-mini

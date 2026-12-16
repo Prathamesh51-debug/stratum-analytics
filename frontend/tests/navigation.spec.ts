@@ -3,8 +3,8 @@ import { mkdir } from 'node:fs/promises'
 
 test('focused navigation preserves data and keeps accounts in the top bar', async ({ page }) => {
   await page.goto('/')
-  await expect(page.getByRole('heading', { name: /^(Dataset workspace|Sign in to EDA Agent)$/ })).toBeVisible()
-  if (await page.getByRole('heading', { name: 'Sign in to EDA Agent' }).isVisible()) {
+  await expect(page.getByRole('heading', { name: /^(Analytics overview|Sign in to Stratum Analytics)$/ })).toBeVisible()
+  if (await page.getByRole('heading', { name: 'Sign in to Stratum Analytics' }).isVisible()) {
     await page.getByLabel('Username', { exact: true }).fill(process.env.EDA_TEST_USERNAME || 'analyst')
     await page.getByLabel('Password', { exact: true }).fill(process.env.EDA_TEST_PASSWORD || '')
     await page.getByRole('button', { name: 'Sign in', exact: true }).click()

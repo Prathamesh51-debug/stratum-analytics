@@ -19,7 +19,7 @@ export function LoginScreen({ onLogin }: { onLogin: () => void }) {
     catch (failure) { setError(errorText(failure)) }
     finally { setBusy(false) }
   }
-  return <main className="login-page"><section className="panel"><LockKeyhole size={28} /><h1>Sign in to EDA Agent</h1><p className="muted">Access your datasets, saved reports, and analysis workspace.</p>
+  return <main className="login-page"><section className="panel"><LockKeyhole size={28} /><h1>Sign in to Stratum Analytics</h1><p className="muted">Access your datasets, saved reports, and analysis workspace.</p>
     {error && <p className="notice error" role="alert">{error}</p>}
     <form onSubmit={submit} className="login-form"><label>Username<input autoComplete="username" value={username} onChange={event => setUsername(event.target.value)} required autoFocus /></label>
       <label>Password<input type="password" autoComplete="current-password" value={password} onChange={event => setPassword(event.target.value)} required /></label>

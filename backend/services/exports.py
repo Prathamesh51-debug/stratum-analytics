@@ -333,10 +333,10 @@ def make_report(path, metadata, frame, folder, run=None):
         canvas.saveState()
         canvas.setFont("Helvetica", 8)
         canvas.setFillColor(colors.HexColor("#53615e"))
-        canvas.drawString(document.leftMargin, 36, "EDA Agent report")
+        canvas.drawString(document.leftMargin, 36, "Stratum Analytics report")
         canvas.drawRightString(document.pagesize[0] - document.rightMargin, 36, f"Page {document.page}")
         canvas.restoreState()
 
-    SimpleDocTemplate(output, title="EDA Agent report").build(story, onFirstPage=page_footer, onLaterPages=page_footer)
+    SimpleDocTemplate(output, title="Stratum Analytics report").build(story, onFirstPage=page_footer, onLaterPages=page_footer)
     path.write_bytes(output.getvalue())
     return output.getvalue()

@@ -76,7 +76,7 @@ export function errorText(error: unknown) {
     }
     if (Array.isArray(detail)) return detail.map(item => item.msg || 'Check the submitted values.').join(' ')
     if (error.response) return 'The request could not be completed. Check your inputs and try again.'
-    return 'Could not reach EDA Agent. Check that the backend is running.'
+    return 'Could not reach Stratum Analytics. Check that the backend is running.'
   }
   return error instanceof Error ? error.message : 'Something interrupted the request.'
 }

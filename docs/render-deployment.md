@@ -1,13 +1,13 @@
 # Free Render demo deployment
 
 The repository is private. Connect Render to GitHub and grant access to
-`Prathamesh51-debug/EDA-Agent` only. The deployed web service has a public URL;
+`Prathamesh51-debug/stratum-analytics` only. The deployed web service has a public URL;
 the app requires an account to use its protected APIs.
 
 ## Deploy
 
 1. In the Render dashboard, choose **New > Blueprint**.
-2. Connect GitHub if needed and select the private `EDA-Agent` repository.
+2. Connect GitHub if needed and select the private `stratum-analytics` repository.
 3. Select `main` and use the root `render.yaml` file.
 4. Supply `EDA_WORKSPACE_DSN` using the pooled connection string for the
    dedicated Neon `eda-agent` project and `eda_workspace` database. Keep

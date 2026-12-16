@@ -1,11 +1,11 @@
-import { Activity, BarChart3, ChevronRight, Database, GitMerge, LayoutDashboard, Menu, MessageSquare, PanelLeftClose, ShieldCheck, SlidersHorizontal, Table2, TerminalSquare, UserRound, X } from 'lucide-react'
+import { Activity, Layers3, BarChart3, ChevronRight, Database, GitMerge, LayoutDashboard, Menu, MessageSquare, PanelLeftClose, ShieldCheck, SlidersHorizontal, Table2, TerminalSquare, UserRound, X } from 'lucide-react'
 import { useEffect, useRef, useState } from 'react'
 import type { ReactNode } from 'react'
 import type { Session } from './Accounts'
 import type { Health } from '../types'
 
 export const destinations = [
-  { id: 'overview', label: 'Overview', title: 'Dataset workspace', description: 'Understand your data before making a decision.', icon: LayoutDashboard, viewer: true },
+  { id: 'overview', label: 'Overview', title: 'Analytics overview', description: 'Understand your data before making a decision.', icon: LayoutDashboard, viewer: true },
   { id: 'data', label: 'Data preview', title: 'Data preview', description: 'Inspect the working data. Search records and review the source values.', icon: Table2, viewer: true },
   { id: 'cleaning', label: 'Clean data', title: 'Clean data', description: 'Review a change, apply it to the working copy, and undo it when needed.', icon: SlidersHorizontal },
   { id: 'analysis', label: 'Analyst & canvas', title: 'Analyst & canvas', description: 'Ask a question, inspect the evidence, and build your analysis canvas.', icon: MessageSquare },
@@ -62,7 +62,7 @@ export function AppShell({ children, view, onNavigate, menuOpen, onMenu, session
     <a className="skip-main" href="#main-content" onClick={event => { event.preventDefault(); document.getElementById('main-content')?.focus() }}>Skip to content</a>
     <header className="app-header">
       <div className="header-start"><button ref={menuButton} className="mobile-menu icon-button" aria-label={menuOpen ? 'Close navigation' : 'Open navigation'} aria-expanded={menuOpen} aria-controls="app-navigation" onClick={() => onMenu(!menuOpen)}>{menuOpen ? <X size={20} /> : <Menu size={20} />}</button>
-        <a className="brand" href="#overview" onClick={() => onNavigate('overview')} aria-label="EDA Agent workspace"><span className="brand-mark"><Activity size={21} /></span><span>EDA Agent</span></a>
+        <a className="brand" href="#overview" onClick={() => onNavigate('overview')} aria-label="Stratum Analytics workspace"><span className="brand-mark"><Layers3 size={21} /></span><span>Stratum Analytics</span></a>
         <span className="header-divider" /><span className="header-location">Analytics workspace <ChevronRight size={14} /> <strong>{view === 'accounts' ? 'Accounts and access' : current?.label}</strong></span>
       </div>
       <div className="header-end"><span className={`connection-pill ${health ? 'connected' : ''}`}><i />{health?.analyst === 'openai' ? 'OpenAI connected' : health ? 'Local analysis' : 'Connecting'}</span>

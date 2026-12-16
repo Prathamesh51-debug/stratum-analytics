@@ -4,8 +4,8 @@ import type { Page } from '@playwright/test'
 async function enter(page: Page) {
   page.setDefaultTimeout(10000)
   await page.goto('/')
-  await expect(page.getByRole('heading', { name: /^(Dataset workspace|Sign in to EDA Agent)$/ })).toBeVisible()
-  if (await page.getByRole('heading', { name: 'Sign in to EDA Agent' }).isVisible()) {
+  await expect(page.getByRole('heading', { name: /^(Analytics overview|Sign in to Stratum Analytics)$/ })).toBeVisible()
+  if (await page.getByRole('heading', { name: 'Sign in to Stratum Analytics' }).isVisible()) {
     await page.getByLabel('Username', { exact: true }).fill(process.env.EDA_TEST_USERNAME || 'analyst')
     await page.getByLabel('Password', { exact: true }).fill(process.env.EDA_TEST_PASSWORD || '')
     await page.getByRole('button', { name: 'Sign in', exact: true }).click()
@@ -195,7 +195,7 @@ test('an expired session returns the user to sign-in instead of leaving stale au
   await enter(page)
   await page.route('**/api/dataset', route => route.fulfill({ status: 401, contentType: 'application/json', body: JSON.stringify({ detail: 'Session expired' }) }))
   await page.reload()
-  await expect(page.getByRole('heading', { name: 'Sign in to EDA Agent' })).toBeVisible()
+  await expect(page.getByRole('heading', { name: 'Sign in to Stratum Analytics' })).toBeVisible()
   await expect(page.getByRole('button', { name: 'Accounts and access', exact: true })).toHaveCount(0)
   await page.route('**/api/auth/login', route => route.fulfill({ status: 401, contentType: 'application/json', body: JSON.stringify({ detail: 'Username or password is incorrect.' }) }))
   await page.getByLabel('Username', { exact: true }).fill('incorrect-account')

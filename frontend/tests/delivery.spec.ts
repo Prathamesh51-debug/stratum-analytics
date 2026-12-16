@@ -7,13 +7,13 @@ test('SQL, joins, business definitions, quality rules, workflows and benchmark',
   const errors: string[] = []
   page.on('pageerror', error => errors.push(error.message))
   await page.goto('/')
-  await expect(page.getByRole('heading', { name: /^(Dataset workspace|Sign in to EDA Agent)$/ })).toBeVisible()
-  if (await page.getByRole('heading', { name: 'Sign in to EDA Agent' }).isVisible()) {
+  await expect(page.getByRole('heading', { name: /^(Analytics overview|Sign in to Stratum Analytics)$/ })).toBeVisible()
+  if (await page.getByRole('heading', { name: 'Sign in to Stratum Analytics' }).isVisible()) {
     await page.getByLabel('Username', { exact: true }).fill(process.env.EDA_TEST_USERNAME || 'analyst')
     await page.getByLabel('Password', { exact: true }).fill(process.env.EDA_TEST_PASSWORD || '')
     await page.getByRole('button', { name: 'Sign in', exact: true }).click()
   }
-  await expect(page.getByRole('heading', { name: 'Dataset workspace' })).toBeVisible()
+  await expect(page.getByRole('heading', { name: 'Analytics overview' })).toBeVisible()
   async function upload(name: string) {
     const response = await page.request.post('/api/dataset/upload', { multipart: {
       file: { name, mimeType: 'text/csv', buffer: await readFile(`../sample_data/${name}`) },

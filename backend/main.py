@@ -32,7 +32,7 @@ from core import cloud_workspace
 cloud = cloud_workspace.configure(config.STORAGE_DIR)
 store = DatasetStore(config.STORAGE_DIR)
 MAX_UPLOAD = 25 * 1024 * 1024
-app = FastAPI(title="EDA Agent", version="1.0")
+app = FastAPI(title="Stratum Analytics", version="1.0")
 app.add_middleware(CORSMiddleware, allow_origins=["http://localhost:5173", "http://127.0.0.1:5173"],
                    allow_methods=["*"], allow_headers=["*"])
 
@@ -248,6 +248,10 @@ def delete(dataset_id: str):
 
 if config.FRONTEND_DIR.is_dir():
     app.mount("/assets", StaticFiles(directory=config.FRONTEND_DIR / "assets"), name="assets")
+
+    @app.get("/favicon.svg", include_in_schema=False)
+    def brand_icon():
+        return FileResponse(config.FRONTEND_DIR / "favicon.svg", media_type="image/svg+xml")
 
     @app.get("/favicon.png", include_in_schema=False)
     def favicon():

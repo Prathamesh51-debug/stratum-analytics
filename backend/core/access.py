@@ -114,7 +114,7 @@ def install_access(app, store):
                 response.headers['Cache-Control'] = 'no-store'
             platform.record(request_id, request.method, request.url.path, response.status_code, (time.monotonic() - started) * 1000)
             return response
-        public = request.url.path in {"/", "/favicon.png", "/api/health", "/api/auth/login", "/api/auth/session", "/api/auth/setup"} or request.url.path.startswith("/assets/")
+        public = request.url.path in {"/", "/favicon.png", "/favicon.svg", "/api/health", "/api/auth/login", "/api/auth/session", "/api/auth/setup"} or request.url.path.startswith("/assets/")
         if request.method not in {"GET", "HEAD", "OPTIONS"}:
             origin = request.headers.get("origin")
             allowed = {str(request.base_url).rstrip("/")}
@@ -133,7 +133,7 @@ def install_access(app, store):
             logging.getLogger('eda.requests').error('authentication_dependency_failed request_id=%s', request_id)
             return finish(JSONResponse(status_code=503, content={'detail': 'Account storage is unavailable. Retry after checking readiness.'}))
         if not user and not public:
-            return finish(Response(status_code=401, headers={"WWW-Authenticate": 'Basic realm="EDA Agent"'}))
+            return finish(Response(status_code=401, headers={"WWW-Authenticate": 'Basic realm="Stratum Analytics"'}))
         if user and user["role"] == "viewer" and request.method not in {"GET", "HEAD", "OPTIONS"} and request.url.path not in {"/api/auth/logout", "/api/auth/password"}:
             return finish(Response(status_code=403, content='{"detail":"Viewer accounts have read-only access."}', media_type="application/json"))
         token = workspace_user.set(user)

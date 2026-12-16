@@ -93,7 +93,7 @@ def test_pdf_long_headers_split_across_pages_and_preserve_full_heading(saved_dat
     text = pdf_text(path)
     assert "Full source headings" in text
     assert "[heading 1]" in text
-    content_text = re.sub(r"EDAAgentreportPage\d+", "", "".join(text.split()))
+    content_text = re.sub(r"StratumAnalyticsreportPage\d+", "", "".join(text.split()))
     assert heading in content_text
     assert text.count("\f") >= 2
     assert (folder / "original.csv").read_bytes() == source

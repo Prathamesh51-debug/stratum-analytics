@@ -11,13 +11,13 @@ test('uploads once, restores the dataset, analyzes, cleans, exports and deletes 
     if (response.status() >= 400) failures.push(`${response.status()} ${response.url()}`)
   })
   await page.goto('/')
-  await expect(page.getByRole('heading', { name: /^(Dataset workspace|Sign in to EDA Agent)$/ })).toBeVisible()
-  if (await page.getByRole('heading', { name: 'Sign in to EDA Agent' }).isVisible()) {
+  await expect(page.getByRole('heading', { name: /^(Analytics overview|Sign in to Stratum Analytics)$/ })).toBeVisible()
+  if (await page.getByRole('heading', { name: 'Sign in to Stratum Analytics' }).isVisible()) {
     await page.getByLabel('Username', { exact: true }).fill(process.env.EDA_TEST_USERNAME || 'analyst')
     await page.getByLabel('Password', { exact: true }).fill(process.env.EDA_TEST_PASSWORD || '')
     await page.getByRole('button', { name: 'Sign in', exact: true }).click()
   }
-  await expect(page.getByRole('heading', { name: 'Dataset workspace' })).toBeVisible()
+  await expect(page.getByRole('heading', { name: 'Analytics overview' })).toBeVisible()
   if (await page.getByRole('button', { name: 'Choose CSV', exact: true }).isVisible()) {
     await expect(page.locator('.upload-hero')).toHaveCSS('opacity', '1')
     await mkdir('../.run/screenshots', { recursive: true })

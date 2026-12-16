@@ -1,4 +1,6 @@
-# EDA Agent
+# Stratum Analytics
+
+Data Intelligence & Delivery Workspace.
 
 A React and FastAPI analytics workspace with persistent CSV datasets, local/OpenAI analysis, read-only SQL, validated joins, business metrics, reusable cleaning, versioned reports, accounts and background jobs.
 

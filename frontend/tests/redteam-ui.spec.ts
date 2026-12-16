@@ -2,8 +2,8 @@ import { expect, test } from '@playwright/test'
 
 async function enter(page: import('@playwright/test').Page) {
   await page.goto('/')
-  await expect(page.getByRole('heading', { name: /^(Dataset workspace|Sign in to EDA Agent)$/ })).toBeVisible()
-  if (await page.getByRole('heading', { name: 'Sign in to EDA Agent' }).isVisible()) {
+  await expect(page.getByRole('heading', { name: /^(Analytics overview|Sign in to Stratum Analytics)$/ })).toBeVisible()
+  if (await page.getByRole('heading', { name: 'Sign in to Stratum Analytics' }).isVisible()) {
     await page.getByLabel('Username', { exact: true }).fill(process.env.EDA_TEST_USERNAME || 'analyst')
     await page.getByLabel('Password', { exact: true }).fill(process.env.EDA_TEST_PASSWORD || '')
     await page.getByRole('button', { name: 'Sign in', exact: true }).click()
@@ -96,7 +96,7 @@ test('SQL exposes truncation and failures, clears stale results, and manages sav
     const materializing = page.waitForResponse(response => response.url().endsWith('/api/sql/query') && response.request().method() === 'POST')
     await sql.getByRole('button', { name: 'Run query', exact: true }).click()
     materializedId = (await (await materializing).json()).dataset.id
-    await expect(page.getByRole('heading', { level: 1, name: 'Dataset workspace' })).toBeVisible()
+    await expect(page.getByRole('heading', { level: 1, name: 'Analytics overview' })).toBeVisible()
     await expect(page.getByRole('status').filter({ hasText: 'truncated SQL result' })).toBeVisible()
     await page.reload()
     await expect(page.getByRole('status').filter({ hasText: 'truncated SQL result' })).toBeVisible()

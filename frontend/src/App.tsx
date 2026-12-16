@@ -86,7 +86,7 @@ function WorkspaceApp({ session, onSessionChange }: { session: Session; onSessio
     return () => window.removeEventListener('hashchange', sync)
   }, [readOnly])
   useEffect(() => {
-    document.title = `${view === 'accounts' ? 'Accounts and access' : destinations.find(item => item.id === view)?.label} · EDA Agent`
+    document.title = `${view === 'accounts' ? 'Accounts and access' : destinations.find(item => item.id === view)?.label} · Stratum Analytics`
   }, [view])
   function selectDerived(dataset: Metadata) {
     localStorage.setItem(activeKey, dataset.id)

@@ -11,11 +11,11 @@ test('administrator shares a dataset with an isolated read-only account', async 
     await page.getByRole('button', { name: 'Sign in', exact: true }).click()
     await expect(page.getByRole('button', { name: 'Accounts and access', exact: true })).toBeVisible()
     await page.getByRole('link', { name: 'Overview', exact: true }).click()
-    await expect(page.getByRole('heading', { name: 'Dataset workspace' })).toBeVisible()
+    await expect(page.getByRole('heading', { name: 'Analytics overview' })).toBeVisible()
   }
   await page.goto('/')
-  await expect(page.getByRole('heading', { name: /^(Dataset workspace|Sign in to EDA Agent)$/ })).toBeVisible()
-  if (await page.getByRole('heading', { name: 'Sign in to EDA Agent' }).isVisible()) {
+  await expect(page.getByRole('heading', { name: /^(Analytics overview|Sign in to Stratum Analytics)$/ })).toBeVisible()
+  if (await page.getByRole('heading', { name: 'Sign in to Stratum Analytics' }).isVisible()) {
     await login(process.env.EDA_TEST_USERNAME || 'analyst', process.env.EDA_TEST_PASSWORD!)
   }
   const uploaded = await page.request.post('/api/dataset/upload', { multipart: {
@@ -40,14 +40,14 @@ test('administrator shares a dataset with an isolated read-only account', async 
     const ownerDraft = `eda-draft:v1:${ownerSession.user.id}:report:test`
     await page.evaluate(key => { localStorage.setItem(key, 'private notes'); localStorage.setItem('eda-draft:v1:other-account:sql', 'other account'); localStorage.setItem('unrelated-app', 'keep') }, ownerDraft)
     await page.getByRole('button', { name: 'Sign out', exact: true }).click()
-    await expect(page.getByRole('heading', { name: 'Sign in to EDA Agent' })).toBeVisible()
+    await expect(page.getByRole('heading', { name: 'Sign in to Stratum Analytics' })).toBeVisible()
     expect(await page.evaluate(key => localStorage.getItem(key), ownerDraft)).toBeNull()
     expect(await page.evaluate(() => localStorage.getItem('eda-draft:v1:other-account:sql'))).toBe('other account')
     expect(await page.evaluate(() => localStorage.getItem('unrelated-app'))).toBe('keep')
     await login(username, password)
     await expect(page.getByRole('link', { name: 'SQL workspace', exact: true })).toHaveCount(0)
     await page.goto('/#sql')
-    await expect(page.getByRole('heading', { level: 1, name: 'Dataset workspace' })).toBeVisible()
+    await expect(page.getByRole('heading', { level: 1, name: 'Analytics overview' })).toBeVisible()
     await expect(page.getByLabel('Dataset metrics')).toContainText('1')
     await expect(page.getByRole('button', { name: 'Upload CSV', exact: true })).toBeDisabled()
     await expect(page.getByRole('button', { name: 'Delete dataset', exact: true })).toBeDisabled()
