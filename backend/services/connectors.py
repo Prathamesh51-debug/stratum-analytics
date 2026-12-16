@@ -125,7 +125,7 @@ def _source_identity(profile):
 
 def test(root, identifier):
     profile, _ = get(root, identifier)
-    return test_postgres(_secret(profile))
+    return test_postgres(_secret(profile), trusted=True)
 
 
 @bounded_sql
@@ -137,7 +137,7 @@ def fetch(profile, checkpoint):
         query += sql.SQL(' WHERE {} >= %s').format(sql.Identifier(profile['watermark_column']))
         params.append(checkpoint)
     query += sql.SQL(' LIMIT {}').format(sql.Literal(MAX_ROWS + 1))
-    with postgres_connection(_secret(profile)) as connection:
+    with postgres_connection(_secret(profile), trusted=True) as connection:
         with connection.cursor() as cursor:
             cursor.execute(query, params)
             columns = [(str(item[0]),_OID_TYPES.get(item[1])) for item in cursor.description]

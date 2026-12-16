@@ -10,6 +10,14 @@ from core.workspace_context import workspace_user
 
 _attempts = {}
 _attempt_lock = Lock()
+_transition_networks = tuple(ipaddress.ip_network(value) for value in ('64:ff9b::/96', '64:ff9b:1::/48', '2002::/16', '2001::/32'))
+
+
+def public_address(address):
+    value = ipaddress.ip_address(address)
+    return (value.is_global and not value.is_multicast and not value.is_reserved
+            and not getattr(value, 'is_site_local', False)
+            and not (value.version == 6 and any(value in network for network in _transition_networks)))
 
 
 def connection_budget():
@@ -41,7 +49,7 @@ def connection_parameters(dsn):
             raise ValueError
         host, port = parsed.hostname, parsed.port or 5432
         answers = {info[4][0] for info in socket.getaddrinfo(host, port, type=socket.SOCK_STREAM)}
-        if not answers or any(not ipaddress.ip_address(address).is_global for address in answers):
+        if not answers or any(not public_address(address) for address in answers):
             raise ValueError
     except (ValueError, OSError):
         raise HTTPException(422, 'Use a public PostgreSQL host on port 5432, 6543, or 25060 with a database, username, and password. Internal addresses and extra connection parameters are blocked.') from None

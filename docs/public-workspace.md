@@ -39,6 +39,9 @@ statement and connection limits, a 1,000-row result limit, a result-size limit,
 and bounded concurrency. Query validation blocks writes, locking statements,
 server-file functions, and cross-database functions. Analysts cannot fall back
 to the administrator's server-configured reporting DSN.
+Existing administrator-approved connector profiles obtain their credentials from
+the operator's environment and can still reach approved private databases. Their
+internal trusted flag is not accepted in any user-supplied API request.
 
 User DSNs accept only public IP destinations, approved PostgreSQL ports
 (5432, 6543, 25060), and a restricted URI parameter set. Every DNS answer must be

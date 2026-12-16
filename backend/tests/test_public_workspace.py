@@ -72,7 +72,7 @@ def test_signup_limit_and_atomic_account_capacity(public_app, monkeypatch):
     assert len(AccountStore(store._base_root/'.system').list_users()) == 1
 
 
-@pytest.mark.parametrize('address', ['127.0.0.1','10.1.2.3','169.254.169.254','192.168.1.1','::1','::ffff:127.0.0.1','fe80::1','100.64.0.1'])
+@pytest.mark.parametrize('address', ['127.0.0.1','10.1.2.3','169.254.169.254','192.168.1.1','::1','::ffff:127.0.0.1','fe80::1','100.64.0.1','fec0::1','ff02::1','64:ff9b::7f00:1'])
 def test_user_database_connections_block_internal_networks(monkeypatch,address):
     monkeypatch.setattr('services.database_boundary.socket.getaddrinfo',lambda *a,**kw:[(2,1,6,'',(address,5432))])
     with pytest.raises(HTTPException) as failure:
@@ -124,6 +124,7 @@ def test_analyst_can_test_own_database_but_not_server_credentials(public_app,mon
     monkeypatch.setattr('services.sql_workspace.test_postgres',lambda secret: seen.append(secret.get_secret_value()) or {'connected':True,'read_only':True})
     reply=client.post('/api/sql/connection/test',json={'dsn':'postgresql://reader:private-password@public.example/reporting'})
     assert reply.status_code==200 and len(seen)==1 and 'private-password' not in reply.text
+    assert client.post('/api/sql/connection/test',json={'dsn':'postgresql://reader:password@localhost/reporting','trusted':True}).status_code==422
 
 
 def test_non_admin_storage_has_an_account_limit(tmp_path):
@@ -148,6 +149,29 @@ def test_site_usage_limit_is_independent_of_account_limit(tmp_path,monkeypatch):
     account.reserve(); site.reserve(); site.reserve()
     with pytest.raises(HTTPException):account.reserve()
     with pytest.raises(HTTPException):site.reserve()
+
+
+def test_only_internal_callers_can_use_approved_private_database_profiles(monkeypatch):
+    from services import sql_workspace as sql
+    called=[]
+    class Cursor:
+        def __enter__(self):return self
+        def __exit__(self,*args):pass
+        def execute(self,query):pass
+        def fetchone(self):return ('on',)
+    class Connection:
+        def __enter__(self):return self
+        def __exit__(self,*args):pass
+        def transaction(self):return self
+        def cursor(self):return Cursor()
+    def connect(dsn,**options):
+        called.append((dsn,options))
+        return Connection()
+    monkeypatch.setattr(sql.psycopg,'connect',connect)
+    def forbidden(dsn):raise AssertionError('A server-approved source should not use the public-DSN boundary')
+    monkeypatch.setattr('services.database_boundary.connection_parameters',forbidden)
+    assert sql.test_postgres(SecretStr('postgresql://operator:test-only@localhost/reporting'),trusted=True)['read_only']
+    assert called[0][0].startswith('postgresql://operator:')
 
 
 def test_global_provider_budget_blocks_paid_calls_across_workspaces(tmp_path,monkeypatch):
