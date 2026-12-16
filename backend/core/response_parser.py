@@ -5,6 +5,16 @@ from fastapi import HTTPException
 from pydantic import BaseModel, Field, ValidationError
 
 
+# The same provider-supported schema is used in the app and live comparison.
+REPLY_SCHEMA = {
+    "type": "object", "additionalProperties": False,
+    "properties": {"summary": {"type": "string"},
+                   "findings": {"type": "array", "items": {"type": "string"}},
+                   "next_step": {"type": "string"}},
+    "required": ["summary", "findings", "next_step"],
+}
+
+
 class Artifact(BaseModel):
     id: str = Field(default_factory=lambda: str(uuid4()))
     type: Literal["chart", "kpi", "table", "insight", "statistics", "data_quality", "cleaning_result", "text"]
