@@ -65,6 +65,23 @@ def test_storage_preflight_uses_shared_cloud_quota(tmp_path, monkeypatch):
     assert error.value.status_code == 507
 
 
+def test_pooler_connection_uses_transaction_timeouts_not_startup_options(tmp_path, monkeypatch):
+    calls, statements = [], []
+
+    class Connection:
+        def execute(self, sql):
+            statements.append(sql)
+
+    def connect(dsn, **kwargs):
+        calls.append(kwargs)
+        return Connection()
+
+    monkeypatch.setattr(cloud.psycopg, 'connect', connect)
+    cloud.PostgresWorkspace(tmp_path / 'cache', 'synthetic').connect()
+    assert 'options' not in calls[0]
+    assert statements == ["SET LOCAL statement_timeout = '30s'", "SET LOCAL lock_timeout = '10s'"]
+
+
 def test_files_sqlite_wal_and_deletions_survive_empty_host_restart(tmp_path, database):
     first = start(tmp_path, database)
     folder = first.root / 'dataset'

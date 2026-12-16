@@ -62,8 +62,16 @@ class PostgresWorkspace:
         self.directories = set()
 
     def connect(self):
-        return psycopg.connect(self.dsn, connect_timeout=10,
-                               options='-c statement_timeout=30000 -c lock_timeout=10000')
+        # Transaction poolers reject session startup options. Set timeouts within
+        # the transaction so they cannot leak to another pooled client.
+        connection = psycopg.connect(self.dsn, connect_timeout=15)
+        try:
+            connection.execute("SET LOCAL statement_timeout = '30s'")
+            connection.execute("SET LOCAL lock_timeout = '10s'")
+            return connection
+        except Exception:
+            connection.close()
+            raise
 
     def start(self):
         """Restore before routers open SQLite files; refuse unmarked local data."""
@@ -212,7 +220,14 @@ def configure(root):
     try:
         active.start()
     except Exception as exc:
-        log.error('workspace_restore_failed exception_type=%s', type(exc).__name__)
+        message = str(exc).lower()
+        reason = ('dns_resolution' if any(part in message for part in ['resolve host', 'translate host', 'name or service not known'])
+                  else 'authentication' if 'password authentication' in message
+                  else 'unsupported_startup_parameter' if 'unsupported startup' in message
+                  else 'connection_timeout' if 'timeout' in message or 'timed out' in message
+                  else 'tls' if 'ssl' in message or 'tls' in message
+                  else 'connection_or_storage')
+        log.error('workspace_restore_failed exception_type=%s reason=%s', type(exc).__name__, reason)
         raise PersistenceUnavailable('Cloud workspace restore failed; startup stopped to protect stored data.') from None
     return active
 
