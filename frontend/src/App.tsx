@@ -45,10 +45,10 @@ export default function App() {
     if (session?.user?.id !== userId) return
     clearDrafts(userId)
     for (const key of Object.keys(sessionStorage)) if (key.startsWith('eda-workspace:')) sessionStorage.removeItem(key)
-    setSession({ user: null, authentication_enabled: true })
+    setSession(current=>({ user: null, authentication_enabled: true, registration_enabled: current?.registration_enabled }))
   }), [session?.user?.id])
   useEffect(() => {
-    const expired = () => { setSessionError(''); setSession({ user: null, authentication_enabled: true }) }
+    const expired = () => { setSessionError(''); setSession(current=>({ user: null, authentication_enabled: true, registration_enabled: current?.registration_enabled })) }
     window.addEventListener('eda-auth-expired', expired)
     return () => window.removeEventListener('eda-auth-expired', expired)
   }, [])
